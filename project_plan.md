@@ -20,4 +20,7 @@ Tester  - palash salot ( salotpala ) salotpala@myvuw.ac.nz
 Test the code for logical errors, and predict future errors to increase the performance of the Automated Vehichle.
 
 
-
+| Date | Objectives | Due date | Item due | Conflicts | Tasks |
+| ---- | ---------- | -------- | -------- | --------- | ----- |
+| 01/05/25 | Create AVC Project Plan | 04/05/25 | Completed Project Plan | None | Create project plan on gitlab for team to reference |
+|      |            |          |          |           |       |
