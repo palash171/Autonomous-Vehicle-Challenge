@@ -31,8 +31,10 @@ Create a forever loop to run the code
 
 Stop the robot and terminate the forever loop after knocking the ball off the table.\
     `//Section for Lead Coder`
+
 | Date | Objectives | Due date | Item due | Conflicts | Tasks |
 | ---- | ---------- | -------- | -------- | --------- | ----- |
 | 01/05/25 | Project Start | 04/05/25 | Completed Project Plan | None | Create project plan on gitlab for team to reference |
 | ---- | ---------- | -------- | -------- | --------- | ----- |
+| 06/05/25 | Core tasks | 13/05/25 | Prototype AV, Design Schematics, core code, basic tests | None | Assemble functional av, write core code for camera and servos, create tests for core tasks |
   
