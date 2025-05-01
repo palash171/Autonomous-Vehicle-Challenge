@@ -24,3 +24,14 @@ marks based on how detailed the plan is. The Project Plan should contain:
 Please replace these instructions with your project plan. Best of luck!
 
 ---
+Project Plan
+
+list of all team members:
+
+architect - Jess Davies ( daviesjess4 ) daviesjess4@myvuw.ac.nz
+Coordinator - David Fale ( faledavi ) faledavi@myvuw.ac.nz
+Tester - Samia Jabbar ( jabbarsami ) jabbarsami@myvuw.ac.nz
+Code Lead - Jarred Sacks ( sacksjarr ) sacksjarr@myvuw.ac.nz
+Tester  - palash salot ( salotpala ) salotpala@myvuw.ac.nz
+
+
