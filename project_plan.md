@@ -19,8 +19,20 @@ Implementation of main code for Automated Vehichle. Designing the main code for 
 Tester  - palash salot ( salotpala ) salotpala@myvuw.ac.nz
 Test the code for logical errors, and predict future errors to increase the performance of the Automated Vehichle.
 
+Software Design
+The software will require the following functionality
+- Open a gate exchanging with a server over wifi (quadrant 1)
+- Follow a wiggly line usign inner_product (quadrant 2)
+- Logic of direction selection (quadrant 3)
+- Judge distance of red cylinders and move toward them without toppling them over. Finally driving over finish line and pushing ball off of table. (quadrant 4)
 
+Create a forever loop to run the code   
+    `//section for Lead Coder`
+
+Stop the robot and terminate the forever loop after knocking the ball off the table.\
+    `//Section for Lead Coder`
 | Date | Objectives | Due date | Item due | Conflicts | Tasks |
 | ---- | ---------- | -------- | -------- | --------- | ----- |
-| 01/05/25 | Create AVC Project Plan | 04/05/25 | Completed Project Plan | None | Create project plan on gitlab for team to reference |
-|      |            |          |          |           |       |
+| 01/05/25 | Project Start | 04/05/25 | Completed Project Plan | None | Create project plan on gitlab for team to reference |
+| ---- | ---------- | -------- | -------- | --------- | ----- |
+  
