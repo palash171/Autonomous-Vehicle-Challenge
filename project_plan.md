@@ -26,7 +26,58 @@ The software will require the following functionality
 - Logic of direction selection (quadrant 3)
 - Judge distance of red cylinders and move toward them without toppling them over. Finally driving over finish line and pushing ball off of table. (quadrant 4)
 
-Create a forever loop to run the code   
+Pseudocode
+Create a forever loop to run the code
+
+    check which quadrant
+        if gate closed, quadrant 1
+        if whiteness in section decreases below threshold, quadrant 2
+        if whiteness across whole line is black quadrant 3
+        if red present quadrant 4
+
+    if quadrant 1
+    connect to server
+        open connection to ip address and port of gate server
+        while no response
+            send connect message
+    recieve password from server
+        send password to server
+        wait 5 seconds
+        move forward
+    
+    if quadrant 2
+        process image
+        check if pixel is black or white
+
+        create array of white pixels
+        create index - middle
+        multiply array of white pixels by index - middle
+        add these values together and store in error
+
+        calculate difference in motor speed 
+        if error > 0 adjust motor turn left
+            set M1 to speed -  half difference M2
+            set M2 to speed opposite + half difference in M1
+        if error < 0 adjust motor turn right
+            set M1 to speed opposite + half difference in M1
+            set M1 to speed + half difference M2
+        Move forward
+    if quadrant 3 
+        process image
+        check if pixel is black or white
+
+        create array of white pixels
+        if all pixels black 
+        decide turn left or turn right or move forward
+
+    if quadrant 4
+        process image
+        calculate red pixels
+            average red pixels in frame
+            adjust motors left or right to keep average red pixels in center
+            move forward
+        if average red pixels greater than threshold
+            stop 
     `//section for Lead Coder`
 
 Stop the robot and terminate the forever loop after knocking the ball off the table.\
