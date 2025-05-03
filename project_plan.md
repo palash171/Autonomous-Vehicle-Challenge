@@ -56,11 +56,11 @@ Create a forever loop to run the code
 
         calculate difference in motor speed 
         if error > 0 adjust motor turn left
-            set M1 to speed -  half difference M2
-            set M2 to speed opposite + half difference in M1
+            set M1 to speed + difference
+            set M2 to speed opposite + difference
         if error < 0 adjust motor turn right
-            set M1 to speed opposite + half difference in M1
-            set M1 to speed + half difference M2
+            set M1 to speed opposite + difference
+            set M2 to speed + difference
         Move forward
     if quadrant 3 
         process image
