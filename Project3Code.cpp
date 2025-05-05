@@ -1,0 +1,93 @@
+#include <iostream>
+#include <vector>
+#include "E101.h"
+
+using namespace std;
+vector<int> whiteVector; //setting up a vector to store all the white pixels.
+
+bool isWhite(int row, int col, int threshold){
+	if((int)get_pixel(row, col, 3)>threshold){
+		return true;
+		}
+	else{return false;}
+}
+bool isRed(int row, int col){
+	if((int)get_pixel(row, col, 0)>(int)get_pixel(row, col, 1)*1.5) && (int)get_pixel(row, col, 0)>(int)get_pixel(row, col, 2)*1.5{
+		return true;
+		}
+	else{return false;}
+}
+int whichQuadrent(){
+	//currently leaving blank just for testing.
+	return 0;
+	}
+//may not need this so its been commented out.
+/*void whiteVector(){
+	whiteVector = {};
+	bool isItWhite = false;
+	for(int row=0;row<240 && isItWhite == false; row++){
+		for(int col=0; col<320 && isItWhite != true; col++){
+				isItWhite = isWhite(row,col);
+	}
+
+	whiteVector.push_back(row);
+
+}*/
+void update(){
+	take_picture();
+	update_screen();
+	hardware_exchange();
+	}
+
+
+
+int main() {
+	int init(int debug_level);
+	int motor1=65;//both placeholder values
+	int motor2=65;
+	
+	int err = init();
+	cout<<"Error: "<<err<<endl;
+	open_screen_stream();
+	update();//intializing the array.
+	
+	bool continueLoop = true;
+  
+  
+  // running unitl the ruby is stolen (according to the code at least)
+	while (continueLoop == true) {
+		set_motors(1,motor1);
+		set_motors(2,motor2);
+		update();
+		int totWhite = 0;
+		int totRed = 0;
+		int totBlack = 0;
+    // for all pixels in latest image
+    for (int row = 0 ; row < 240 ; row++) {	
+		for (int col = 0; col < 320; col++) {
+			if(isWhite(row,col, 5) == true){
+				totWhite+=1;
+				whiteVector.push_back(1);
+				
+				}
+			else if(isRed(row,col) == true){
+				totRed+=1;
+				}
+			else{
+				totBlack+=1;
+				}
+			
+		}	
+	}
+	cout<<whiteVector.size()<<endl;
+
+	cout<<" Total Blackness: "<<totBlack<<endl;
+	cout<<" Total Whiteness: "<<totWhite<<endl;
+	cout<<" Total Redness:" <<totRed<<endl;
+	sleep1(1000/60); // slow down a bit to make display easier
+	
+  }  
+  close_screen_stream();
+  
+  return 0;
+}
