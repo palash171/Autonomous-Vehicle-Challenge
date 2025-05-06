@@ -4,7 +4,7 @@
 
 using namespace std;
 vector<int> whiteVector; //setting up a vector to store all the white pixels.
-
+int directionArray[13];
 
 //function defining what a white pixel is will return either true or false
 //the threshold value will be used to compare the the current pixel with the current pixel is above the threshold it'll be classified as white.
@@ -50,6 +50,12 @@ void update(){
 
 
 int main() {
+	int count = -6;
+	//setting up the array to compare to the vector to figure out whether something is left or right.
+	for(int i=0; i<=12; i++){
+		directionArray[i] = count;
+		count++;
+		}
 	int init(int debug_level);
 	int motor1=65;//both placeholder values
 	int motor2=65;
@@ -85,6 +91,7 @@ int main() {
 				}
 			else{
 				totBlack+=1;
+				whiteVector.push_back(0);
 				}
 			
 		}	
