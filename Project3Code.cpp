@@ -5,18 +5,23 @@
 using namespace std;
 vector<int> whiteVector; //setting up a vector to store all the white pixels.
 
+
+//function defining what a white pixel is will return either true or false
 bool isWhite(int row, int col, int threshold){
 	if((int)get_pixel(row, col, 3)>threshold){
 		return true;
 		}
 	else{return false;}
 }
+
+//function defining what red pixel is, will return either true or false
 bool isRed(int row, int col){
 	if((int)get_pixel(row, col, 0)>(int)get_pixel(row, col, 1)*1.5) && (int)get_pixel(row, col, 0)>(int)get_pixel(row, col, 2)*1.5{
 		return true;
 		}
 	else{return false;}
 }
+//for determining the quadrent, will return either 1,2,3 or 4 for each different quadrent.
 int whichQuadrent(){
 	//currently leaving blank just for testing.
 	return 0;
@@ -33,6 +38,8 @@ int whichQuadrent(){
 	whiteVector.push_back(row);
 
 }*/
+
+//a update method which just updates the screen and intializes the hardware.
 void update(){
 	take_picture();
 	update_screen();
@@ -54,7 +61,7 @@ int main() {
 	bool continueLoop = true;
   
   
-  // running unitl the ruby is stolen (according to the code at least)
+  // will continue forever for now.
 	while (continueLoop == true) {
 		set_motors(1,motor1);
 		set_motors(2,motor2);
@@ -80,7 +87,7 @@ int main() {
 		}	
 	}
 	cout<<whiteVector.size()<<endl;
-
+	//couts just for testing, will most likely change later.
 	cout<<" Total Blackness: "<<totBlack<<endl;
 	cout<<" Total Whiteness: "<<totWhite<<endl;
 	cout<<" Total Redness:" <<totRed<<endl;
