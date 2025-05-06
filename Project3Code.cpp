@@ -52,6 +52,7 @@ int main() {
 	int init(int debug_level);
 	int motor1=65;//both placeholder values
 	int motor2=65;
+	int motorCamera=0;//again just a placeholder value 
 	
 	int err = init();
 	cout<<"Error: "<<err<<endl;
@@ -65,6 +66,7 @@ int main() {
 	while (continueLoop == true) {
 		set_motors(1,motor1);
 		set_motors(2,motor2);
+		//set_motors(3, motorCamera); -this has been commented out as im scared we are going to turn it on and it'll suddenly start moving and break.
 		update();
 		int totWhite = 0;
 		int totRed = 0;
