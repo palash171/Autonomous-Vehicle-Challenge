@@ -7,8 +7,9 @@ vector<int> whiteVector; //setting up a vector to store all the white pixels.
 
 
 //function defining what a white pixel is will return either true or false
+//the threshold value will be used to compare the the current pixel with the current pixel is above the threshold it'll be classified as white.
 bool isWhite(int row, int col, int threshold){
-	if((int)get_pixel(row, col, 3)>threshold){
+	if((int)get_pixel(row, col, 0)>threshold && (int)get_pixel(row, col, 1)>threshold && (int)get_pixel(row, col, 2)>threshold){
 		return true;
 		}
 	else{return false;}
@@ -74,7 +75,7 @@ int main() {
     // for all pixels in latest image
     for (int row = 0 ; row < 240 ; row++) {	
 		for (int col = 0; col < 320; col++) {
-			if(isWhite(row,col, 5) == true){
+			if(isWhite(row,col, 225) == true){
 				totWhite+=1;
 				whiteVector.push_back(1);
 				
