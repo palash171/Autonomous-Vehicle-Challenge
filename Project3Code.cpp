@@ -25,6 +25,14 @@ bool isRed(int row, int col){
 //for determining the quadrent, will return either 1,2,3 or 4 for each different quadrent.
 int whichQuadrent(){
 	//currently leaving blank just for testing.
+	int connect = 0;
+	String message;
+	while (connect != 1){
+	connect = connect_to_server("130.195.3.53", 1024);
+    }
+	send_to_server("Please");
+	message = receive_from_server();
+	send_to_server(message);
 	return 0;
 	}
 //may not need this so its been commented out.
@@ -50,6 +58,7 @@ void update(){
 
 
 int main() {
+	
 	int count = -6;
 	//setting up the array to compare to the vector to figure out whether something is left or right.
 	for(int i=0; i<=12; i++){
@@ -79,11 +88,11 @@ int main() {
 		int totRed = 0;
 		int totBlack = 0;
     // for all pixels in latest image
-    for (int row = 0 ; row < 240 ; row++) {	
+    for (int row = 70 ; row < 240 ; row++) {	
 		for (int col = 0; col < 320; col++) {
 			if(isWhite(row,col, 225) == true){
 				totWhite+=1;
-				whiteVector.push_back(1);
+				whiteVector.push_back(0);
 				
 				}
 			else if(isRed(row,col) == true){
@@ -91,7 +100,7 @@ int main() {
 				}
 			else{
 				totBlack+=1;
-				whiteVector.push_back(0);
+				whiteVector.push_back(1);
 				}
 			
 		}	
