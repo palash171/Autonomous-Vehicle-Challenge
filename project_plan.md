@@ -87,5 +87,6 @@ Stop the robot and terminate the forever loop after knocking the ball off the ta
 | ---- | ---------- | -------- | -------- | --------- | ----- |
 | 01/05/25 | Project Start | 04/05/25 | Completed Project Plan | None | Create project plan on gitlab for team to reference |
 | 06/05/25 | Core tasks | 13/05/25 | Prototype AV, Design Schematics, core code, basic tests | None | Assemble functional av, write core code for camera and servos, create tests for core tasks |
-| 08/05/25 | Assemble AV | 08/05/25 | Prototype AV | None | Assemble running prototype, write methods for error calculation |
+| 08/05/25 | Assemble AV | 08/05/25 | Prototype AV, code with network methods | None | Assemble running prototype, write methods for error calculation |
+| 13/05/25 | Test AV | 15/05/25 | 3D Printed Chassis, code to move wheels | None | Test prototype, assebmble AV, run code for gate and wheels |
   
