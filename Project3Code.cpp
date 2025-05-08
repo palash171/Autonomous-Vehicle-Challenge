@@ -26,11 +26,13 @@ bool isRed(int row, int col){
 int whichQuadrent(){
 	//currently leaving blank just for testing.
 	int connect = 0;
-	String message;
+	char message[15] = "Please";
+	int port=1023;
+	char address[12]="130.195.3.53"
 	while (connect != 1){
-	connect = connect_to_server("130.195.3.53", 1024);
+	connect = connect_to_server(address, port);
     }
-	send_to_server("Please");
+	send_to_server(message);
 	message = receive_from_server();
 	send_to_server(message);
 	return 0;
@@ -66,9 +68,9 @@ int main() {
 		count++;
 		}
 	int init(int debug_level);
-	int motor1=65;//both placeholder values
-	int motor2=65;
-	int motorCamera=0;//again just a placeholder value 
+	char motor1[5]="M1";//both placeholder values
+	char motor2[5]="M2";
+	char motorCamera[5]="M3";//again just a placeholder value 
 	
 	int err = init();
 	cout<<"Error: "<<err<<endl;
@@ -80,8 +82,9 @@ int main() {
   
   // will continue forever for now.
 	while (continueLoop == true) {
-		set_motors(1,motor1);
-		set_motors(2,motor2);
+		char speed[5] = "34";
+		set_motors(speed,motor1);
+		set_motors(speed,motor2);
 		//set_motors(3, motorCamera); -this has been commented out as im scared we are going to turn it on and it'll suddenly start moving and break.
 		update();
 		int totWhite = 0;
