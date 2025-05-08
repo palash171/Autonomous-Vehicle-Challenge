@@ -19,6 +19,19 @@ Implementation of main code for Automated Vehichle. Designing the main code for 
 Tester  - palash salot ( salotpala ) salotpala@myvuw.ac.nz
 Test the code for logical errors, and predict future errors to increase the performance of the Automated Vehichle.
 
+
+| Date | Objectives | Due date | Item due | Conflicts | Tasks |
+| ---- | ---------- | -------- | -------- | --------- | ----- |
+| 01/05/25 | Project Start | 04/05/25 | Completed Project Plan | None | Create project plan on gitlab for team to reference |
+| 06/05/25 | Core tasks | 13/05/25 | Prototype AV, Design Schematics, core code, basic tests | None | Assemble functional av, write core code for camera and servos, create tests for core tasks |
+| 08/05/25 | Assemble AV | 08/05/25 | Prototype AV, code with network methods | None | Assemble running prototype, write methods for error calculation |
+| 13/05/25 | Test AV | 15/05/25 | 3D Printed Chassis, code to move wheels | None | Test prototype, assebmble 3D Printed |AV, run code for gate and wheels |
+| 15/05/25 | Test Line path | 20/05/25 | Code for Line path detection | None | Test code to detect error in black line, adjust motors to compensate. |
+| 20/05/25 | Open gate successfully and drive through |  22/05/25 | Working AV that can open and drive through a gate | None | Open gate from raspberry pi, Adjustments to camera to follow the line | 
+| 22/05/25 | Make it through quadrant 3 | 27/05/25 | code to make a decision on when to turn | None | Code logic to detect when pixels are all black and make it turn. |
+| 29/05/25 | 03/06/25 | Make it through quadrant 4 | 29/05/25 | code to detect red object and move towards it | None | Code camera to detect red and determine distance from object, knock off the ball without falling off |
+| 05/06/25 | Robot testing at Lab B | 05/06/25 | Complete AV | None | Test AV on course |
+
 Software Design
 The software will require the following functionality
 - Open a gate exchanging with a server over wifi (quadrant 1)
@@ -83,10 +96,5 @@ Create a forever loop to run the code
 Stop the robot and terminate the forever loop after knocking the ball off the table.\
     `//Section for Lead Coder`
 
-| Date | Objectives | Due date | Item due | Conflicts | Tasks |
-| ---- | ---------- | -------- | -------- | --------- | ----- |
-| 01/05/25 | Project Start | 04/05/25 | Completed Project Plan | None | Create project plan on gitlab for team to reference |
-| 06/05/25 | Core tasks | 13/05/25 | Prototype AV, Design Schematics, core code, basic tests | None | Assemble functional av, write core code for camera and servos, create tests for core tasks |
-| 08/05/25 | Assemble AV | 08/05/25 | Prototype AV, code with network methods | None | Assemble running prototype, write methods for error calculation |
-| 13/05/25 | Test AV | 15/05/25 | 3D Printed Chassis, code to move wheels | None | Test prototype, assebmble AV, run code for gate and wheels |
+
   
