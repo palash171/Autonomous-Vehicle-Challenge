@@ -23,7 +23,7 @@ Test the code for logical errors, and predict future errors to increase the perf
 | Date | Objectives | Due date | Item due | Conflicts | Tasks |
 | ---- | ---------- | -------- | -------- | --------- | ----- |
 | 01/05/25 | Project Start | 04/05/25 | Completed Project Plan | None | Create project plan on gitlab for team to reference |
-| 06/05/25 | Core tasks | 13/05/25 | Prototype AV, Design Schematics, core code, basic tests | None | Assemble functional av, write core code for camera and servos, create tests for core tasks |
+| 06/05/25 | Core tasks | 08/05/25 | Prototype AV, Design Schematics, core code, basic tests | None | Assemble functional av, write core code for camera and servos, create tests for core tasks |
 | 08/05/25 | Assemble AV | 08/05/25 | Prototype AV, code with network methods | None | Assemble running prototype, write methods for error calculation |
 | 13/05/25 | Test AV | 15/05/25 | 3D Printed Chassis, code to move wheels | None | Test prototype, assemble 3D Printed |AV, run code for gate and wheels |
 | 15/05/25 | Test Line path | 20/05/25 | Code for Line path detection | None | Test code to detect error in black line, adjust motors to compensate. |
@@ -31,6 +31,40 @@ Test the code for logical errors, and predict future errors to increase the perf
 | 22/05/25 | Make it through quadrant 3 | 27/05/25 | code to make a decision on when to turn | None | Code logic to detect when pixels are all black and make it turn. |
 | 29/05/25 | Make it through quadrant 4 | 03/06/25 | code to detect red object and move towards it | None | Code camera to detect red and determine distance from object, knock off the ball without falling off |
 | 05/06/25 | Robot testing at Lab B | 05/06/25 | Complete AV | None | Test AV on course |
+
+Progress reports:
+01/05/25
+
+(Tester) Samia - Assembled Chassis for the AV.
+(Tester) Palash - Assembled wheels for AV.
+(Architect) Jess - Assembled Chassis for AV.
+(Project Coordinator) David - Assembled Servos for AV.
+(Code Lead) Jarred - coded main structure of program to calculate red, white, and black pixels and add to array.
+
+04/05/25
+
+(Tester) Palash - Worked on the code for AV with Jarrad.
+(Architect) Jess - Helped assemble the prototype, with Samia.
+(Code Lead) Jarred - coded up logic for motors.
+(Project Coordinator) David - chose front wheel for AV and camera mount prototype.
+(Tester) Samia - Attached servos and camera mounts to the chassis.
+
+06/05/25
+
+(Architect) Jess - Attached servos to base.
+(Project Coordinator) David - Modified chassis for stability.
+(Tester) Samia - Attached battery to chassis.
+(Tester) Palash - Worked on code with Jarred
+(Lead Code) Jarred - Designed code for error correction.
+
+08/05/25
+
+(Coordinator) David - Worked on code for calculating error correction.
+(Architect) Jess - Worked on assembling the front wheel and strengthening the wheels.
+(Tester) Palash - Worked on assembling the camera mount and stabalizing the wheels.
+(Lead Code) Jarred - Worked on the code for opening the gate.
+(Tester) Samia - Redesign on attaching the battery to the base of the AV.
+
 
 Software Design
 The software will require the following functionality
@@ -95,6 +129,7 @@ Create a forever loop to run the code
 
 Stop the robot and terminate the forever loop after knocking the ball off the table.\
     `//Section for Lead Coder`
+
 
 
   
