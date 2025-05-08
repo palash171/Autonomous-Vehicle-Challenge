@@ -29,7 +29,7 @@ Test the code for logical errors, and predict future errors to increase the perf
 | 15/05/25 | Test Line path | 20/05/25 | Code for Line path detection | None | Test code to detect error in black line, adjust motors to compensate. |
 | 20/05/25 | Open gate successfully and drive through |  22/05/25 | Working AV that can open and drive through a gate | None | Open gate from raspberry pi, Adjustments to camera to follow the line | 
 | 22/05/25 | Make it through quadrant 3 | 27/05/25 | code to make a decision on when to turn | None | Code logic to detect when pixels are all black and make it turn. |
-| 29/05/25 | 03/06/25 | Make it through quadrant 4 | 29/05/25 | code to detect red object and move towards it | None | Code camera to detect red and determine distance from object, knock off the ball without falling off |
+| 29/05/25 | Make it through quadrant 4 | 03/06/25 | code to detect red object and move towards it | None | Code camera to detect red and determine distance from object, knock off the ball without falling off |
 | 05/06/25 | Robot testing at Lab B | 05/06/25 | Complete AV | None | Test AV on course |
 
 Software Design
