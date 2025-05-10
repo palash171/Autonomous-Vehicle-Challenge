@@ -1,4 +1,4 @@
-#Project Plan
+**Project Plan**
 
 list of all team members:
 
@@ -32,7 +32,7 @@ Test the code for logical errors, and predict future errors to increase the perf
 | 29/05/25 | Make it through quadrant 4 | 03/06/25 | code to detect red object and move towards it | None | Code camera to detect red and determine distance from object, knock off the ball without falling off |
 | 05/06/25 | Robot testing at Lab B | 05/06/25 | Complete AV | None | Test AV on course |
 
-Milestones
+**Milestones**
 - [ ] Complete Prototype
 - [ ] Assemble 3D Printed AV
 - [ ] Open Gate and drive through
@@ -40,7 +40,7 @@ Milestones
 - [ ] Detect Red and move forward without hitting the red object
 - [ ] Knock ball off of table and stop before edge
 
-Progress reports:
+**Progress reports:**
 01/05/25
 
 (Tester) Samia - Assembled Chassis for the AV.
@@ -74,14 +74,14 @@ Progress reports:
 (Tester) Samia - Redesign on attaching the battery to the base of the AV.
 
 
-Software Design
+**Software Design**
 The software will require the following functionality
 - Open a gate exchanging with a server over wifi (quadrant 1)
 - Follow a wiggly line usign inner_product (quadrant 2)
 - Logic of direction selection (quadrant 3)
 - Judge distance of red cylinders and move toward them without toppling them over. Finally driving over finish line and pushing ball off of table. (quadrant 4)
 
-Pseudocode
+**Pseudocode**
 Create a forever loop to run the code
 
     check which quadrant
