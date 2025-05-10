@@ -1,6 +1,6 @@
-**Project Plan**
+#Project Plan
 
-list of all team members:
+##list of all team members:
 
 architect - Jess Davies ( daviesjess4 ) daviesjess4@myvuw.ac.nz
 Designs the physical hardware for the project. Including creating and maintaining schematics of physical hardware.
@@ -32,7 +32,7 @@ Test the code for logical errors, and predict future errors to increase the perf
 | 29/05/25 | Make it through quadrant 4 | 03/06/25 | code to detect red object and move towards it | None | Code camera to detect red and determine distance from object, knock off the ball without falling off |
 | 05/06/25 | Robot testing at Lab B | 05/06/25 | Complete AV | None | Test AV on course |
 
-**Milestones**
+##Milestones
 - [ ] Complete Prototype
 - [ ] Assemble 3D Printed AV
 - [ ] Open Gate and drive through
@@ -74,7 +74,7 @@ Test the code for logical errors, and predict future errors to increase the perf
 (Tester) Samia - Redesign on attaching the battery to the base of the AV.
 
 
-**Software Design**
+##Software Design
 The software will require the following functionality
 - Open a gate exchanging with a server over wifi (quadrant 1)
 - Follow a wiggly line usign inner_product (quadrant 2)
