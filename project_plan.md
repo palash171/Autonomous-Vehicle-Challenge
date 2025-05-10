@@ -40,7 +40,7 @@ Test the code for logical errors, and predict future errors to increase the perf
 - [ ] Detect Red and move forward without hitting the red object
 - [ ] Knock ball off of table and stop before edge
 
-**Progress reports:**
+## Progress reports:
 01/05/25
 
 (Tester) Samia - Assembled Chassis for the AV.
@@ -81,7 +81,7 @@ The software will require the following functionality
 - Logic of direction selection (quadrant 3)
 - Judge distance of red cylinders and move toward them without toppling them over. Finally driving over finish line and pushing ball off of table. (quadrant 4)
 
-**Pseudocode**
+## Pseudocode
 Create a forever loop to run the code
 
     check which quadrant
