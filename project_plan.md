@@ -23,10 +23,12 @@ Test the code for logical errors, and predict future errors to increase the perf
 | Date | Objectives | Due date | Item due | Conflicts | Tasks | Team Member |
 | ---- | ---------- | -------- | -------- | --------- | ----- | ----- |
 | 01/05/25 | Project Start | 04/05/25 | Completed Project Plan | None | Create project plan on gitlab for team to reference | David |
-| 06/05/25 | Core tasks | 08/05/25 | Prototype AV, Design Schematics, core code, basic tests | None | Assemble functional av, write core code for camera and servos, create tests for core tasks |
-| 06/05/25 | Core tasks | 08/05/25 | Prototype AV, Design Schematics, core code, basic tests | None | Assemble functional av | Samia, Jess |
-| 06/05/25 | Core tasks | 08/05/25 | Prototype AV, Design Schematics, core code, basic tests | None | Write core code | Jarred, Palash |
-| 06/05/25 | Core tasks | 08/05/25 | Prototype AV, Design Schematics, core code, basic tests | None | David |
+| 06/05/25 | Core tasks | 08/05/25 | Prototype AV, Design Schematics, core code, basic tests | None | Assemble functional AV, write core code for camera and servos, create tests for core tasks |
+| 06/05/25 | Core tasks | 08/05/25 | Prototype AV, Design Schematics, core code, basic tests | None | Assemble Camera servo and frame | AV | Samia |
+| 06/05/25 | Core tasks | 08/05/25 | Prototype AV, Design Schematics, core code, basic tests | None | Write core code | Jarred |
+| 06/05/25 | Core tasks | 08/05/25 | Prototype AV, Design Schematics, core code, basic tests | None | Test core code | Palash |
+| 06/05/25 | Core tasks | 08/05/25 | Prototype AV, Design Schematics, core code, basic tests | None | Assemble chassis | Jess |
+| 06/05/25 | Core tasks | 08/05/25 | Prototype AV, Design Schematics, core code, basic tests | None | Assemble Wheels | AV David |
 | 08/05/25 | Assemble AV | 08/05/25 | Prototype AV, code with network methods | None | Assemble running prototype, write methods for error calculation |
 | 08/05/25 | Assemble AV | 08/05/25 | Prototype AV, code with network methods | None | Assemble running prototype | Palash, Samia, Jess |
 | 08/05/25 | Assemble AV | 08/05/25 | Prototype AV, code with network methods | None | write methods for error calculation | Jarred, David |
@@ -44,13 +46,20 @@ Test the code for logical errors, and predict future errors to increase the perf
 | 20/05/25 | Open gate successfully and drive through |  22/05/25 | Working AV that can open and drive through a gate | None | Open gate from raspberry pi, Adjustments to camera to follow the line | 
 | 20/05/25 | Open gate successfully and drive through |  22/05/25 | Working AV that can open and drive through a gate | None | Open gate from raspberry pi | David | 
 | 20/05/25 | Open gate successfully and drive through |  22/05/25 | Working AV that can open and drive through a gate | None | write code to make camrea follow black line | Jarred |
-| 20/05/25 | Open gate successfully and drive through |  22/05/25 | Working AV that can open and drive through a gate | None | Test code for camera adjustment | Palash and samia |
-| 20/05/25 | Open gate successfully and drive through |  22/05/25 | Working AV that can open and drive through a gate | None | Adjust camrea on chassis | Jess |
+| 20/05/25 | Open gate successfully and drive through |  22/05/25 | Working AV that can open and drive through a gate | None | Test code for camera adjustment | Palash |
+| 20/05/25 | Open gate successfully and drive through |  22/05/25 | Working AV that can open and drive through a gate | None | Test code for following the line | samia |
+| 20/05/25 | Open gate successfully and drive through |  22/05/25 | Working AV that can open and drive through a gate | None | Adjust camera on chassis | Jess |
 | 22/05/25 | Make it through quadrant 3 | 27/05/25 | code to make a decision on when to turn | None | Code logic to detect when pixels are all black and make it turn. |
+| 22/05/25 | Make it through quadrant 3 | 27/05/25 | code to make a decision on when to turn | None | Code logic to detect when pixels are all black | Jarred |
+| 22/05/25 | Make it through quadrant 3 | 27/05/25 | code to make a decision on when to turn | None | Code logic to make a turn | Palash |
+| 22/05/25 | Make it through quadrant 3 | 27/05/25 | code to make a decision on when to turn | None | Test logic to detect a turn | Samia |
+| 22/05/25 | Make it through quadrant 3 | 27/05/25 | code to make a decision on when to turn | None | Test logic to make a turn | Jess |
+| 22/05/25 | Make it through quadrant 3 | 27/05/25 | code to make a decision on when to turn | None | Code logic to turn 90 degrees | David |
 | 29/05/25 | Make it through quadrant 4 | 03/06/25 | code to detect red object and move towards it | None | Code camera to detect red and determine distance from object, knock off the ball without falling off |
 | 29/05/25 | Make it through quadrant 4 | 03/06/25 | code to detect red object and move towards it | None | Code camera to detect red | Jarred |
 | 29/05/25 | Make it through quadrant 4 | 03/06/25 | code to detect red object and move towards it | None | Code camera to determine distance from object | David |
-| 29/05/25 | Make it through quadrant 4 | 03/06/25 | code to detect red object and move towards it | None | knock off the ball without falling off | Palash , Samia |
+| 29/05/25 | Make it through quadrant 4 | 03/06/25 | code to detect red object and move towards it | None | knock ball off table | Palash |
+| 29/05/25 | Make it through quadrant 4 | 03/06/25 | code to detect red object and move towards it | None | stop AV from falling off table | Samia |
 | 29/05/25 | Make it through quadrant 4 | 03/06/25 | code to detect red object and move towards it | None | write code to stop robot falling off table | Jess |
 | 05/06/25 | Robot testing at Lab B | 05/06/25 | Complete AV | None | Test AV on course |
 
