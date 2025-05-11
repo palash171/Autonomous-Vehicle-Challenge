@@ -32,11 +32,11 @@ Test the code for logical errors, and predict future errors to increase the perf
 | 08/05/25 | Assemble AV | 08/05/25 | Prototype AV, code with network methods | None | Assemble running prototype, write methods for error calculation |
 | 08/05/25 | Assemble AV | 08/05/25 | Prototype AV, code with network methods | None | Assemble running prototype | Palash, Samia, Jess |
 | 08/05/25 | Assemble AV | 08/05/25 | Prototype AV, code with network methods | None | write methods for error calculation | Jarred, David |
-| 13/05/25 | Test AV | 15/05/25 | 3D Printed Chassis, code to move wheels | None | Test prototype, assemble 3D Printed AV |AV, run code for gate and wheels |
-| 13/05/25 | Test AV | 15/05/25 | 3D Printed Chassis, code to move wheels | None | Test prototype, assemble 3D Printed AV |Test Prototype| Palash |
-| 13/05/25 | Test AV | 15/05/25 | 3D Printed Chassis, code to move wheels | None | Test prototype, assemble 3D Printed AV | Run code for gate | David |
-| 13/05/25 | Test AV | 15/05/25 | 3D Printed Chassis, code to move wheels | None | Test prototype, assemble 3D Printed AV | Run code for wheels Jarred |
-| 13/05/25 | Test AV | 15/05/25 | 3D Printed Chassis, code to move wheels | None | Test prototype, assemble 3D Printed AV | Assemble 3D Printed AV | Jess and Samia |
+| 13/05/25 | Test AV | 15/05/25 | 3D Printed Chassis, code to move wheels | None |AV, run code for gate and wheels |
+| 13/05/25 | Test AV | 15/05/25 | 3D Printed Chassis, code to move wheels | None |Test Prototype| Palash |
+| 13/05/25 | Test AV | 15/05/25 | 3D Printed Chassis, code to move wheels | None | Run code for gate | David |
+| 13/05/25 | Test AV | 15/05/25 | 3D Printed Chassis, code to move wheels | None | Run code for wheels Jarred |
+| 13/05/25 | Test AV | 15/05/25 | 3D Printed Chassis, code to move wheels | None | Assemble 3D Printed AV | Jess and Samia |
 | 15/05/25 | Test Line path | 20/05/25 | Code for Line path detection | None | Write code to detect error in black line, adjust motors to compensate. |
 | 15/05/25 | Test Line path | 20/05/25 | Code for Line path detection | None | Write code to detect error in black line | Jarred |
 | 15/05/25 | Test Line path | 20/05/25 | Code for Line path detection | None | Test code detect black line and check motors compensate | Palash |
