@@ -28,7 +28,7 @@ Test the code for logical errors, and predict future errors to increase the perf
 | 06/05/25 | Core tasks | 08/05/25 | Prototype AV, Design Schematics, core code, basic tests | None | Write core code | Jarred |
 | 06/05/25 | Core tasks | 08/05/25 | Prototype AV, Design Schematics, core code, basic tests | None | Test core code | Palash |
 | 06/05/25 | Core tasks | 08/05/25 | Prototype AV, Design Schematics, core code, basic tests | None | Assemble chassis | Jess |
-| 06/05/25 | Core tasks | 08/05/25 | Prototype AV, Design Schematics, core code, basic tests | None | Assemble Wheels | AV David |
+| 06/05/25 | Core tasks | 08/05/25 | Prototype AV, Design Schematics, core code, basic tests | None | Assemble Wheels | David |
 | 08/05/25 | Assemble AV | 08/05/25 | Prototype AV, code with network methods | None | Assemble running prototype, write methods for error calculation |
 | 08/05/25 | Assemble AV | 08/05/25 | Prototype AV, code with network methods | None | Assemble running prototype | Palash, Samia, Jess |
 | 08/05/25 | Assemble AV | 08/05/25 | Prototype AV, code with network methods | None | write methods for error calculation | Jarred, David |
