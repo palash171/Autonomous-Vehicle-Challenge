@@ -24,7 +24,7 @@ Test the code for logical errors, and predict future errors to increase the perf
 | ---- | ---------- | -------- | -------- | --------- | ----- | ----- |
 | 01/05/25 | Project Start | 04/05/25 | Completed Project Plan | None | Create project plan on gitlab for team to reference | David |
 | 06/05/25 | Core tasks | 08/05/25 | Prototype AV, Design Schematics, core code, basic tests | None | Assemble functional AV, write core code for camera and servos, create tests for core tasks |
-| 06/05/25 | Core tasks | 08/05/25 | Prototype AV, Design Schematics, core code, basic tests | None | Assemble Camera servo and frame | AV | Samia |
+| 06/05/25 | Core tasks | 08/05/25 | Prototype AV, Design Schematics, core code, basic tests | None | Assemble Camera servo and frame | Samia |
 | 06/05/25 | Core tasks | 08/05/25 | Prototype AV, Design Schematics, core code, basic tests | None | Write core code | Jarred |
 | 06/05/25 | Core tasks | 08/05/25 | Prototype AV, Design Schematics, core code, basic tests | None | Test core code | Palash |
 | 06/05/25 | Core tasks | 08/05/25 | Prototype AV, Design Schematics, core code, basic tests | None | Assemble chassis | Jess |
@@ -32,10 +32,10 @@ Test the code for logical errors, and predict future errors to increase the perf
 | 08/05/25 | Assemble AV | 08/05/25 | Prototype AV, code with network methods | None | Assemble running prototype, write methods for error calculation |
 | 08/05/25 | Assemble AV | 08/05/25 | Prototype AV, code with network methods | None | Assemble running prototype | Palash, Samia, Jess |
 | 08/05/25 | Assemble AV | 08/05/25 | Prototype AV, code with network methods | None | write methods for error calculation | Jarred, David |
-| 13/05/25 | Test AV | 15/05/25 | 3D Printed Chassis, code to move wheels | None |AV, run code for gate and wheels |
+| 13/05/25 | Test AV | 15/05/25 | 3D Printed Chassis, code to move wheels | None | run code for gate and wheels |
 | 13/05/25 | Test AV | 15/05/25 | 3D Printed Chassis, code to move wheels | None |Test Prototype| Palash |
 | 13/05/25 | Test AV | 15/05/25 | 3D Printed Chassis, code to move wheels | None | Run code for gate | David |
-| 13/05/25 | Test AV | 15/05/25 | 3D Printed Chassis, code to move wheels | None | Run code for wheels Jarred |
+| 13/05/25 | Test AV | 15/05/25 | 3D Printed Chassis, code to move wheels | None | Run code for wheels | Jarred |
 | 13/05/25 | Test AV | 15/05/25 | 3D Printed Chassis, code to move wheels | None | Assemble 3D Printed AV | Jess and Samia |
 | 15/05/25 | Test Line path | 20/05/25 | Code for Line path detection | None | Write code to detect error in black line, adjust motors to compensate. |
 | 15/05/25 | Test Line path | 20/05/25 | Code for Line path detection | None | Write code to detect error in black line | Jarred |
