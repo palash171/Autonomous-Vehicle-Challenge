@@ -20,16 +20,38 @@ Tester  - palash salot ( salotpala ) salotpala@myvuw.ac.nz
 Test the code for logical errors, and predict future errors to increase the performance of the Automated Vehichle.
 
 
-| Date | Objectives | Due date | Item due | Conflicts | Tasks |
-| ---- | ---------- | -------- | -------- | --------- | ----- |
-| 01/05/25 | Project Start | 04/05/25 | Completed Project Plan | None | Create project plan on gitlab for team to reference |
+| Date | Objectives | Due date | Item due | Conflicts | Tasks | Team Member |
+| ---- | ---------- | -------- | -------- | --------- | ----- | ----- |
+| 01/05/25 | Project Start | 04/05/25 | Completed Project Plan | None | Create project plan on gitlab for team to reference | David |
 | 06/05/25 | Core tasks | 08/05/25 | Prototype AV, Design Schematics, core code, basic tests | None | Assemble functional av, write core code for camera and servos, create tests for core tasks |
+| 06/05/25 | Core tasks | 08/05/25 | Prototype AV, Design Schematics, core code, basic tests | None | Assemble functional av | Samia, Jess |
+| 06/05/25 | Core tasks | 08/05/25 | Prototype AV, Design Schematics, core code, basic tests | None | Write core code | Jarred, Palash |
+| 06/05/25 | Core tasks | 08/05/25 | Prototype AV, Design Schematics, core code, basic tests | None | David |
 | 08/05/25 | Assemble AV | 08/05/25 | Prototype AV, code with network methods | None | Assemble running prototype, write methods for error calculation |
+| 08/05/25 | Assemble AV | 08/05/25 | Prototype AV, code with network methods | None | Assemble running prototype | Palash, Samia, Jess |
+| 08/05/25 | Assemble AV | 08/05/25 | Prototype AV, code with network methods | None | write methods for error calculation | Jarred, David |
 | 13/05/25 | Test AV | 15/05/25 | 3D Printed Chassis, code to move wheels | None | Test prototype, assemble 3D Printed AV |AV, run code for gate and wheels |
-| 15/05/25 | Test Line path | 20/05/25 | Code for Line path detection | None | Test code to detect error in black line, adjust motors to compensate. |
+| 13/05/25 | Test AV | 15/05/25 | 3D Printed Chassis, code to move wheels | None | Test prototype, assemble 3D Printed AV |Test Prototype| Palash |
+| 13/05/25 | Test AV | 15/05/25 | 3D Printed Chassis, code to move wheels | None | Test prototype, assemble 3D Printed AV | Run code for gate | David |
+| 13/05/25 | Test AV | 15/05/25 | 3D Printed Chassis, code to move wheels | None | Test prototype, assemble 3D Printed AV | Run code for wheels Jarred |
+| 13/05/25 | Test AV | 15/05/25 | 3D Printed Chassis, code to move wheels | None | Test prototype, assemble 3D Printed AV | Assemble 3D Printed AV | Jess and Samia |
+| 15/05/25 | Test Line path | 20/05/25 | Code for Line path detection | None | Write code to detect error in black line, adjust motors to compensate. |
+| 15/05/25 | Test Line path | 20/05/25 | Code for Line path detection | None | Write code to detect error in black line | Jarred |
+| 15/05/25 | Test Line path | 20/05/25 | Code for Line path detection | None | Test code detect black line and check motors compensate | Palash |
+| 15/05/25 | Test Line path | 20/05/25 | Code for Line path detection | None | Test AV for over correction | Samia |
+| 15/05/25 | Test Line path | 20/05/25 | Code for Line path detection | None | Create test conditions for AV | Jess |
+| 15/05/25 | Test Line path | 20/05/25 | Code for Line path detection | None | Write code for motors | David |
 | 20/05/25 | Open gate successfully and drive through |  22/05/25 | Working AV that can open and drive through a gate | None | Open gate from raspberry pi, Adjustments to camera to follow the line | 
+| 20/05/25 | Open gate successfully and drive through |  22/05/25 | Working AV that can open and drive through a gate | None | Open gate from raspberry pi | David | 
+| 20/05/25 | Open gate successfully and drive through |  22/05/25 | Working AV that can open and drive through a gate | None | write code to make camrea follow black line | Jarred |
+| 20/05/25 | Open gate successfully and drive through |  22/05/25 | Working AV that can open and drive through a gate | None | Test code for camera adjustment | Palash and samia |
+| 20/05/25 | Open gate successfully and drive through |  22/05/25 | Working AV that can open and drive through a gate | None | Adjust camrea on chassis | Jess |
 | 22/05/25 | Make it through quadrant 3 | 27/05/25 | code to make a decision on when to turn | None | Code logic to detect when pixels are all black and make it turn. |
 | 29/05/25 | Make it through quadrant 4 | 03/06/25 | code to detect red object and move towards it | None | Code camera to detect red and determine distance from object, knock off the ball without falling off |
+| 29/05/25 | Make it through quadrant 4 | 03/06/25 | code to detect red object and move towards it | None | Code camera to detect red | Jarred |
+| 29/05/25 | Make it through quadrant 4 | 03/06/25 | code to detect red object and move towards it | None | Code camera to determine distance from object | David |
+| 29/05/25 | Make it through quadrant 4 | 03/06/25 | code to detect red object and move towards it | None | knock off the ball without falling off | Palash , Samia |
+| 29/05/25 | Make it through quadrant 4 | 03/06/25 | code to detect red object and move towards it | None | write code to stop robot falling off table | Jess |
 | 05/06/25 | Robot testing at Lab B | 05/06/25 | Complete AV | None | Test AV on course |
 
 ## Milestones
