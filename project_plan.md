@@ -65,7 +65,7 @@ Test the code for logical errors, and predict future errors to increase the perf
 
 ## Milestones
 - [X] Complete Prototype
-- [ ] Assemble 3D Printed AV
+- [X] Assemble 3D Printed AV
 - [ ] Open Gate and drive through
 - [ ] Successfully make a turn
 - [ ] Detect Red and move forward without hitting the red object
