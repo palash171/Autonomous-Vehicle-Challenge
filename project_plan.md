@@ -64,7 +64,7 @@ Test the code for logical errors, and predict future errors to increase the perf
 | 05/06/25 | Robot testing at Lab B | 05/06/25 | Complete AV | None | Test AV on course |
 
 ## Milestones
-- [ ] Complete Prototype
+- [X] Complete Prototype
 - [ ] Assemble 3D Printed AV
 - [ ] Open Gate and drive through
 - [ ] Successfully make a turn
@@ -103,6 +103,14 @@ Test the code for logical errors, and predict future errors to increase the perf
 (Tester) Palash - Worked on assembling the camera mount and stabalizing the wheels.
 (Lead Code) Jarred - Worked on the code for opening the gate.
 (Tester) Samia - Redesign on attaching the battery to the base of the AV.
+
+13/05/25
+
+(Architect) Jess - Unable to attend because of cold.
+(Tester) Palash - mounted servos and installed camra mounts onto 3D Printed Chassis.
+(Tester) Samia -  Integrated old components into new AV 3D Printed chassis.
+(Coordinator) David - Fixed gate code to work properly, multiple successful gate opens.
+(Lead Code) Jarred - Wrote code for servos identifying the correct motors but wheels do not spin yet. Code for Gate opening function works.
 
 
 ## Software Design
