@@ -56,11 +56,11 @@ int whichQuadrent(){
 void update(){
 	take_picture();
 	update_screen();
-	hardware_exchange();
 	}
 void doMotors(){
 	set_motors(motor1,speed);
 	set_motors(motor2,speed);
+	hardware_exchange();
 	}
 
 
