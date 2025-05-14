@@ -7,7 +7,7 @@ vector<int> whiteVector; //setting up a vector to store all the white pixels.
 int directionArray[13];
 //setting up all the motors and their speeds
 unsigned char speed = 30;
-unsigned char motor1=1;
+unsigned char motor1=3;
 unsigned char motor2=2;
 unsigned char motorCamera=3;
 
