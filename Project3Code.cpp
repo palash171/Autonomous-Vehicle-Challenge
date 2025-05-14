@@ -5,6 +5,11 @@
 using namespace std;
 vector<int> whiteVector; //setting up a vector to store all the white pixels.
 int directionArray[13];
+//setting up all the motors and their speeds
+unsigned char speed = 34;
+unsigned char motor1=1;
+unsigned char motor2=2;
+unsigned char motorCamera=3;
 
 //function defining what a white pixel is will return either true or false
 //the threshold value will be used to compare the the current pixel with the current pixel is above the threshold it'll be classified as white.
@@ -17,7 +22,7 @@ bool isWhite(int row, int col, int threshold){
 
 //function defining what red pixel is, will return either true or false
 bool isRed(int row, int col){
-	if((int)get_pixel(row, col, 0)>(int)get_pixel(row, col, 1)*1.5) && (int)get_pixel(row, col, 0)>(int)get_pixel(row, col, 2)*1.5{
+	if(((int)get_pixel(row, col, 0)>(int)get_pixel(row, col, 1)*1.5) && (int)get_pixel(row, col, 0)>(int)get_pixel(row, col, 2)*1.5){
 		return true;
 		}
 	else{return false;}
@@ -25,13 +30,10 @@ bool isRed(int row, int col){
 //for determining the quadrent, will return either 1,2,3 or 4 for each different quadrent.
 int whichQuadrent(){
 	//currently leaving blank just for testing.
-	int connect = 0;
 	char message[15] = "Please";
 	int port=1023;
 	char address[12]="130.195.3.53"
-	while (connect != 1){
-	connect = connect_to_server(address, port);
-    }
+	connect_to_server(address, port);
 	send_to_server(message);
 	message = receive_from_server();
 	send_to_server(message);
@@ -56,6 +58,10 @@ void update(){
 	update_screen();
 	hardware_exchange();
 	}
+void doMotors(){
+	set_motors(speed,motor1);
+	set_motors(speed,motor2);
+	}
 
 
 
@@ -67,25 +73,18 @@ int main() {
 		directionArray[i] = count;
 		count++;
 		}
-	int init(int debug_level);
-	char motor1[5]="M1";//both placeholder values
-	char motor2[5]="M2";
-	char motorCamera[5]="M3";//again just a placeholder value 
+
 	
-	int err = init();
+	int err = init(0);
 	cout<<"Error: "<<err<<endl;
 	open_screen_stream();
+	doMotors();//setting the motors.
 	update();//intializing the array.
-	
 	bool continueLoop = true;
   
   
   // will continue forever for now.
 	while (continueLoop == true) {
-		char speed[5] = "34";
-		set_motors(speed,motor1);
-		set_motors(speed,motor2);
-		//set_motors(3, motorCamera); -this has been commented out as im scared we are going to turn it on and it'll suddenly start moving and break.
 		update();
 		int totWhite = 0;
 		int totRed = 0;
