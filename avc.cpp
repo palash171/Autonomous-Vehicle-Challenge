@@ -6,7 +6,7 @@ using namespace std;
 vector<int> whiteVector; //setting up a vector to store all the white pixels.
 int directionArray[13];
 //setting up all the motors and their speeds
-unsigned char speed = 34;
+unsigned char speed = 30;
 unsigned char motor1=1;
 unsigned char motor2=2;
 unsigned char motorCamera=3;
@@ -61,6 +61,7 @@ void doMotors(){
 	set_motors(motor1,speed);
 	set_motors(motor2,speed);
 	hardware_exchange();
+	sleep1(2000);
 	}
 
 
