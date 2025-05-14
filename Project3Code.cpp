@@ -32,7 +32,7 @@ int whichQuadrent(){
 	//currently leaving blank just for testing.
 	char message[15] = "Please";
 	int port=1023;
-	char address[15]="130.195.3.53"
+	char address[15]="130.195.3.53";
 	connect_to_server(address, port);
 	send_to_server(message);
 	message = receive_from_server();
