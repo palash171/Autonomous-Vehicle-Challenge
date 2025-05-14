@@ -1,0 +1,85 @@
+# Progress Report
+
+| Date | Objectives | Due date | Item due | Conflicts | Tasks | Team Member |
+| ---- | ---------- | -------- | -------- | --------- | ----- | ----- |
+| 01/05/25 | Project Start | 04/05/25 | Completed Project Plan | None | Create project plan on gitlab for team to reference | David |
+| 06/05/25 | Core tasks | 08/05/25 | Prototype AV, Design Schematics, core code, basic tests | None | Assemble functional AV, write core code for camera and servos, create tests for core tasks |
+| 06/05/25 | Core tasks | 08/05/25 | Prototype AV, Design Schematics, core code, basic tests | None | Assemble Camera servo and frame | Samia |
+| 06/05/25 | Core tasks | 08/05/25 | Prototype AV, Design Schematics, core code, basic tests | None | Write core code | Jarred |
+| 06/05/25 | Core tasks | 08/05/25 | Prototype AV, Design Schematics, core code, basic tests | None | Test core code | Palash |
+| 06/05/25 | Core tasks | 08/05/25 | Prototype AV, Design Schematics, core code, basic tests | None | Assemble chassis | Jess |
+| 06/05/25 | Core tasks | 08/05/25 | Prototype AV, Design Schematics, core code, basic tests | None | Assemble Wheels | David |
+| 08/05/25 | Assemble AV | 08/05/25 | Prototype AV, code with network methods | None | Assemble running prototype, write methods for error calculation |
+| 08/05/25 | Assemble AV | 08/05/25 | Prototype AV, code with network methods | None | Assemble running prototype | Palash, Samia, Jess |
+| 08/05/25 | Assemble AV | 08/05/25 | Prototype AV, code with network methods | None | write methods for error calculation | Jarred, David |
+| 13/05/25 | Test AV | 15/05/25 | 3D Printed Chassis, code to move wheels | None | run code for gate and wheels |
+| 13/05/25 | Test AV | 15/05/25 | 3D Printed Chassis, code to move wheels | None |Test Prototype| Palash |
+| 13/05/25 | Test AV | 15/05/25 | 3D Printed Chassis, code to move wheels | None | Run code for gate | David |
+| 13/05/25 | Test AV | 15/05/25 | 3D Printed Chassis, code to move wheels | None | Run code for wheels | Jarred |
+| 13/05/25 | Test AV | 15/05/25 | 3D Printed Chassis, code to move wheels | None | Assemble 3D Printed AV | Jess and Samia |
+| 20/05/25 | Open gate successfully and drive through |  22/05/25 | Working AV that can open and drive through a gate | None | Open gate from raspberry pi, Adjustments to camera to follow the line | 
+| 20/05/25 | Open gate successfully and drive through |  22/05/25 | Working AV that can open and drive through a gate | None | Open gate from raspberry pi | David | 
+| 20/05/25 | Open gate successfully and drive through |  22/05/25 | Working AV that can open and drive through a gate | None | write code to make camrea follow black line | Jarred |
+| 20/05/25 | Open gate successfully and drive through |  22/05/25 | Working AV that can open and drive through a gate | None | Test code for camera adjustment | Palash |
+| 20/05/25 | Open gate successfully and drive through |  22/05/25 | Working AV that can open and drive through a gate | None | Test code for following the line | samia |
+| 20/05/25 | Open gate successfully and drive through |  22/05/25 | Working AV that can open and drive through a gate | None | Adjust camera on chassis | Jess |
+| 15/05/25 | Test Line path | 20/05/25 | Code for Line path detection | None | Write code to detect error in black line, adjust motors to compensate. |
+| 15/05/25 | Test Line path | 20/05/25 | Code for Line path detection | None | Write code to detect error in black line | Jarred |
+| 15/05/25 | Test Line path | 20/05/25 | Code for Line path detection | None | Test code detect black line and check motors compensate | Palash |
+| 15/05/25 | Test Line path | 20/05/25 | Code for Line path detection | None | Test AV for over correction | Samia |
+| 15/05/25 | Test Line path | 20/05/25 | Code for Line path detection | None | Create test conditions for AV | Jess |
+| 15/05/25 | Test Line path | 20/05/25 | Code for Line path detection | None | Write code for motors | David |
+| 22/05/25 | Make it through quadrant 3 | 27/05/25 | code to make a decision on when to turn | None | Code logic to detect when pixels are all black and make it turn. |
+| 22/05/25 | Make it through quadrant 3 | 27/05/25 | code to make a decision on when to turn | None | Code logic to detect when pixels are all black | Jarred |
+| 22/05/25 | Make it through quadrant 3 | 27/05/25 | code to make a decision on when to turn | None | Code logic to make a turn | Palash |
+| 22/05/25 | Make it through quadrant 3 | 27/05/25 | code to make a decision on when to turn | None | Test logic to detect a turn | Samia |
+| 22/05/25 | Make it through quadrant 3 | 27/05/25 | code to make a decision on when to turn | None | Test logic to make a turn | Jess |
+| 22/05/25 | Make it through quadrant 3 | 27/05/25 | code to make a decision on when to turn | None | Code logic to turn 90 degrees | David |
+| 29/05/25 | Make it through quadrant 4 | 03/06/25 | code to detect red object and move towards it | None | Code camera to detect red and determine distance from object, knock off the ball without falling off |
+| 29/05/25 | Make it through quadrant 4 | 03/06/25 | code to detect red object and move towards it | None | Code camera to detect red | Jarred |
+| 29/05/25 | Make it through quadrant 4 | 03/06/25 | code to detect red object and move towards it | None | Code camera to determine distance from object | David |
+| 29/05/25 | Make it through quadrant 4 | 03/06/25 | code to detect red object and move towards it | None | knock ball off table | Palash |
+| 29/05/25 | Make it through quadrant 4 | 03/06/25 | code to detect red object and move towards it | None | stop AV from falling off table | Samia |
+| 29/05/25 | Make it through quadrant 4 | 03/06/25 | code to detect red object and move towards it | None | write code to stop robot falling off table | Jess |
+| 05/06/25 | Robot testing at Lab B | 05/06/25 | Complete AV | None | Test AV on course |
+
+## Progress reports:
+01/05/25
+
+(Tester) Samia - Assembled Chassis for the AV.
+(Tester) Palash - Assembled wheels for AV.
+(Architect) Jess - Assembled Chassis for AV.
+(Project Coordinator) David - Assembled Servos for AV.
+(Code Lead) Jarred - coded main structure of program to calculate red, white, and black pixels and add to array.
+
+04/05/25
+
+(Tester) Palash - Worked on the code for AV with Jarrad.
+(Architect) Jess - Helped assemble the prototype, with Samia.
+(Code Lead) Jarred - coded up logic for motors.
+(Project Coordinator) David - chose front wheel for AV and camera mount prototype.
+(Tester) Samia - Attached servos and camera mounts to the chassis.
+
+06/05/25
+
+(Architect) Jess - Attached servos to base.
+(Project Coordinator) David - Modified chassis for stability.
+(Tester) Samia - Attached battery to chassis.
+(Tester) Palash - Worked on code with Jarred
+(Lead Code) Jarred - Designed code for error correction.
+
+08/05/25
+
+(Coordinator) David - Worked on code for calculating error correction.
+(Architect) Jess - Worked on assembling the front wheel and strengthening the wheels.
+(Tester) Palash - Worked on assembling the camera mount and stabalizing the wheels.
+(Lead Code) Jarred - Worked on the code for opening the gate.
+(Tester) Samia - Redesign on attaching the battery to the base of the AV.
+
+13/05/25
+
+(Architect) Jess - Unable to attend because of cold.
+(Tester) Palash - mounted servos and installed camra mounts onto 3D Printed Chassis.
+(Tester) Samia -  Integrated old components into new AV 3D Printed chassis.
+(Coordinator) David - Fixed gate code to work properly, multiple successful gate opens.
+(Lead Code) Jarred - Wrote code for servos identifying the correct motors but wheels do not spin yet. Code for Gate opening function works.
