@@ -59,8 +59,8 @@ void update(){
 	hardware_exchange();
 	}
 void doMotors(){
-	set_motors(speed,motor1);
-	set_motors(speed,motor2);
+	set_motors(motor1,speed);
+	set_motors(motor2,speed);
 	}
 
 
