@@ -35,7 +35,7 @@ int whichQuadrent(){
 	char address[15]="130.195.3.53";
 	connect_to_server(address, port);
 	send_to_server(message);
-	message = receive_from_server();
+	receive_from_server(message);
 	send_to_server(message);
 	return 0;
 	}
