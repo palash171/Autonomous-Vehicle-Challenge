@@ -1,7 +1,7 @@
 # Progress Report
 
-| Date | Objectives | Due date | Item due | Conflicts | Tasks | Team Member |
-| ---- | ---------- | -------- | -------- | --------- | ----- | ----- |
+| Date | Objectives | Due date | Item due | Conflicts | Tasks | Team Member | Actual progress as per 22 of May |
+| -------- | -------- | -------- | -------- | --------- | -------- | -------- | -------- |
 | 01/05/25 | Project Start | 04/05/25 | Completed Project Plan | None | Create project plan on gitlab for team to reference | David |
 | 06/05/25 | Core tasks | 08/05/25 | Prototype AV, Design Schematics, core code, basic tests | None | Assemble functional AV, write core code for camera and servos, create tests for core tasks |
 | 06/05/25 | Core tasks | 08/05/25 | Prototype AV, Design Schematics, core code, basic tests | None | Assemble Camera servo and frame | Samia |
