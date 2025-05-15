@@ -1,7 +1,7 @@
 # To Do List
 Date: 13/05/25
 ## Test Prototype
-- [ ] Test prototype wheels move forward
+- [X] Test prototype wheels move forward
 - [ ] Test prototype wheels move backwards
 - [ ] Test prototype wheels turn left
 - [ ] Test prototype wheels turn right
