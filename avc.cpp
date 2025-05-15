@@ -61,6 +61,7 @@ void update(){
 void doMotors(){
 	set_motors(motor1,speed);
 	set_motors(motor2,speed);
+	set_motors(motorCamera, speed);
 	}
 
 
