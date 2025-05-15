@@ -7,6 +7,7 @@ vector<int> whiteVector; //setting up a vector to store all the white pixels.
 int directionArray[13];
 //setting up all the motors and their speeds
 unsigned char speed = 30;
+unsigned char speed2 = 65;
 unsigned char motor1=1;
 unsigned char motor2=2;
 unsigned char motorCamera=3;
@@ -61,7 +62,7 @@ void update(){
 void doMotors(){
 	set_motors(motor1,speed);
 	set_motors(motor2,speed);
-	set_motors(motorCamera, speed);
+	set_motors(motorCamera, speed2);
 	}
 
 
