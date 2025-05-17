@@ -95,7 +95,7 @@ int main() {
 		for (int col = 0; col < 320; col++) {
 			if(isBlack(row,col, 50) == true){
 				totBlack+=1;
-				whiteVector.push_back(0);
+				whiteVector.push_back(1);
 				
 				}
 			else if(isRed(row,col) == true){
@@ -103,19 +103,24 @@ int main() {
 				}
 			else{
 				totWhite+=1;
-				whiteVector.push_back(1);
+				whiteVector.push_back(0);
 				}
-			
-		}	
+		}
+		
 	}
+	
 	cout<<whiteVector.size()<<endl;
 	//couts just for testing, will most likely change later.
 	cout<<" Total Blackness: "<<totBlack<<endl;
 	cout<<" Total Whiteness: "<<totWhite<<endl;
 	cout<<" Total Redness:" <<totRed<<endl;
+	if(totBlack>6000){continueLoop = false;}
 	sleep1(1000/60); // slow down a bit to make display easier
 	
   }  
+  for(int i=0; i<whiteVector.size(); i++){
+	  cout<whiteVector.at(i);
+	  }
   close_screen_stream();
   
   return 0;
