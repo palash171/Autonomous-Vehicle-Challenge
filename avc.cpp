@@ -119,7 +119,7 @@ int main() {
 	
   }  
   for(int i=0; i<whiteVector.size(); i++){
-	  cout<whiteVector.at(i);
+	  cout<<whiteVector.at(i)<<endl;
 	  }
   close_screen_stream();
   
