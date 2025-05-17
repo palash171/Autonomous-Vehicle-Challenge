@@ -12,10 +12,10 @@ unsigned char motor1=1;
 unsigned char motor2=2;
 unsigned char motorCamera=3;
 
-//function defining what a white pixel is will return either true or false
-//the threshold value will be used to compare the the current pixel with the current pixel is above the threshold it'll be classified as white.
-bool isWhite(int row, int col, int threshold){
-	if((int)get_pixel(row, col, 0)>threshold && (int)get_pixel(row, col, 1)>threshold && (int)get_pixel(row, col, 2)>threshold){
+//function defining what a black pixel is will return either true or false
+//the threshold value will be used to compare the the current pixel with the current pixel is below the threshold it'll be classified as black.
+bool isBlack(int row, int col, int threshold){
+	if((int)get_pixel(row, col, 0)<threshold && (int)get_pixel(row, col, 1)<threshold && (int)get_pixel(row, col, 2)<threshold){
 		return true;
 		}
 	else{return false;}
@@ -30,7 +30,6 @@ bool isRed(int row, int col){
 }
 //for determining the quadrent, will return either 1,2,3 or 4 for each different quadrent.
 int whichQuadrent(){
-	//currently leaving blank just for testing.
 	char message[15] = "Please";
 	int port=1023;
 	char address[15]="130.195.3.53";
@@ -94,8 +93,8 @@ int main() {
     // for all pixels in latest image
     for (int row = 70 ; row < 240 ; row++) {	
 		for (int col = 0; col < 320; col++) {
-			if(isWhite(row,col, 225) == true){
-				totWhite+=1;
+			if(isBlack(row,col, 22) == true){
+				totBlack+=1;
 				whiteVector.push_back(0);
 				
 				}
@@ -103,7 +102,7 @@ int main() {
 				totRed+=1;
 				}
 			else{
-				totBlack+=1;
+				totWhite+=1;
 				whiteVector.push_back(1);
 				}
 			
