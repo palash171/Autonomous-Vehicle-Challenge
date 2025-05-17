@@ -116,7 +116,7 @@ int main() {
 	cout<<" Total Redness:" <<totRed<<endl;
 	if(totBlack>6000){continueLoop = false;}
 	sleep1(1000/60); // slow down a bit to make display easier
-	
+	whiteVector.clear();
   }  
   for(int i=0; i<whiteVector.size(); i++){
 	  cout<<whiteVector.at(i)<<endl;
