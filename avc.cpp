@@ -4,13 +4,7 @@
 
 using namespace std;
 vector<int> whiteVector; //setting up a vector to store all the white pixels.
-int directionArray[13];
-//setting up all the motors and their speeds
-unsigned char speed = 30;
-unsigned char speed2 = 65;
-unsigned char motor1=1;
-unsigned char motor2=2;
-unsigned char motorCamera=3;
+int directionArray[170];
 
 //function defining what a black pixel is will return either true or false
 //the threshold value will be used to compare the the current pixel with the current pixel is below the threshold it'll be classified as black.
@@ -58,28 +52,19 @@ void update(){
 	update_screen();
 	hardware_exchange();
 	}
-void doMotors(){
-	set_motors(motor1,speed);
-	set_motors(motor2,speed);
-	set_motors(motorCamera, speed2);
+void doMotors(unsigned char m1s, unsigned char m2s, unsigned char m3s){
+	set_motors(1,m1s);
+	set_motors(5,m2s);
+	set_motors(3, m3s);
 	}
 
 
 
 int main() {
-	
-	int count = -6;
-	//setting up the array to compare to the vector to figure out whether something is left or right.
-	for(int i=0; i<=12; i++){
-		directionArray[i] = count;
-		count++;
-		}
-
-	
 	int err = init(0);
 	cout<<"Error: "<<err<<endl;
 	open_screen_stream();
-	doMotors();//setting the motors.
+	doMotors(30, 30, 65);//setting the motors.
 	update();//intializing the array.
 	bool continueLoop = true;
   
@@ -109,17 +94,26 @@ int main() {
 		}
 		
 	}
+
+    for (int row = 70 ; row < 240 ; row++) {
+		int comparison = 0;	
+		for (int col = 0; col < 320; col++) {
+			comparison += col;
+		}
+		directionArray[row] = comparison;
+	}
+	
 	
 	cout<<whiteVector.size()<<endl;
 	//couts just for testing, will most likely change later.
 	cout<<" Total Blackness: "<<totBlack<<endl;
 	cout<<" Total Whiteness: "<<totWhite<<endl;
 	cout<<" Total Redness:" <<totRed<<endl;
-	if(totBlack>6000){continueLoop = false;}
 	sleep1(1000/60); // slow down a bit to make display easier
+	if(totBlack > 600){continueLoop = false;}
   }  
-  for(int i=0; i<whiteVector.size(); i++){
-	  cout<<whiteVector.at(i)<<endl;
+  for(int i = 0; i<170; i++){
+		cout<<directionArray[i]<<endl;
 	  }
   close_screen_stream();
   
