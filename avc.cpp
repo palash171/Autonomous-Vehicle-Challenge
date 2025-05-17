@@ -93,7 +93,7 @@ int main() {
     // for all pixels in latest image
     for (int row = 70 ; row < 240 ; row++) {	
 		for (int col = 0; col < 320; col++) {
-			if(isBlack(row,col, 22) == true){
+			if(isBlack(row,col, 50) == true){
 				totBlack+=1;
 				whiteVector.push_back(0);
 				
