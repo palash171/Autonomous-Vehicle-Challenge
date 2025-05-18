@@ -109,12 +109,19 @@ int main() {
 	cout<<" Total Blackness: "<<totBlack<<endl;
 	cout<<" Total Whiteness: "<<totWhite<<endl;
 	cout<<" Total Redness:" <<totRed<<endl;
-	sleep1(1000/60); // slow down a bit to make display easier
-	if(totBlack > 600){continueLoop = false;}
-  }  
-  for(int i = 0; i<170; i++){
-		cout<<directionArray[i]<<endl;
+	int errorCorrection = 0;
+	  for(int i = 0; i<170; i++){
+		if(i<60 && directionArray[i] > 0){
+				errorCorrection -=1;
+			}
+		if(i>110 && directionArray[i] > 0){
+			errorCorrection += 1;
+			}
 	  }
+	 cout<<errorCorrection<<endl;
+	sleep1(1000/60); // slow down a bit to make display easier
+  }  
+
   close_screen_stream();
   
   return 0;
