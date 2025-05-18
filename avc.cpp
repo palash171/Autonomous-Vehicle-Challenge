@@ -124,6 +124,9 @@ int main() {
 		if(i>110 && directionArray.at(i) > 0){
 			errorCorrection += 1;
 			}
+		if(i>60 && i<110 && directionArray.at(i) == 0){
+			errorCorrection = 0;
+			}
 	  }
 	 cout<<errorCorrection<<endl;
 	sleep1(1000/60); // slow down a bit to make display easier
