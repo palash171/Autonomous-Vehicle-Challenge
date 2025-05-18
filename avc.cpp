@@ -101,6 +101,7 @@ int main() {
 	for(int i=0; i<whiteVector.size(); i++){
 		if(counter<170){
 				addUp += whiteVector[i];
+				counter ++;
 			}
 		else{
 				counter = 0;
