@@ -118,10 +118,10 @@ int main() {
 	cout<<" Total Redness:" <<totRed<<endl;
 	int errorCorrection = 0;
 	  for(int i = 0; i<directionArray.size(); i++){
-		if(i<60 && directionArray.at(i) > 0){
+		if(i<109 && directionArray.at(i) > 0){
 				errorCorrection -=1;
 			}
-		if(i>110 && directionArray.at(i) > 0){
+		if(i>209 && directionArray.at(i) > 0){
 			errorCorrection += 1;
 			}
 	  }
