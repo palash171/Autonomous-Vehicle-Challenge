@@ -99,7 +99,7 @@ int main() {
 	int counter = 0;
 	int addUp = 0;
 	for(int i=0; i<whiteVector.size(); i++){
-		if(counter<170){
+		if(counter<318){
 				addUp += whiteVector.at(i);
 				counter ++;
 			}
