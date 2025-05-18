@@ -37,18 +37,18 @@ Test the code for logical errors, and predict future errors to increase the perf
 | 13/05/25 | Test AV | 15/05/25 | 3D Printed Chassis, code to move wheels | None | Run code for gate | David |
 | 13/05/25 | Test AV | 15/05/25 | 3D Printed Chassis, code to move wheels | None | Run code for wheels | Jarred |
 | 13/05/25 | Test AV | 15/05/25 | 3D Printed Chassis, code to move wheels | None | Assemble 3D Printed AV | Jess and Samia |
-| 20/05/25 | Open gate successfully and drive through |  22/05/25 | Working AV that can open and drive through a gate | None | Open gate from raspberry pi, Adjustments to camera to follow the line | 
-| 20/05/25 | Open gate successfully and drive through |  22/05/25 | Working AV that can open and drive through a gate | None | Open gate from raspberry pi | David | 
-| 20/05/25 | Open gate successfully and drive through |  22/05/25 | Working AV that can open and drive through a gate | None | write code to make camrea follow black line | Jarred |
-| 20/05/25 | Open gate successfully and drive through |  22/05/25 | Working AV that can open and drive through a gate | None | Test code for camera adjustment | Palash |
-| 20/05/25 | Open gate successfully and drive through |  22/05/25 | Working AV that can open and drive through a gate | None | Test code for following the line | samia |
-| 20/05/25 | Open gate successfully and drive through |  22/05/25 | Working AV that can open and drive through a gate | None | Adjust camera on chassis | Jess |
 | 15/05/25 | Test Line path | 20/05/25 | Code for Line path detection | None | Write code to detect error in black line, adjust motors to compensate. |
 | 15/05/25 | Test Line path | 20/05/25 | Code for Line path detection | None | Write code to detect error in black line | Jarred |
 | 15/05/25 | Test Line path | 20/05/25 | Code for Line path detection | None | Test code detect black line and check motors compensate | Palash |
 | 15/05/25 | Test Line path | 20/05/25 | Code for Line path detection | None | Test AV for over correction | Samia |
 | 15/05/25 | Test Line path | 20/05/25 | Code for Line path detection | None | Create test conditions for AV | Jess |
 | 15/05/25 | Test Line path | 20/05/25 | Code for Line path detection | None | Write code for motors | David |
+| 20/05/25 | Open gate successfully and drive through |  22/05/25 | Working AV that can open and drive through a gate | None | Open gate from raspberry pi, Adjustments to camera to follow the line | 
+| 20/05/25 | Open gate successfully and drive through |  22/05/25 | Working AV that can open and drive through a gate | None | Open gate from raspberry pi | David | 
+| 20/05/25 | Open gate successfully and drive through |  22/05/25 | Working AV that can open and drive through a gate | None | write code to make camrea follow black line | Jarred |
+| 20/05/25 | Open gate successfully and drive through |  22/05/25 | Working AV that can open and drive through a gate | None | Test code for camera adjustment | Palash |
+| 20/05/25 | Open gate successfully and drive through |  22/05/25 | Working AV that can open and drive through a gate | None | Test code for following the line | samia |
+| 20/05/25 | Open gate successfully and drive through |  22/05/25 | Working AV that can open and drive through a gate | None | Adjust camera on chassis | Jess |
 | 22/05/25 | Make it through quadrant 3 | 27/05/25 | code to make a decision on when to turn | None | Code logic to detect when pixels are all black and make it turn. |
 | 22/05/25 | Make it through quadrant 3 | 27/05/25 | code to make a decision on when to turn | None | Code logic to detect when pixels are all black | Jarred |
 | 22/05/25 | Make it through quadrant 3 | 27/05/25 | code to make a decision on when to turn | None | Code logic to make a turn | Palash |
