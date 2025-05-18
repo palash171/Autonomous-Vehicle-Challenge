@@ -100,7 +100,7 @@ int main() {
 	int addUp = 0;
 	for(int i=0; i<whiteVector.size(); i++){
 		if(counter<170){
-				addUp += whiteVector[i];
+				addUp += whiteVector.at(i);
 				counter ++;
 			}
 		else{
@@ -111,7 +111,7 @@ int main() {
 		}
 	
 	
-	cout<<whiteVector.size()<<endl;
+	cout<<directionArray.size()<<endl;
 	//couts just for testing, will most likely change later.
 	cout<<" Total Blackness: "<<totBlack<<endl;
 	cout<<" Total Whiteness: "<<totWhite<<endl;
