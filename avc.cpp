@@ -95,15 +95,7 @@ int main() {
 		}
 		
 	}
-	int iteration = 0;
-    for (int row = 70 ; row < 240 ; row++) {
-		int comparison = 0;	
-		for (int col = 0; col < 320; col++) {
-			iteration++;
-			comparison += whiteVector.at(row*col);
-		}
-		directionArray[row] = comparison;
-	}
+
 	
 	
 	cout<<whiteVector.size()<<endl;
