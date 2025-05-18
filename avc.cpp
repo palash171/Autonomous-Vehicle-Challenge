@@ -99,7 +99,7 @@ int main() {
 		int comparison = 0;	
 		for (int col = 0; col < 320; col++) {
 			iteration++;
-			comparison += whiteVector.get(iteration);
+			comparison += whiteVector.at(iteration);
 		}
 		directionArray[row] = comparison;
 	}
