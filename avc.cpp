@@ -94,11 +94,12 @@ int main() {
 		}
 		
 	}
-
+	int iteration = 0;
     for (int row = 70 ; row < 240 ; row++) {
 		int comparison = 0;	
 		for (int col = 0; col < 320; col++) {
-			comparison += col;
+			iteration++;
+			comparison += whiteVector.get(iteration);
 		}
 		directionArray[row] = comparison;
 	}
