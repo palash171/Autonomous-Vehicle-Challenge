@@ -100,7 +100,7 @@ int main() {
 		int comparison = 0;	
 		for (int col = 0; col < 320; col++) {
 			iteration++;
-			comparison += whiteVector.at(iteration);
+			comparison += whiteVector.at(row*col);
 		}
 		directionArray[row] = comparison;
 	}
