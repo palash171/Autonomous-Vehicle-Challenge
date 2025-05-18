@@ -106,7 +106,6 @@ int main() {
 		else{
 				counter = 0;
 				directionArray.push_back(addUp);
-				cout<<addUp<<endl;
 				addUp = 0;
 			}
 		}
