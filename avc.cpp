@@ -86,6 +86,7 @@ int main() {
 				}
 			else if(isRed(row,col) == true){
 				totRed+=1;
+				whiteVector.push_back(0);
 				}
 			else{
 				totWhite+=1;
