@@ -79,7 +79,7 @@ int main() {
 		int totBlack = 0;
     // for all pixels in latest image
     for (int row = 0 ; row < 240 ; row++) {	
-		for (int col = 160; col < 320; col++) {
+		for (int col = 0; col < 320; col++) {
 			if(isBlack(row,col, 50) == true){
 				totBlack+=1;
 				whiteVector.push_back(1);
@@ -99,7 +99,7 @@ int main() {
 	int counter = 0;
 	int addUp = 0;
 	for(int i=0; i<whiteVector.size(); i++){
-		if(counter<159){
+		if(counter<319){
 				addUp += whiteVector.at(i);
 				counter ++;
 			}
@@ -118,13 +118,13 @@ int main() {
 	cout<<" Total Redness:" <<totRed<<endl;
 	int errorCorrection = 0;
 	  for(int i = 0; i<directionArray.size(); i++){
-		if(i<105 && directionArray.at(i) > 10){
+		if(i<159 && directionArray.at(i) > 5){
 				errorCorrection -= 1;
 			}
-		if(i>125 && directionArray.at(i) > 10){
+		if(i>164 && directionArray.at(i) > 5){
 			errorCorrection += 1;
 			}
-		if(i>105 && i<125 && directionArray.at(i) == 0){
+		if(i>159 && i<164 && directionArray.at(i) > 30){
 			errorCorrection = 0;
 			}
 	  }
