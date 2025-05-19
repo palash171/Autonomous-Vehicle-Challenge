@@ -80,7 +80,7 @@ int main() {
     // for all pixels in latest image
     for (int row = 0 ; row < 240 ; row++) {	
 		for (int col = 0; col < 320; col++) {
-			if(isBlack(row,col, 50) == true){
+			if(isBlack(row,col, 20) == true){
 				totBlack+=1;
 				whiteVector.push_back(1);
 				
@@ -119,7 +119,7 @@ int main() {
 	int errorCorrection = 0;
 	  for(int i = 0; i<directionArray.size(); i++){
 		  cout<<directionArray.at(i);
-		if(i<60 && directionArray.at(i) > 5){
+		if(i<159 && directionArray.at(i) > 5){
 				errorCorrection -= 1;
 			}
 		if(i>160 && directionArray.at(i) > 5){
