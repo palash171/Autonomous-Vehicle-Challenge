@@ -3,21 +3,21 @@
 | Date | Objectives | Due date | Item due | Conflicts | Tasks | Team Member | Actual progress as per 22 of May |
 | -------- | -------- | -------- | -------- | --------- | -------- | -------- | -------- |
 | 01/05/25 | Project Start | 04/05/25 | Completed Project Plan | None | Create project plan on gitlab for team to reference | David |
-| 06/05/25 | Core tasks | 08/05/25 | Prototype AV, Design Schematics, core code, basic tests | None | Assemble functional AV, write core code for camera and servos, create tests for core tasks | Building prototype from scrap mechano |
+| 06/05/25 | Core tasks | 08/05/25 | Prototype AV, Design Schematics, core code, basic tests | None | Assemble functional AV, write core code for camera and servos, create tests for core tasks | | Building prototype from scrap mechano. |
 | 06/05/25 | Core tasks | 08/05/25 | Prototype AV, Design Schematics, core code, basic tests | None | Assemble Camera servo and frame | Samia | Attached battery to chassis |
 | 06/05/25 | Core tasks | 08/05/25 | Prototype AV, Design Schematics, core code, basic tests | None | Write core code | Jarred | Designed code for error correction |
 | 06/05/25 | Core tasks | 08/05/25 | Prototype AV, Design Schematics, core code, basic tests | None | Test core code | Palash | Worked on core code with Jarred |
 | 06/05/25 | Core tasks | 08/05/25 | Prototype AV, Design Schematics, core code, basic tests | None | Assemble chassis | Jess | Mounted servos to base |
 | 06/05/25 | Core tasks | 08/05/25 | Prototype AV, Design Schematics, core code, basic tests | None | Assemble Wheels | David | Modified chassis for stability |
-| 08/05/25 | Assemble AV | 08/05/25 | Prototype AV, code with network methods | None | Assemble running prototype, write methods for error calculation | Prototype assembled |
+| 08/05/25 | Assemble AV | 08/05/25 | Prototype AV, code with network methods | None | Assemble running prototype, write methods for error calculation | | Prototype assembled |
 | 08/05/25 | Assemble AV | 08/05/25 | Prototype AV, code with network methods | None | Assemble running prototype | Palash, Samia, Jess | stabalizing the wheels, attaching the battery, assembling the fron wheel and strengthening the rear wheels |
 | 08/05/25 | Assemble AV | 08/05/25 | Prototype AV, code with network methods | None | write methods for error calculation | Jarred, David | Worked on code for opening the gate and got an error code for the ip address | 
-| 13/05/25 | Test AV | 15/05/25 | 3D Printed Chassis, code to move wheels | None | run code for gate and wheels | Code for wheels did not run, gate opened | 
+| 13/05/25 | Test AV | 15/05/25 | 3D Printed Chassis, code to move wheels | None | run code for gate and wheels | | Code for wheels did not run, gate opened | 
 | 13/05/25 | Test AV | 15/05/25 | 3D Printed Chassis, code to move wheels | None |Test Prototype| Palash | Mounted servos and installed camera onto 3D Printed chassis |
 | 13/05/25 | Test AV | 15/05/25 | 3D Printed Chassis, code to move wheels | None | Run code for gate | David | Fixed gate code to work properly |
 | 13/05/25 | Test AV | 15/05/25 | 3D Printed Chassis, code to move wheels | None | Run code for wheels | Jarred | Wrote code for servos and identified the motors, but code did not rotate the servos |
 | 13/05/25 | Test AV | 15/05/25 | 3D Printed Chassis, code to move wheels | None | Assemble 3D Printed AV | Jess and Samia | Jess sick unable to attend and Samia transfered the old components to the new 3D Printed Chassis |
-| 15/05/25 | Test Line path | 20/05/25 | Code for Line path detection | None | Write code to detect error in black line, adjust motors to compensate. | Fixed servos to spin correctly and set up remote access to the pi |
+| 15/05/25 | Test Line path | 20/05/25 | Code for Line path detection | None | Write code to detect error in black line, adjust motors to compensate. | | Fixed servos to spin correctly and set up remote access to the pi |
 | 15/05/25 | Test Line path | 20/05/25 | Code for Line path detection | None | Write code to detect error in black line | Jarred | Fixed code for servos and got all three spinning |
 | 15/05/25 | Test Line path | 20/05/25 | Code for Line path detection | None | Test code detect black line and check motors compensate | Palash | centering camera for AV |
 | 15/05/25 | Test Line path | 20/05/25 | Code for Line path detection | None | Test AV for over correction | Samia | installed the Pi into the center of the chassis |
