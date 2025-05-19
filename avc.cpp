@@ -99,7 +99,7 @@ int main() {
 	int counter = 0;
 	int addUp = 0;
 	for(int i=0; i<whiteVector.size(); i++){
-		if(counter<319){
+		if(counter<320){
 				addUp += whiteVector.at(i);
 				counter ++;
 			}
@@ -126,7 +126,7 @@ int main() {
 			}
 	  }
 	 cout<<errorCorrection<<endl;
-	sleep1(1000/60); // slow down a bit to make display easier
+	sleep1(1000/30); // slow down a bit to make display easier
   }  
 
   close_screen_stream();
