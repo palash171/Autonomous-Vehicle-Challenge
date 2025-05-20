@@ -129,7 +129,7 @@ int main() {
 	sleep1(1000/30); // slow down a bit to make display easier
   }
   
-  if (errorCorrection > 40) } {
+  if (errorCorrection > 40) {
 	doMotors(50, 30, 45);
   }
 
