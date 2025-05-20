@@ -126,10 +126,7 @@ int main() {
 			}
 	  }
 	 cout<<errorCorrection<<endl;
-	sleep1(1000/30); // slow down a bit to make display easier
-  }
-  
-  if (errorCorrection > 40) {
+	   if (errorCorrection > 40) {
 	doMotors(50, 30, 45);
   }
 
@@ -138,8 +135,8 @@ int main() {
   }
   else { doMotors(30,  30, 45);}
 
-
-
+	sleep1(1000/30); // slow down a bit to make display easier
+  }
   close_screen_stream();
   
   return 0;
