@@ -23,12 +23,12 @@
 | 15/05/25 | Test Line path | 20/05/25 | Code for Line path detection | None | Test AV for over correction | Samia | installed the Pi into the center of the chassis |
 | 15/05/25 | Test Line path | 20/05/25 | Code for Line path detection | None | Create test conditions for AV | Jess | Made modifications to the chassis |
 | 15/05/25 | Test Line path | 20/05/25 | Code for Line path detection | None | Write code for motors | David | Worked on servo code with Jarred and setup access for gitlab automatically |
-| 20/05/25 | Open gate successfully and drive through |  22/05/25 | Working AV that can open and drive through a gate | None | Open gate from raspberry pi, Adjustments to camera to follow the line | 
-| 20/05/25 | Open gate successfully and drive through |  22/05/25 | Working AV that can open and drive through a gate | None | Open gate from raspberry pi | David | 
-| 20/05/25 | Open gate successfully and drive through |  22/05/25 | Working AV that can open and drive through a gate | None | write code to make camrea follow black line | Jarred |
-| 20/05/25 | Open gate successfully and drive through |  22/05/25 | Working AV that can open and drive through a gate | None | Test code for camera adjustment | Palash |
-| 20/05/25 | Open gate successfully and drive through |  22/05/25 | Working AV that can open and drive through a gate | None | Test code for following the line | samia |
-| 20/05/25 | Open gate successfully and drive through |  22/05/25 | Working AV that can open and drive through a gate | None | Adjust camera on chassis | Jess |
+| 20/05/25 | Open gate successfully and drive through |  22/05/25 | Working AV that can open and drive through a gate | None | Open gate from raspberry pi, Adjustments to camera to follow the line | AV camera is calibrated, AV moves backwards but turns. Calibration will need to be done next lab | 
+| 20/05/25 | Open gate successfully and drive through |  22/05/25 | Working AV that can open and drive through a gate | None | Open gate from raspberry pi | David | coded if statements to decide when wheels should turn |
+| 20/05/25 | Open gate successfully and drive through |  22/05/25 | Working AV that can open and drive through a gate | None | write code to make camera follow black line | Jarred | coded camrea function to detect line and calibrated the line detection sensitivity |
+| 20/05/25 | Open gate successfully and drive through |  22/05/25 | Working AV that can open and drive through a gate | None | Test code for camera adjustment | Palash | Adjusted the wheels to be ballance properly, modified the chassis to fit power cable |
+| 20/05/25 | Open gate successfully and drive through |  22/05/25 | Working AV that can open and drive through a gate | None | Test code for following the line | samia | Mounted the battery and camera to the Pi, helped calibrate the wheels |
+| 20/05/25 | Open gate successfully and drive through |  22/05/25 | Working AV that can open and drive through a gate | None | Adjust camera on chassis | Jess | Helped ballance the wheels to remove wobble in the wheels |
 | 22/05/25 | Make it through quadrant 3 | 27/05/25 | code to make a decision on when to turn | None | Code logic to detect when pixels are all black and make it turn. |
 | 22/05/25 | Make it through quadrant 3 | 27/05/25 | code to make a decision on when to turn | None | Code logic to detect when pixels are all black | Jarred |
 | 22/05/25 | Make it through quadrant 3 | 27/05/25 | code to make a decision on when to turn | None | Code logic to make a turn | Palash |
@@ -84,9 +84,18 @@
 (Coordinator) David - Fixed gate code to work properly, multiple successful gate opens.
 (Lead Code) Jarred - Wrote code for servos identifying the correct motors but wheels do not spin yet. Code for Gate opening function works.
 
-20/05/25
+15/05/25
 
 (Tester) Samia - Mounted Pi into 3D printed chassis.
 (Coordinator) David - Worked on servo code with Jarred and created a make file to convert .cpp to executable for the AVC.
 (Lead Code) Jarred - Got all three servos spinning on the AV.
 (Architect) Jess - Modified the chassis of the raspberry Pi and servos of AV.
+(Tester) Palash - Centered the camera mount so line detection will work properly.
+
+20/05/25
+
+(Tester) Palash - Ballanced the wheels for the 3D printed AV to reduce the wobble.
+(Lead Code) Jarred - Calibrated the camera and the servos to work on 3D printed AV.
+(Architect) Jess - Balanced the wheels to remove wobble.
+(Coordinator) David - Wrote code for adjusting the wheels left and right from error correction.
+(Tester) Samia - Ballanced the wheels with Jess and attached the battery to the 3D printed AV
