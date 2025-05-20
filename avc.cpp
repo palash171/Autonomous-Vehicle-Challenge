@@ -133,7 +133,7 @@ int main() {
   else if (errorCorrection < -40) {
 	doMotors(30, 50, 45);
   }
-  else { doMotors(30,  30, 45);}
+  else { doMotors(50,  50, 45);}
 
 	sleep1(1000/30); // slow down a bit to make display easier
   }
