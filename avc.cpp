@@ -57,6 +57,16 @@ void doMotors(unsigned char m1s, unsigned char m2s, unsigned char m3s){
 	set_motors(5,m2s);
 	set_motors(3, m3s);
 	}
+void turn(errorCorrection){
+		   if (errorCorrection > 40) {
+	doMotors(50, 30, 45);
+  }
+
+  else if (errorCorrection < -40) {
+	doMotors(30, 50, 45);
+  }
+  else { doMotors(50,  50, 45);}
+	}
 
 
 
@@ -126,16 +136,10 @@ int main() {
 			}
 	  }
 	 cout<<errorCorrection<<endl;
-	   if (errorCorrection > 40) {
-	doMotors(50, 30, 45);
-  }
+	 
+	turn(errorCorrection);
 
-  else if (errorCorrection < -40) {
-	doMotors(30, 50, 45);
-  }
-  else { doMotors(50,  50, 45);}
-
-	sleep1(1000/30); // slow down a bit to make display easier
+	sleep1(1000/15); // slow down a bit to make display easier
   }
   close_screen_stream();
   
