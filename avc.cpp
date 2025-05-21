@@ -58,11 +58,11 @@ void doMotors(unsigned char m1s, unsigned char m2s, unsigned char m3s){
 	set_motors(3, m3s);
 	}
 void turn(errorCorrection){
-		   if (errorCorrection > 40) {
+		   if (errorCorrection > 20) {
 	doMotors(50, 30, 45);
   }
 
-  else if (errorCorrection < -40) {
+  else if (errorCorrection < -20) {
 	doMotors(30, 50, 45);
   }
   else { doMotors(50,  50, 45);}
