@@ -57,7 +57,7 @@ void doMotors(unsigned char m1s, unsigned char m2s, unsigned char m3s){
 	set_motors(5,m2s);
 	set_motors(3, m3s);
 	}
-void turn(changeValue){
+void turn(int changeValue){
 		   if (changeValue > 20) {
 	doMotors(50, 30, 45);
   }
