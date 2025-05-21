@@ -59,13 +59,13 @@ void doMotors(unsigned char m1s, unsigned char m2s, unsigned char m3s){
 	}
 void turn(int changeValue){
 		   if (changeValue > 20) {
-	doMotors(50, 30, 45);
+	doMotors(50, 30, 30);
   }
 
   else if (changeValue < -20) {
-	doMotors(30, 50, 45);
+	doMotors(30, 50, 30);
   }
-  else { doMotors(50,  50, 45);}
+  else { doMotors(50,  50, 30);}
 	}
 
 
