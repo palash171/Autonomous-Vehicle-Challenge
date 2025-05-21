@@ -74,7 +74,7 @@ int main() {
 	int err = init(0);
 	cout<<"Error: "<<err<<endl;
 	open_screen_stream();
-	doMotors(30, 30, 65);//setting the motors.
+	doMotors(30, 30, 30);//setting the motors.
 	update();//intializing the array.
 	bool continueLoop = true;
   
@@ -139,7 +139,7 @@ int main() {
 	 
 	turn(errorCorrection);
 
-	sleep1(1000/15); // slow down a bit to make display easier
+	sleep1(1000/120); // slow down a bit to make display easier
   }
   close_screen_stream();
   
