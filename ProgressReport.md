@@ -99,3 +99,12 @@
 (Architect) Jess - Balanced the wheels to remove wobble.
 (Coordinator) David - Wrote code for adjusting the wheels left and right from error correction.
 (Tester) Samia - Ballanced the wheels with Jess and attached the battery to the 3D printed AV
+
+# Analysis of Project Progress
+The project has been going well the core functions of the AV are now complete and a functional AV is now complete. Although the deadlines for the scrap mechano prototype on the 08/05/25 were not met due to a setback in the stability of the wheels. 
+The scrap mechano AV was able to open the gate but not drive through the gate as the logic for the wheels was not coded yet, this could have been improved if we spent less time on perfecting the prototype and focused on getting a functional prototype 
+even if it was less stable than the 3D printed chassis. The gate opened according to the schedule. On the 15/05/25 When the 3D printed chassis was created the prototype was functioning and the wheels and camera were mounted. The wheels were sturdy and
+securely attached to the chassis, the battery was easily mounted on the top and the camera is centered properly. From the 20/05/25 The camera detected the line and wheels rotated when the line was detected, the black line and gave the correct error 
+adjustment values. The wheels and motors spin in unison but were rotating in the opposite direction from where they should be. This is a minor error which can be easily fixed on the 22/05/25 lab B. We are on track as all the functionality to make it 
+through the gate is operational and should be able to make it to quadrant 3. My reccomendations for advancing the proejct would be to implement tests for the 3D Printed AV and make sure that the error corrections are accurate. I would also suggest that
+we work on code functionality for quadrant 3 and 4 as a team to speed up the development process and make it through quadrant 3 and 4 quicker.
