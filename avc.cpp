@@ -132,6 +132,11 @@ int main() {
 	cout<<" Total Whiteness: "<<totWhite<<endl;
 	cout<<" Total Redness:" <<totRed<<endl;
 	int errorCorrection = 0;
+	double kp = 0; //error correction, larger greater correction
+	double kd = 0;
+	double dt = 0.1;
+	double dv = kp * errorCorrection + kd * (errorCorrection/dt);
+
 	  for(int i = 0; i<directionArray.size(); i++){
 		if(i<150 && directionArray.at(i) > 10){
 				errorCorrection -= 1;
