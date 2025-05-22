@@ -29,12 +29,12 @@
 | 20/05/25 | Open gate successfully and drive through |  22/05/25 | Working AV that can open and drive through a gate | None | Test code for camera adjustment | Palash | Adjusted the wheels to be ballance properly, modified the chassis to fit power cable |
 | 20/05/25 | Open gate successfully and drive through |  22/05/25 | Working AV that can open and drive through a gate | None | Test code for following the line | samia | Mounted the battery and camera to the Pi, helped calibrate the wheels |
 | 20/05/25 | Open gate successfully and drive through |  22/05/25 | Working AV that can open and drive through a gate | None | Adjust camera on chassis | Jess | Helped ballance the wheels to remove wobble in the wheels |
-| 22/05/25 | Make it through quadrant 3 | 27/05/25 | code to make a decision on when to turn | None | Code logic to detect when pixels are all black and make it turn. |
-| 22/05/25 | Make it through quadrant 3 | 27/05/25 | code to make a decision on when to turn | None | Code logic to detect when pixels are all black | Jarred |
-| 22/05/25 | Make it through quadrant 3 | 27/05/25 | code to make a decision on when to turn | None | Code logic to make a turn | Palash |
-| 22/05/25 | Make it through quadrant 3 | 27/05/25 | code to make a decision on when to turn | None | Test logic to detect a turn | Samia |
-| 22/05/25 | Make it through quadrant 3 | 27/05/25 | code to make a decision on when to turn | None | Test logic to make a turn | Jess |
-| 22/05/25 | Make it through quadrant 3 | 27/05/25 | code to make a decision on when to turn | None | Code logic to turn 90 degrees | David |
+| 22/05/25 | Make it through quadrant 3 | 27/05/25 | code to make a decision on when to turn | None | Code logic to detect when pixels are all black and make it turn. | 3D Printed AV detects and follows black line, it follows the line but needs calibration for right snaking path. |
+| 22/05/25 | Make it through quadrant 3 | 27/05/25 | code to make a decision on when to turn | None | Code logic to detect when pixels are all black | Jarred | adjusted code to detect black line, and calibrated camera to be accurate |
+| 22/05/25 | Make it through quadrant 3 | 27/05/25 | code to make a decision on when to turn | None | Code logic to make a turn | Palash | Adjusted wheels with different glue but reverted back to original hot glue |
+| 22/05/25 | Make it through quadrant 3 | 27/05/25 | code to make a decision on when to turn | None | Test logic to detect a turn | Samia | Helped test the follow line error correction |
+| 22/05/25 | Make it through quadrant 3 | 27/05/25 | code to make a decision on when to turn | None | Test logic to make a turn | Jess | Adjusted chassis of 3D printed AV and added duck to front |
+| 22/05/25 | Make it through quadrant 3 | 27/05/25 | code to make a decision on when to turn | None | Code logic to turn 90 degrees | David | coded logic to decide which quadrant to choose and added logic to open the gate at right time. |
 | 29/05/25 | Make it through quadrant 4 | 03/06/25 | code to detect red object and move towards it | None | Code camera to detect red and determine distance from object, knock off the ball without falling off |
 | 29/05/25 | Make it through quadrant 4 | 03/06/25 | code to detect red object and move towards it | None | Code camera to detect red | Jarred |
 | 29/05/25 | Make it through quadrant 4 | 03/06/25 | code to detect red object and move towards it | None | Code camera to determine distance from object | David |
@@ -99,6 +99,13 @@
 (Architect) Jess - Balanced the wheels to remove wobble.
 (Coordinator) David - Wrote code for adjusting the wheels left and right from error correction.
 (Tester) Samia - Ballanced the wheels with Jess and attached the battery to the 3D printed AV
+
+22/05/25
+(Lead Code) Jarred - adjusted code for line detection for 3D Printed AV to follow line.
+(Tester) Palash - Tested different glue to strengthen the wheel, keeping original hot glue.
+(Tester) Samia - tested the 3D Printed AV to see if it would follow the line.
+(Architect) Jess - Adjusted the chassis to make improvements for testing.
+(Coordinator) David - Added logic for choosing which quadrant and added timer for gate opening function for quadrant 2.
 
 # Analysis of Project Progress
 The project has been going well the core functions of the AV are now complete and a functional AV is now complete. Although the deadlines for the scrap mechano prototype on the 08/05/25 were not met due to a setback in the stability of the wheels. 
