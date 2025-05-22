@@ -59,7 +59,7 @@ void doMotors(unsigned char m1s, unsigned char m2s, unsigned char m3s){
 void turn(int changeValue){
 		if (changeValue > 10 && whichDirection != 2) {
 	whichDirection = 2; 
-	doMotors(65, 45, 30); //turn right
+	doMotors(63, 45, 30); //turn right
 	cout<<"right"<<endl;
   }
 
@@ -69,7 +69,7 @@ void turn(int changeValue){
 	cout<<"left"<<endl;
   }
   if (changeValue < -80 && changeValue > -10 && changeValue < 9){
-	  doMotors(65, 40, 30);
+	  doMotors(63, 40, 30);
 	  }
 	hardware_exchange();
 }
