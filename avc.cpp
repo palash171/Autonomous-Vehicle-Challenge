@@ -60,15 +60,15 @@ void doMotors(unsigned char m1s, unsigned char m2s, unsigned char m3s){
 void turn(int changeValue){
 		if (changeValue > 25 && whichDirection != 2) {
 	whichDirection = 2; 
-	doMotors(50, 45, 30); //turn right
+	doMotors(55, 30, 30); //turn right
   }
 
   else if (changeValue < -50 && whichDirection != 1) {
 	 whichDirection = 1;
-	doMotors(55, 46, 30); //turn left
+	doMotors(65, 45, 30); //turn left
   }
 	else if (changeValue <25 && changeValue >-25 && whichDirection != 0){
-		doMotors(55, 45, 30); //forward
+		doMotors(65, 30, 30); //forward
 		whichDirection=0;
 		}
 
