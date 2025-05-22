@@ -136,8 +136,12 @@ int main() {
 			}
 	  }
 	 cout<<errorCorrection<<endl;
-	 
-	turn(errorCorrection);
+	 if(totBlack>20000){
+		 doMotors(30, 50, 30);
+		 }
+	else{
+	 turn(errorCorrection);
+ }
 
 	sleep1(1000/120); // slow down a bit to make display easier
   }
