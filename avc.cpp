@@ -113,7 +113,7 @@ int main() {
 	int counter = 0;
 	int addUp = 0;
 	for(int i=0; i<whiteVector.size(); i++){
-		if(counter<320){
+		if(counter<319){
 				addUp += whiteVector.at(i);
 				counter ++;
 			}
@@ -132,7 +132,7 @@ int main() {
 	cout<<" Total Redness:" <<totRed<<endl;
 	int errorCorrection = 0;
 	  for(int i = 0; i<directionArray.size(); i++){
-		if(i<150 && directionArray.at(i) > 10){
+		if(i<140 && directionArray.at(i) > 10){
 				errorCorrection -= 1;
 			}
 		if(i>170 && directionArray.at(i) > 10){
