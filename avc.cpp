@@ -71,7 +71,7 @@ void turn(int changeValue){
 		doMotors(55, 45, 30); //forward
 		whichDirection=0;
 		}
-	else{}
+	else if (changeValue == 0){doMotors(45, 30, 30);}
 
 }
 
