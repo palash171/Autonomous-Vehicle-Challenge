@@ -61,15 +61,18 @@ void turn(int changeValue){
 		if (changeValue > 25 && whichDirection != 2) {
 	whichDirection = 2; 
 	doMotors(65, 45, 30); //turn right
+	cout<<"right"<<endl;
   }
 
-  else if (changeValue < -30 && changeValue > -90 && whichDirection != 1) {
+  else if (changeValue < -50 && changeValue > -90 && whichDirection != 1) {
 	 whichDirection = 1;
 	doMotors(55, 40, 30); //turn left
+	cout<<"left"<<endl;
   }
 	else {
 		doMotors(65, 40, 30); //forward
 		whichDirection=0;
+		cout<<"straight"<<endl;
 		}
 
 }
