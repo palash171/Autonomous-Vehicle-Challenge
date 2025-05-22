@@ -67,7 +67,7 @@ void turn(int changeValue){
   }
 	else if (changeValue <20 && changeValue >-20 && whichDirection != 0){doMotors(30, 30, 30);}
 
-
+}
 
 int main() {
 	int err = init(0);
