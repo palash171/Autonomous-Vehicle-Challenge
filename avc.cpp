@@ -68,7 +68,7 @@ void turn(int changeValue){
 	doMotors(60, 48, 30);
   }
 	else if (changeValue <25 && changeValue >-25 && whichDirection != 0){
-		doMotors(65, 30, 30);
+		doMotors(70, 40, 30);
 		whichDirection=0;
 		}
 	else{}
@@ -133,10 +133,10 @@ int main() {
 	cout<<" Total Redness:" <<totRed<<endl;
 	int errorCorrection = 0;
 	  for(int i = 0; i<directionArray.size(); i++){
-		if(i<155 && directionArray.at(i) > 5){
+		if(i<150 && directionArray.at(i) > 10){
 				errorCorrection -= 1;
 			}
-		if(i>165 && directionArray.at(i) > 5){
+		if(i>170 && directionArray.at(i) > 10){
 			errorCorrection += 1;
 			}
 	  }
