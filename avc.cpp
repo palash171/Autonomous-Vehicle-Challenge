@@ -50,7 +50,6 @@ int whichQuadrent(){
 void update(){
 	take_picture();
 	update_screen();
-	hardware_exchange();
 	}
 void doMotors(unsigned char m1s, unsigned char m2s, unsigned char m3s){
 	set_motors(1,m1s);
@@ -58,7 +57,7 @@ void doMotors(unsigned char m1s, unsigned char m2s, unsigned char m3s){
 	set_motors(3, m3s);
 	}
 void turn(int changeValue){
-		if (changeValue > 25 && whichDirection != 2) {
+		if (changeValue > 10 && whichDirection != 2) {
 	whichDirection = 2; 
 	doMotors(65, 45, 30); //turn right
 	cout<<"right"<<endl;
@@ -74,7 +73,7 @@ void turn(int changeValue){
 		whichDirection=0;
 		cout<<"straight"<<endl;
 		}
-
+	hardware_exchange();
 }
 
 int main() {
