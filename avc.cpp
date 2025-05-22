@@ -23,7 +23,7 @@ bool isRed(int row, int col){
 	else{return false;}
 }
 //for determining the quadrent, will return either 1,2,3 or 4 for each different quadrent.
-int whichQuadrent(){
+int whichQuadrent(if quadrant2){
 	char message[15] = "Please";
 	int port=1023;
 	char address[15]="130.195.3.53";
@@ -65,6 +65,7 @@ void turn(errorCorrection){
   else if (errorCorrection < -40) {
 	doMotors(30, 50, 45);
   }
+
   else { doMotors(50,  50, 45);}
 	}
 
@@ -140,6 +141,15 @@ int main() {
 	turn(errorCorrection);
 
 	sleep1(1000/15); // slow down a bit to make display easier
+
+	bool quadrant2 = false;
+	int timer = 10000;
+	for (int i; i< timer; i++){
+		if (i>= timer) {
+			quadrant2 = true;
+			i=timer +1;
+		}
+	}
   }
   close_screen_stream();
   
