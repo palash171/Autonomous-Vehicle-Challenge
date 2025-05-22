@@ -68,11 +68,6 @@ void turn(int changeValue){
 	doMotors(55, 40, 30); //turn left
 	cout<<"left"<<endl;
   }
-	else if (whichDirection != 0) {
-		doMotors(65, 40, 30); //forward
-		whichDirection=0;
-		cout<<"straight"<<endl;
-		}
 	hardware_exchange();
 }
 
