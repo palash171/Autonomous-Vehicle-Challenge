@@ -63,7 +63,7 @@ void turn(int changeValue){
 	doMotors(65, 45, 30); //turn right
   }
 
-  else if (changeValue < -50 && whichDirection != 1) {
+  else if (changeValue < -30 && changeValue > -90 && whichDirection != 1) {
 	 whichDirection = 1;
 	doMotors(55, 40, 30); //turn left
   }
