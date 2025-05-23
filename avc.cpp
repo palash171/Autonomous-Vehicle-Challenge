@@ -47,6 +47,12 @@ int whichQuadrent(){
 }*/
 
 //a update method which just updates the screen and intializes the hardware.
+void turnRight(){
+	doMotors(50, 45, 30); //turn right
+	hardware_exchange();
+	sleep1(1000/190);
+	doMotors(48, 48, 30);
+	}
 void update(){
 	take_picture();
 	update_screen();
@@ -58,9 +64,7 @@ void doMotors(unsigned char m1s, unsigned char m2s, unsigned char m3s){
 	}
 void turn(int changeValue){
 		if (changeValue > -5 && whichDirection != 2) {
-	whichDirection = 2; 
-	doMotors(50, 45, 30); //turn right
-	cout<<"right"<<endl;
+		turnRight();
   }
 
   if (changeValue < -10 && changeValue > -90 && whichDirection != 1) {
