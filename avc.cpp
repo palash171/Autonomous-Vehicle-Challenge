@@ -69,7 +69,7 @@ void turn(int changeValue){
 	cout<<"left"<<endl;
   }
   if (changeValue < -80 && changeValue > -10 && changeValue < 9){
-	  doMotors(48, 35, 30);
+	  doMotors(60, 35, 30);
 	  }
 	hardware_exchange();
 }
