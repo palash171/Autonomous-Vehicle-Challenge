@@ -57,6 +57,12 @@ void doMotors(unsigned char m1s, unsigned char m2s, unsigned char m3s){
 	set_motors(5,m2s);
 	set_motors(3, m3s);
 	}
+void turnRight(){
+	doMotors(50, 45, 30); //turn right
+	hardware_exchange();
+	sleep1(1000/190);
+	doMotors(48, 48, 30);
+	}
 void turn(int changeValue){
 		if (changeValue > -5 && whichDirection != 2) {
 		turnRight();
@@ -72,12 +78,7 @@ void turn(int changeValue){
 	  }
 	hardware_exchange();
 }
-void turnRight(){
-	doMotors(50, 45, 30); //turn right
-	hardware_exchange();
-	sleep1(1000/190);
-	doMotors(48, 48, 30);
-	}
+
 
 int main() {
 	int err = init(0);
