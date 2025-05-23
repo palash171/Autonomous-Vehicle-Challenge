@@ -47,12 +47,7 @@ int whichQuadrent(){
 }*/
 
 //a update method which just updates the screen and intializes the hardware.
-void turnRight(){
-	doMotors(50, 45, 30); //turn right
-	hardware_exchange();
-	sleep1(1000/190);
-	doMotors(48, 48, 30);
-	}
+
 void update(){
 	take_picture();
 	update_screen();
@@ -77,6 +72,12 @@ void turn(int changeValue){
 	  }
 	hardware_exchange();
 }
+void turnRight(){
+	doMotors(50, 45, 30); //turn right
+	hardware_exchange();
+	sleep1(1000/190);
+	doMotors(48, 48, 30);
+	}
 
 int main() {
 	int err = init(0);
