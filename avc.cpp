@@ -59,7 +59,7 @@ void doMotors(unsigned char m1s, unsigned char m2s, unsigned char m3s){
 void turn(int changeValue){
 		if (changeValue > 10 && whichDirection != 2) {
 	whichDirection = 2; 
-	doMotors(63, 45, 30); //turn right
+	doMotors(50, 45, 30); //turn right
 	cout<<"right"<<endl;
   }
 
@@ -132,10 +132,10 @@ int main() {
 	cout<<" Total Redness:" <<totRed<<endl;
 	int errorCorrection = 0;
 	  for(int i = 0; i<directionArray.size(); i++){
-		if(i<140 && directionArray.at(i) > 10){
+		if(i<110 && directionArray.at(i) > 10){
 				errorCorrection -= 1;
 			}
-		if(i>170 && directionArray.at(i) > 10){
+		if(i>140 && directionArray.at(i) > 10){
 			errorCorrection += 1;
 			}
 	  }
