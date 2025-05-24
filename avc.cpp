@@ -103,7 +103,7 @@ int main() {
 		int totRed = 0;
 		int totBlack = 0;
     // for all pixels in latest image
-    for (int row = 100; row < 240; row++) {	
+    for (int row = 0; row < 240; row++) {	
 		for (int col = 0; col < 320; col++) {
 			if(isBlack(row,col, 50) == true){
 				totBlack+=1;
@@ -118,14 +118,14 @@ int main() {
 				whiteVector.push_back(0);
 				}
 		}
-		if (row == 100){
-		for (int i = 0; i<whiteVector.size(); i++){
-			directionArray.push_back(whiteVector.at(i));
+		if (row == 0){
+		for (int i = -160; i<whiteVector.size() - 160; i++){
+			directionArray.push_back(i);
 		}
 	}
 	else{
 				for (int i = 0; i<whiteVector.size(); i++){
-		directionArray.at(i) += whiteVector.at(i);
+		directionArray.at(i) *= whiteVector.at(i);
 	}
 		}
 				whiteVector.clear();
@@ -144,16 +144,12 @@ int main() {
 	double left = 0;
 	double right = 0;
 	  for(int i = 0; i<directionArray.size(); i++){
-		if(i<170 && i>10){
-				left += directionArray.at(i);
-			}
-		if(i>190 && i<320){
-			right +=  directionArray.at(i);
-			}
+		errorCorrection += directionArray.at(i);
 	  }
+	  cout<<errorCorrection<<endl;
 	 cout<<"left: " <<left<<endl;
 	 cout<<"right: " <<right<<endl;
-	 if(totBlack>50000){
+	 if(totBlack>31000){
 		 doMotors(48, 48, 48);
 		 }
 	else{
