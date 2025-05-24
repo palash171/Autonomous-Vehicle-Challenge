@@ -143,7 +143,7 @@ int main() {
 				left += directionArray.at(i);
 			}
 		if(i>80 && i<120){
-			right +=  directionArray.at(i)
+			right +=  directionArray.at(i);
 			}
 	  }
 	 cout<<"left: " <<left<<endl;
