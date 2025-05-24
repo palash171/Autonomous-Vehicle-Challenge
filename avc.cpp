@@ -120,7 +120,9 @@ int main() {
 		}
 	}
 	else{
+				for (int i = 0; i<whiteVector.size(); i++){
 		directionArray.at(i) += whiteVector.at(i);
+	}
 		}
 				whiteVector.clear();
 }
