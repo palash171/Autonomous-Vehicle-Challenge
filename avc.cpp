@@ -58,15 +58,9 @@ void doMotors(unsigned char m1s, unsigned char m2s, unsigned char m3s){
 	set_motors(5,m2s);
 	set_motors(3, m3s);
 	}
-void turnRight(){
-	doMotors(50, 45, 30); //turn right
-	hardware_exchange();
-	sleep1(1000/190);
-	doMotors(60, 60, 30);
-	}
 void turn(int changeValue){
 		if (changeValue > -5 && whichDirection != 2) {
-		turnRight();
+		doMotors(50, 45, 30); //turn right
   }
 
   if (changeValue < -10 && changeValue > -90 && whichDirection != 1) {
@@ -75,7 +69,7 @@ void turn(int changeValue){
 	cout<<"left"<<endl;
   }
   if (changeValue < -80 && changeValue > -10 && changeValue < 9){
-	  doMotors(60, 30, 30);
+	  doMotors(60, 60, 30);
 	  }
 	hardware_exchange();
 }
