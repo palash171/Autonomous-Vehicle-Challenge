@@ -61,19 +61,23 @@ void turnRight(){
 	doMotors(55, 40, 30); //turn right
 	sleep1(10);
 	doMotors(60, 30, 30);
+}
+void turnLeft(){
+	doMotors(50, 38, 30);
+	sleep1(10);
+	doMotors(60, 30, 30);
 	}
-void turn(int changeValue){
-		if (changeValue > 70) {
+void turn(int left, int right){
+		if (right > 200) {
 		turnRight();
+		cout<<"right"<<endl;
   }
 
-  if (changeValue < -15) {
-	 whichDirection = 1;
-	doMotors(50, 38, 30); //turn left
+  else if (left < 200) {
+	turnLeft();
 	cout<<"left"<<endl;
   }
-  if (changeValue == 0 || changeValue > -5 && changeValue < 20){
-	  whichDirection = 0;
+  else {
 	  doMotors(60, 30, 30);
 	  }
 	hardware_exchange();
@@ -149,10 +153,10 @@ int main() {
 	 cout<<"left: " <<left<<endl;
 	 cout<<"right: " <<right<<endl;
 	 if(totBlack>50000){
-		 turn(0);
+		 doMotors(48, 48, 48);
 		 }
 	else{
-	 turn(errorCorrection);
+	 turn(left, right);
  }
 
 	sleep1(1000/190); // slow down a bit to make display easier
