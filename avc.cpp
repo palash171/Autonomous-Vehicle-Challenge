@@ -139,15 +139,15 @@ int main() {
 	double left = 0;
 	double right = 0;
 	  for(int i = 0; i<directionArray.size(); i++){
-		if(i<155 && i>50){
+		if(i<160 && i>50){
 				left += directionArray.at(i);
 			}
-		if(i>165 && i<290){
+		if(i>170 && i<290){
 			right +=  directionArray.at(i);
 			}
 	  }
-	 cout<<"left: " <<left/right<<endl;
-	 cout<<"right: " <<right/left<<endl;
+	 cout<<"left: " <<left<<endl;
+	 cout<<"right: " <<right<<endl;
 	 if(totBlack>50000){
 		 doMotors(48, 48, 48);
 		 }
