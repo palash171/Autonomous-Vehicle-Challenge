@@ -139,10 +139,10 @@ int main() {
 	double left = 0;
 	double right = 0;
 	  for(int i = 0; i<directionArray.size(); i++){
-		if(i<160 && i>50){
+		if(i<170 && i>50){
 				left += directionArray.at(i);
 			}
-		if(i>170 && i<290){
+		if(i>190 && i<320){
 			right +=  directionArray.at(i);
 			}
 	  }
