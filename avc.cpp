@@ -60,12 +60,12 @@ void doMotors(unsigned char m1s, unsigned char m2s, unsigned char m3s){
 	}
 void turn(int changeValue){
 		if (changeValue > 70 && whichDirection != 2) {
-		doMotors(60, 35, 30); //turn right
+		doMotors(55, 40, 30); //turn right
   }
 
   if (changeValue < -15 && whichDirection != 1) {
 	 whichDirection = 1;
-	doMotors(55, 30, 30); //turn left
+	doMotors(50, 38, 30); //turn left
 	cout<<"left"<<endl;
   }
   if (whichDirection != 0 && changeValue == 0 || changeValue > -5 && changeValue < 20){
@@ -94,7 +94,7 @@ int main() {
 		int totRed = 0;
 		int totBlack = 0;
     // for all pixels in latest image
-    for (int row = 0; row < 240; row++) {	
+    for (int row = 100; row < 240; row++) {	
 		for (int col = 0; col < 320; col++) {
 			if(isBlack(row,col, 50) == true){
 				totBlack+=1;
@@ -134,10 +134,10 @@ int main() {
 	int errorCorrection = 0;
 	  for(int i = 0; i<directionArray.size(); i++){
 		  cout<<directionArray.at(i);
-		if(i<100 && directionArray.at(i) > 10){
+		if(i<60 && directionArray.at(i) > 1){
 				errorCorrection -= 1;
 			}
-		if(i>170 && directionArray.at(i) > 10){
+		if(i>90 && directionArray.at(i) > 1){
 			errorCorrection += 1;
 			}
 	  }
