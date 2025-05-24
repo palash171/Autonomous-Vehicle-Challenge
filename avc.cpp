@@ -130,7 +130,7 @@ int main() {
 
 	//stuff
 	
-	cout<<sizeof(directionArray)<<endl;
+	cout<<directionArray.size()<<endl;
 	//couts just for testing, will most likely change later.
 	cout<<" Total Blackness: "<<totBlack<<endl;
 	cout<<" Total Whiteness: "<<totWhite<<endl;
