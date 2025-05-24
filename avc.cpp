@@ -69,7 +69,7 @@ void turn(int left, int right){
 		cout<<"right"<<endl;
   }
 
-  else if (left < 200) {
+  else if (left > 200) {
 	turnLeft();
 	cout<<"left"<<endl;
   }
