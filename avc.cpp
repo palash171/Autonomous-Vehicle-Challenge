@@ -139,11 +139,10 @@ int main() {
 	int left = 0;
 	int right = 0;
 	  for(int i = 0; i<directionArray.size(); i++){
-		  cout<<directionArray.at(i);
-		if(i<80 && i>25){
+		if(i<155 && i>50){
 				left += directionArray.at(i);
 			}
-		if(i>90 && i<120){
+		if(i>165 && i<290){
 			right +=  directionArray.at(i);
 			}
 	  }
