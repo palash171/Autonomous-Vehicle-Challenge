@@ -58,7 +58,7 @@ void doMotors(unsigned char m1s, unsigned char m2s, unsigned char m3s){
 	set_motors(3, m3s);
 	}
 void turnRight(){
-	doMotors(55, 46, 30); //turn right
+	doMotors(56, 47, 30); //turn right
 }
 void turn(int left, int right){
 		if (right > 1000) {
