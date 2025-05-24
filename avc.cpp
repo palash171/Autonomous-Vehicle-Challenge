@@ -70,7 +70,7 @@ void turn(int changeValue){
   }
   else if (whichDirection != 0){
 	  whichDirection = 0;
-	  doMotors(60, 30, 30);
+	  doMotors(48, 48, 30);
 	  }
 	hardware_exchange();
 }
