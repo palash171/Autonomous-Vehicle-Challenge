@@ -117,9 +117,10 @@ int main() {
 		for (int i = 0; i<whiteVector.size(); i++){
 			directionArray.at(i) += whiteVector.at(i);
 			}
+				whiteVector.clear();
 }
-	whiteVector.clear();
-	}
+
+	
 
 	//stuff
 	
