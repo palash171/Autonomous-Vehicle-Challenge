@@ -59,13 +59,9 @@ void doMotors(unsigned char m1s, unsigned char m2s, unsigned char m3s){
 	}
 void turnRight(){
 	doMotors(55, 40, 30); //turn right
-	sleep1(100);
-	doMotors(60, 30, 30);
 }
 void turnLeft(){
 	doMotors(50, 38, 30);
-	sleep1(100);
-	doMotors(60, 30, 30);
 	}
 void turn(int left, int right){
 		if (right > 200) {
