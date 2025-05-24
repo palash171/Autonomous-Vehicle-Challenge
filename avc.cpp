@@ -123,15 +123,11 @@ int main() {
 				}
 		}
 		cout<<whiteVector.size()<<endl;
-		for (int i = 0; i<whiteVector.size(); i++){
+		for (int i = 0; i<directionArray.size(); i++){
 		directionArray.at(i) = directionArray.at(i) * whiteVector.at(i);
 	}
 				whiteVector.clear();
 }
-
-	
-
-	//stuff
 	
 	cout<<directionArray.size()<<endl;
 	//couts just for testing, will most likely change later.
