@@ -59,16 +59,17 @@ void doMotors(unsigned char m1s, unsigned char m2s, unsigned char m3s){
 	set_motors(3, m3s);
 	}
 void turn(int changeValue){
-		if (changeValue > -5 && whichDirection != 2) {
-		doMotors(50, 45, 30); //turn right
+		if (changeValue > 50 && whichDirection != 2) {
+		doMotors(60, 48, 30); //turn right
   }
 
-  if (changeValue < -10 && changeValue > -90 && whichDirection != 1) {
+  if (changeValue < -20 && whichDirection != 1) {
 	 whichDirection = 1;
-	doMotors(50, 35, 30); //turn left
+	doMotors(48, 60, 30); //turn left
 	cout<<"left"<<endl;
   }
-  if (changeValue < -80 && changeValue > -10 && changeValue < 9){
+  else if (whichDirection != 0){
+	  whichDirection = 0;
 	  doMotors(60, 60, 30);
 	  }
 	hardware_exchange();
