@@ -4,7 +4,7 @@
 
 using namespace std;
 vector<int> whiteVector; //setting up a vector to store all the white pixels.
-int directionArray[320];
+vector <int> directionArray[320];
 int whichDirection = 0; //the direction it's currently going 0 for straigh 1 for left 2 for right.
 //function defining what a black pixel is will return either true or false
 //the threshold value will be used to compare the the current pixel with the current pixel is below the threshold it'll be classified as black.
@@ -114,7 +114,7 @@ int main() {
 				}
 		}
 		for (int i = 0; i<319; i++){
-		directionArray[i] += whiteVector.at(i);
+		directionArray.at(i) += whiteVector.at(i);
 	}
 	whiteVector.clear();
 	}
@@ -127,7 +127,7 @@ int main() {
 	cout<<" Total Whiteness: "<<totWhite<<endl;
 	cout<<" Total Redness:" <<totRed<<endl;
 	int errorCorrection = 0;
-	  for(int i = 0; i<sizeof(directionArray); i++){
+	  for(int i = 0; i<directionArray.size(); i++){
 		  cout<<directionArray[i];
 		if(i<100 && directionArray[i] > 10){
 				errorCorrection -= 1;
