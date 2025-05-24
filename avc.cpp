@@ -61,7 +61,7 @@ void turnRight(){
 	doMotors(50, 45, 30); //turn right
 	hardware_exchange();
 	sleep1(1000/190);
-	doMotors(48, 48, 30);
+	doMotors(60, 60, 30);
 	}
 void turn(int changeValue){
 		if (changeValue > -5 && whichDirection != 2) {
@@ -97,13 +97,14 @@ int main() {
 		int totWhite = 0;
 		int totRed = 0;
 		int totBlack = 0;
+		int rowCount = 0;
     // for all pixels in latest image
-    for (int row = 0 ; row < 240 ; row++) {	
+    for (int row = 100; row < 240; row++) {	
 		for (int col = 0; col < 320; col++) {
 			if(isBlack(row,col, 50) == true){
 				totBlack+=1;
 				whiteVector.push_back(1);
-				
+				rowCount += 1;
 				}
 			else if(isRed(row,col) == true){
 				totRed+=1;
@@ -114,21 +115,10 @@ int main() {
 				whiteVector.push_back(0);
 				}
 		}
-		
+		directionArray.push_back(rowCount);
+		rowCount = 0;
 	}
-	int counter = 0;
-	int addUp = 0;
-	for(int i=0; i<whiteVector.size(); i++){
-		if(counter<319){
-				addUp += whiteVector.at(i);
-				counter ++;
-			}
-		else{
-				counter = 0;
-				directionArray.push_back(addUp);
-				addUp = 0;
-			}
-		}
+
 	
 	
 	cout<<directionArray.size()<<endl;
