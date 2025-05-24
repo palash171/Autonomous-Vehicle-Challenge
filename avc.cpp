@@ -68,7 +68,7 @@ void turn(int changeValue){
 	doMotors(48, 40, 30); //turn left
 	cout<<"left"<<endl;
   }
-  else if (whichDirection != 0){
+  if (whichDirection != 0 && changeValue == 0 || changeValue > -5 && changeValue < 20){
 	  whichDirection = 0;
 	  doMotors(60, 30, 30);
 	  }
