@@ -94,7 +94,6 @@ int main() {
 	while (continueLoop == true) {
 		whiteVector.clear();
 		directionArray.clear();
-		std::fill_n(directionArray, 320, 0);
 		update();
 		int totWhite = 0;
 		int totRed = 0;
