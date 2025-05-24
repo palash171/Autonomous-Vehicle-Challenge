@@ -86,7 +86,7 @@ void turn(int left, int right){
 
 
 int main() {
-	for (int i = -160; i<= 160; i++){
+	for (int i = -160; i<= 159; i++){
 		directionArray.push_back(i);
 		}
 	cout<<directionArray.size()<<endl;
@@ -122,8 +122,9 @@ int main() {
 				whiteVector.push_back(0);
 				}
 		}
+		cout<<whiteVector.size()<<endl;
 		for (int i = 0; i<whiteVector.size(); i++){
-		directionArray.at(i) *= whiteVector.at(i);
+		directionArray.at(i) = directionArray.at(i) * whiteVector.at(i);
 	}
 				whiteVector.clear();
 }
