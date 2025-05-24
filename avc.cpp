@@ -72,7 +72,7 @@ void turn(int left, int right){
 		sleep1(1000/240);
 		doMotors(50, 35, 30);
 		}
-	else{	doMotors(40, 44, 30);}
+	else{	doMotors(50, 41, 30);}
 	cout<<"left"<<endl;
   }
   else if(left == 0 && right == 0){
