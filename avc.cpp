@@ -122,9 +122,10 @@ int main() {
 		for (int i = -160; i<whiteVector.size() - 160; i++){
 			directionArray.push_back(i);
 		}
+		cout<<directionArray.size()<<endl;
 	}
 	else{
-				for (int i = 0; i<whiteVector.size(); i++){
+		for (int i = 0; i<whiteVector.size(); i++){
 		directionArray.at(i) *= whiteVector.at(i);
 	}
 		}
