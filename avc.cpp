@@ -114,9 +114,14 @@ int main() {
 				whiteVector.push_back(0);
 				}
 		}
+		if (row == 0){
 		for (int i = 0; i<whiteVector.size(); i++){
-			directionArray.at(i) += whiteVector.at(i);
-			}
+			directionArray.push_back(whiteVector.at(i));
+		}
+	}
+	else{
+		directionArray.at(i) += whiteVector.at(i);
+		}
 				whiteVector.clear();
 }
 
