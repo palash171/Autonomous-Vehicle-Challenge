@@ -119,7 +119,7 @@ int main() {
 		rowCount = 0;
 	}
 
-	
+	//stuff
 	
 	cout<<directionArray.size()<<endl;
 	//couts just for testing, will most likely change later.
