@@ -73,8 +73,11 @@ void turn(int left, int right){
 	turnLeft();
 	cout<<"left"<<endl;
   }
+  else if(left == 0 && right == 0){
+	  doMotors(40, 50, 30);
+	  }
   else {
-	  doMotors(60, 30, 30);
+	  doMotors(55, 35, 30);
 	  }
 	hardware_exchange();
 }
