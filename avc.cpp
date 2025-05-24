@@ -89,6 +89,7 @@ int main() {
 	for (int i = -160; i<= 160; i++){
 		directionArray.push_back(i);
 		}
+	cout<<directionArray.size()<<endl;
 	int err = init(0);
 	cout<<"Error: "<<err<<endl;
 	open_screen_stream();
