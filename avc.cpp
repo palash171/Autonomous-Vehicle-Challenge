@@ -61,7 +61,7 @@ void turnRight(){
 	doMotors(55, 46, 30); //turn right
 }
 void turnLeft(){
-	doMotors(50, 38, 30);
+	doMotors(50, 40, 30);
 	}
 void turn(int left, int right){
 		if (right > 1000) {
