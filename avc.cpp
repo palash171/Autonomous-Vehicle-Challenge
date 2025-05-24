@@ -139,6 +139,7 @@ int main() {
 	int left = 0;
 	int right = 0;
 	  for(int i = 0; i<directionArray.size(); i++){
+		  cout<<directionArray.at(i);
 		if(i<80 && i>25){
 				left += directionArray.at(i);
 			}
