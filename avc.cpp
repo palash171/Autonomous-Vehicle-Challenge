@@ -58,9 +58,14 @@ void doMotors(unsigned char m1s, unsigned char m2s, unsigned char m3s){
 	set_motors(5,m2s);
 	set_motors(3, m3s);
 	}
+void turnRight(){
+	doMotors(55, 40, 30); //turn right
+	sleep1(10);
+	doMotors(60, 30, 30);
+	}
 void turn(int changeValue){
 		if (changeValue > 70 && whichDirection != 2) {
-		doMotors(55, 40, 30); //turn right
+		turnRight();
   }
 
   if (changeValue < -15 && whichDirection != 1) {
@@ -94,7 +99,7 @@ int main() {
 		int totRed = 0;
 		int totBlack = 0;
     // for all pixels in latest image
-    for (int row = 50; row < 240; row++) {	
+    for (int row = 100; row < 240; row++) {	
 		for (int col = 0; col < 320; col++) {
 			if(isBlack(row,col, 50) == true){
 				totBlack+=1;
@@ -133,10 +138,10 @@ int main() {
 	cout<<" Total Redness:" <<totRed<<endl;
 	int errorCorrection = 0;
 	  for(int i = 0; i<directionArray.size(); i++){
-		if(i<95 && directionArray.at(i) > 1){
+		if(i<70 && i>25 && directionArray.at(i) >= 1){
 				errorCorrection -= 1;
 			}
-		if(i>115 && directionArray.at(i) > 1){
+		if(i>115 && i<130 && directionArray.at(i) >= 1){
 			errorCorrection += 1;
 			}
 	  }
