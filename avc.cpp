@@ -114,7 +114,7 @@ int main() {
 				whiteVector.push_back(0);
 				}
 		}
-		if (row == 50){
+		if (row == 100){
 		for (int i = 0; i<whiteVector.size(); i++){
 			directionArray.push_back(whiteVector.at(i));
 		}
