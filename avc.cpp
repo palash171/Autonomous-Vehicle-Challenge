@@ -74,7 +74,7 @@ void turn(int changeValue){
 	cout<<"left"<<endl;
   }
   if (changeValue < -80 && changeValue > -10 && changeValue < 9){
-	  doMotors(60, 60, 30);
+	  doMotors(60, 30, 30);
 	  }
 	hardware_exchange();
 }
@@ -128,6 +128,7 @@ int main() {
 	cout<<" Total Redness:" <<totRed<<endl;
 	int errorCorrection = 0;
 	  for(int i = 0; i<directionArray.size(); i++){
+		  cout<<directionArray[i];
 		if(i<100 && directionArray.at(i) > 10){
 				errorCorrection -= 1;
 			}
