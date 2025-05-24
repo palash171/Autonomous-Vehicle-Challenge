@@ -4,7 +4,6 @@
 
 using namespace std;
 vector<int> whiteVector; //setting up a vector to store all the white pixels.
-vector<int> storeVector;
 vector<int> directionArray;
 int whichDirection = 0; //the direction it's currently going 0 for straigh 1 for left 2 for right.
 //function defining what a black pixel is will return either true or false
@@ -64,16 +63,16 @@ void turnRight(){
 	doMotors(60, 30, 30);
 	}
 void turn(int changeValue){
-		if (changeValue > 70 && whichDirection != 2) {
+		if (changeValue > 70) {
 		turnRight();
   }
 
-  if (changeValue < -15 && whichDirection != 1) {
+  if (changeValue < -15) {
 	 whichDirection = 1;
 	doMotors(50, 38, 30); //turn left
 	cout<<"left"<<endl;
   }
-  if (whichDirection != 0 && changeValue == 0 || changeValue > -5 && changeValue < 20){
+  if (changeValue == 0 || changeValue > -5 && changeValue < 20){
 	  whichDirection = 0;
 	  doMotors(60, 30, 30);
 	  }
@@ -137,15 +136,18 @@ int main() {
 	cout<<" Total Whiteness: "<<totWhite<<endl;
 	cout<<" Total Redness:" <<totRed<<endl;
 	int errorCorrection = 0;
+	int left = 0;
+	int right = 0;
 	  for(int i = 0; i<directionArray.size(); i++){
-		if(i<70 && i>25 && directionArray.at(i) >= 1){
-				errorCorrection -= 1;
+		if(i<70 && i>25){
+				left += directionArray.at(i);
 			}
-		if(i>115 && i<130 && directionArray.at(i) >= 1){
-			errorCorrection += 1;
+		if(i>80 && i<120){
+			right +=  directionArray.at(i)
 			}
 	  }
-	 cout<<errorCorrection<<endl;
+	 cout<<"left: " <<left<<endl;
+	 cout<<"right: " <<right<<endl;
 	 if(totBlack>50000){
 		 turn(0);
 		 }
