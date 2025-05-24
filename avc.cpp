@@ -4,7 +4,7 @@
 
 using namespace std;
 vector<int> whiteVector; //setting up a vector to store all the white pixels.
-vector<int> directionArray;
+int directionArray[320];
 int whichDirection = 0; //the direction it's currently going 0 for straigh 1 for left 2 for right.
 //function defining what a black pixel is will return either true or false
 //the threshold value will be used to compare the the current pixel with the current pixel is below the threshold it'll be classified as black.
@@ -97,14 +97,12 @@ int main() {
 		int totWhite = 0;
 		int totRed = 0;
 		int totBlack = 0;
-		int rowCount = 0;
     // for all pixels in latest image
-    for (int row = 100; row < 240; row++) {	
+    for (int row = 0; row < 240; row++) {	
 		for (int col = 0; col < 320; col++) {
 			if(isBlack(row,col, 50) == true){
 				totBlack+=1;
 				whiteVector.push_back(1);
-				rowCount += 1;
 				}
 			else if(isRed(row,col) == true){
 				totRed+=1;
@@ -115,8 +113,10 @@ int main() {
 				whiteVector.push_back(0);
 				}
 		}
-		directionArray.push_back(rowCount);
-		rowCount = 0;
+		for (int i = 0; i<whiteVector.size(); i++){
+		directionArray[i] += whiteVector.at(i);
+	}
+	whiteVector.clear();
 	}
 
 	//stuff
@@ -127,12 +127,12 @@ int main() {
 	cout<<" Total Whiteness: "<<totWhite<<endl;
 	cout<<" Total Redness:" <<totRed<<endl;
 	int errorCorrection = 0;
-	  for(int i = 0; i<directionArray.size(); i++){
+	  for(int i = 0; i<sizeof(directionArray); i++){
 		  cout<<directionArray[i];
-		if(i<100 && directionArray.at(i) > 10){
+		if(i<100 && directionArray[i] > 10){
 				errorCorrection -= 1;
 			}
-		if(i>170 && directionArray.at(i) > 10){
+		if(i>170 && directionArray[i] > 10){
 			errorCorrection += 1;
 			}
 	  }
