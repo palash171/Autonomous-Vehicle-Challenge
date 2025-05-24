@@ -119,7 +119,7 @@ int main() {
 				}
 		}
 		if (row == 0){
-		for (int i = -160; i<whiteVector.size() - 160; i++){
+		for (int i = -160; i<whiteVector.size() - 159; i++){
 			directionArray.push_back(i);
 		}
 		cout<<directionArray.size()<<endl;
