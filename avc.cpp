@@ -60,9 +60,6 @@ void doMotors(unsigned char m1s, unsigned char m2s, unsigned char m3s){
 void turnRight(){
 	doMotors(55, 46, 30); //turn right
 }
-void turnLeft(){
-	doMotors(50, 40, 30);
-	}
 void turn(int left, int right){
 		if (right > 1000) {
 		turnRight();
@@ -70,7 +67,12 @@ void turn(int left, int right){
   }
 
   else if (left > 1000) {
-	turnLeft();
+	if (left >8000){
+		doMotors(55, 35, 30);
+		sleep1(1000/240);
+		doMotors(50, 35, 30);
+		}
+	else{	doMotors(50, 40, 30);}
 	cout<<"left"<<endl;
   }
   else if(left == 0 && right == 0){
