@@ -67,19 +67,19 @@ void turn(int left, int right){
   }
 
   else if (left > 1000) {
-	if (left >8000){
+	if (left >10000){
 		doMotors(55, 35, 30);
 		sleep1(1000/240);
 		doMotors(50, 35, 30);
 		}
-	else{	doMotors(50, 40, 30);}
+	else{	doMotors(40, 44, 30);}
 	cout<<"left"<<endl;
   }
   else if(left == 0 && right == 0){
 	  doMotors(43, 50, 30);
 	  }
   else {
-	  doMotors(55, 35, 30);
+	  doMotors(50, 40, 30);
 	  }
 	hardware_exchange();
 }
