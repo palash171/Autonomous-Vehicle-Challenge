@@ -60,12 +60,12 @@ void doMotors(unsigned char m1s, unsigned char m2s, unsigned char m3s){
 	}
 void turn(int changeValue){
 		if (changeValue > 50 && whichDirection != 2) {
-		doMotors(48, 40, 30); //turn right
+		doMotors(50, 48, 30); //turn right
   }
 
   if (changeValue < -20 && whichDirection != 1) {
 	 whichDirection = 1;
-	doMotors(50, 48, 30); //turn left
+	doMotors(48, 30, 30); //turn left
 	cout<<"left"<<endl;
   }
   else if (whichDirection != 0){
