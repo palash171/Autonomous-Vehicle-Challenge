@@ -74,7 +74,7 @@ void turn(int left, int right){
 	cout<<"left"<<endl;
   }
   else if(left == 0 && right == 0){
-	  doMotors(40, 50, 30);
+	  doMotors(43, 50, 30);
 	  }
   else {
 	  doMotors(55, 35, 30);
