@@ -86,6 +86,9 @@ void turn(int left, int right){
 
 
 int main() {
+	for (int i = -160; i<= 160; i++){
+		directionArray.push_back(i);
+		}
 	int err = init(0);
 	cout<<"Error: "<<err<<endl;
 	open_screen_stream();
@@ -118,17 +121,9 @@ int main() {
 				whiteVector.push_back(0);
 				}
 		}
-		if (row == 0){
-		for (int i = -160; i<whiteVector.size() - 159; i++){
-			directionArray.push_back(i);
-		}
-		cout<<directionArray.size()<<endl;
-	}
-	else{
 		for (int i = 0; i<whiteVector.size(); i++){
 		directionArray.at(i) *= whiteVector.at(i);
 	}
-		}
 				whiteVector.clear();
 }
 
