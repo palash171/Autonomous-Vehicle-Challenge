@@ -4,6 +4,7 @@
 
 using namespace std;
 vector<int> whiteVector; //setting up a vector to store all the white pixels.
+vector<int> storeVector;
 vector<int> directionArray;
 int whichDirection = 0; //the direction it's currently going 0 for straigh 1 for left 2 for right.
 //function defining what a black pixel is will return either true or false
@@ -120,8 +121,9 @@ int main() {
 	}
 			}
 		else{
+		storeVector = directionArray;
 		for (int i = 0; i<whiteVector.size(); i++){
-		directionArray.at(i) += whiteVector.at(i);
+		directionArray.insert(directionArray.begin() + i, (whiteVector[i] + storeVector[i]));
 	}
 }
 	whiteVector.clear();
