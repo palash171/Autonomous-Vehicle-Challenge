@@ -136,8 +136,8 @@ int main() {
 	cout<<" Total Whiteness: "<<totWhite<<endl;
 	cout<<" Total Redness:" <<totRed<<endl;
 	int errorCorrection = 0;
-	int left = 0;
-	int right = 0;
+	double left = 0;
+	double right = 0;
 	  for(int i = 0; i<directionArray.size(); i++){
 		if(i<155 && i>50){
 				left += directionArray.at(i);
@@ -146,8 +146,8 @@ int main() {
 			right +=  directionArray.at(i);
 			}
 	  }
-	 cout<<"left: " <<left<<endl;
-	 cout<<"right: " <<right<<endl;
+	 cout<<"left: " <<left/right<<endl;
+	 cout<<"right: " <<right/left<<endl;
 	 if(totBlack>50000){
 		 doMotors(48, 48, 48);
 		 }
