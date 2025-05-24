@@ -160,7 +160,7 @@ int main() {
 	 turn(left, right);
  }
 
-	sleep1(1000/190); // slow down a bit to make display easier
+	sleep1(1); // slow down a bit to make display easier
   }
   close_screen_stream();
   
