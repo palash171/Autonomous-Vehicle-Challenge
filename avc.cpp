@@ -60,7 +60,7 @@ void doMotors(unsigned char m1s, unsigned char m2s, unsigned char m3s){
 void turnRight(){
 	doMotors(56, 47, 30); //turn right
 }
-void turn(int left, int right){
+void turn(int left, int right, int black){
 		if (right > 1000) {
 		turnRight();
 		cout<<"right"<<endl;
@@ -78,7 +78,7 @@ void turn(int left, int right){
   else if(left == 0 && right == 0){
 	  doMotors(43, 53, 30);
 	  }
-  else {
+  else if (black < 100) {
 	  doMotors(50, 40, 30);
 	  }
 	hardware_exchange();
@@ -158,8 +158,8 @@ int main() {
 		 }
 	else{
 		if(left >9000 && right > 2000){
-	 turn(left, right);}
-	 else{turn(0, 0);}
+	 turn(left, right, totBlack);}
+	 else{turn(0, 0, totBlack);}
  }
 
 	sleep1(1); // slow down a bit to make display easier
