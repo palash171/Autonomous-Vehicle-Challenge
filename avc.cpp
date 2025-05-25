@@ -155,7 +155,15 @@ int main() {
 	else{
 	turn(errorCorrection, totBlack);
  }
-
+	//timer for quadrant 2 gate
+ 	bool quadrant2 = false;
+	int timer = 10000;
+	for (int i; i< timer; i++){
+		if (i>= timer) {
+			quadrant2 = true;
+			i=timer +1;
+		}
+	}
 	sleep1(100); // slow down a bit to make display easier
   }
   close_screen_stream();
