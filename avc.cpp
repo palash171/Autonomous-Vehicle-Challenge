@@ -128,7 +128,7 @@ int main() {
 	}
 				whiteVector.clear();
 }
-	errorCorrection	= errorCorrection/240
+	errorCorrection	= errorCorrection/240;
 	
 
 	//stuff
