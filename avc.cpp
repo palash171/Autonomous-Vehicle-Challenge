@@ -152,7 +152,7 @@ int main() {
 	turn(errorCorrection, totBlack);
  }
 
-	sleep1(1); // slow down a bit to make display easier
+	sleep1(100); // slow down a bit to make display easier
   }
   close_screen_stream();
   
