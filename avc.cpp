@@ -157,7 +157,9 @@ int main() {
 		 doMotors(48, 48, 48);
 		 }
 	else{
-	 turn(left, right);
+		if(left >9000 && right > 2000){
+	 turn(left, right);}
+	 else{turn(0, 0);}
  }
 
 	sleep1(1); // slow down a bit to make display easier
