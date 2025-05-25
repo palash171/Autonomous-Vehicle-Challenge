@@ -141,7 +141,6 @@ int main() {
 	cout<<" Total Blackness: "<<totBlack<<endl;
 	cout<<" Total Whiteness: "<<totWhite<<endl;
 	cout<<" Total Redness:" <<totRed<<endl;
-	cout<<"error: "<<errorCorrection<<endl;
 	double left = 0;
 	double right = 0;
 	  for(int i = 0; i<directionArray.size(); i++){
@@ -150,6 +149,7 @@ int main() {
 	  }
 	 cout<<"left: " <<left<<endl;
 	 cout<<"right: " <<right<<endl;
+	 cout<<"error: "<<errorCorrection<<endl;
 	 if(totBlack>31000){
 		 doMotors(48, 48, 48);
 		 }
