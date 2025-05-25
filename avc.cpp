@@ -62,20 +62,21 @@ void turnRight(){
 	doMotors(56, 47, 30); //turn right
 }
 void turn(int correction, int blackness){
-		if (correction < -5) {
+		if (correction > 10) {
 		turnRight();
 		cout<<"right"<<endl;
   }
 
-  else if (correction > 10) {
+  else if (correction < -5) {
 	doMotors(50, 41, 30);
 	cout<<"left"<<endl;
   }
   else if(correction == 0 && blackness != 0){
-	  doMotors(43, 50, 30);
+	  doMotors(50, 40, 30);
 	  }
   else {
-	  doMotors(50, 40, 30);
+	  doMotors(43, 50, 30);
+	  
 	  }
 	hardware_exchange();
 }
