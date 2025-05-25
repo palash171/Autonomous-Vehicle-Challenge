@@ -62,12 +62,12 @@ void turnRight(){
 	doMotors(57, 47, 30); //turn right
 }
 void turn(int error, int black){
-		if (error > 0) {
+		if (error > 50) {
 		turnRight();
 		cout<<"right"<<endl;
   }
 
-  else if (error < 0) {
+  else if (error < -50) {
 	doMotors(49, 41, 30);
 	cout<<"left"<<endl;
   }
