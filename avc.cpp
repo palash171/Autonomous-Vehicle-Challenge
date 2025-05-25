@@ -108,6 +108,7 @@ int main() {
 		int totBlack = 0;
 		int errorCorrection = 0;
     // for all pixels in latest image
+    cout<<"array size: " <<directionArray.size()<<endl;
     for (int row = 0; row < 240; row++) {	
 		for (int col = 100; col < 300; col++) {
 			if(isBlack(row,col, 50) == true){
