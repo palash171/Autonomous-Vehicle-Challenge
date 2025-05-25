@@ -58,7 +58,7 @@ void doMotors(unsigned char m1s, unsigned char m2s, unsigned char m3s){
 	set_motors(3, m3s);
 	}
 void turnRight(){
-	doMotors(56, 47, 30); //turn right
+	doMotors(57, 47, 30); //turn right
 }
 void turn(int left, int right, int black){
 		if (right > 1000) {
@@ -72,13 +72,13 @@ void turn(int left, int right, int black){
 		sleep1(1000/240);
 		doMotors(50, 35, 30);
 		}
-	else{	doMotors(50, 41, 30);}
+	else{	doMotors(49, 41, 30);}
 	cout<<"left"<<endl;
   }
   else if(left == 0 && right == 0){
 	  doMotors(53, 43, 30);
 	  }
-  else if (black < 100) {
+  else if (black < 300) {
 	  doMotors(43, 53, 30);
 	  }
 	hardware_exchange();
