@@ -6,7 +6,7 @@ using namespace std;
 vector<int> whiteVector; //setting up a vector to store all the white pixels.
 vector<int> compareVector;
 vector<int> directionArray;
-int whichDirection = 0; //the direction it's currently going 0 for straigh 1 for left 2 for right.
+int changeDegree = 0; //the direction it's currently going 0 for straigh 1 for left 2 for right.
 //function defining what a black pixel is will return either true or false
 //the threshold value will be used to compare the the current pixel with the current pixel is below the threshold it'll be classified as black.
 bool isBlack(int row, int col, int threshold){
@@ -59,9 +59,10 @@ void doMotors(unsigned char m1s, unsigned char m2s, unsigned char m3s){
 	set_motors(3, m3s);
 	}
 void turnRight(){
-	doMotors(57, 47, 30); //turn right
+	doMotors(48+60*changeDegree, 30+60*changeDegree, 30); //turn right
 }
 void turn(int error, int black){
+	changeDegree = ((error*error)/2)/1000
 		if (error > 50) {
 		turnRight();
 		cout<<"right"<<endl;
