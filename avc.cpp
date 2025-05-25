@@ -124,6 +124,7 @@ int main() {
 				}
 		}
 		for (int i = 0; i<directionArray.size(); i++){
+			cout<<directionArray.at(i);
 			errorCorrection += whiteVector.at(i) * directionArray.at(i);
 	}
 				whiteVector.clear();
