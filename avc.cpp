@@ -4,6 +4,7 @@
 
 using namespace std;
 vector<int> whiteVector; //setting up a vector to store all the white pixels.
+vector<int> compareVector;
 vector<int> directionArray;
 int whichDirection = 0; //the direction it's currently going 0 for straigh 1 for left 2 for right.
 //function defining what a black pixel is will return either true or false
@@ -86,6 +87,9 @@ void turn(int left, int right, int black){
 
 
 int main() {
+	for (int i = -100; i<99; i++){
+		directionArray.push_back(i);
+		}
 	int err = init(0);
 	cout<<"Error: "<<err<<endl;
 	open_screen_stream();
@@ -102,9 +106,10 @@ int main() {
 		int totWhite = 0;
 		int totRed = 0;
 		int totBlack = 0;
+		int errorCorrection = 0;
     // for all pixels in latest image
     for (int row = 0; row < 240; row++) {	
-		for (int col = 0; col < 320; col++) {
+		for (int col = 100; col < 300; col++) {
 			if(isBlack(row,col, 50) == true){
 				totBlack+=1;
 				whiteVector.push_back(1);
@@ -119,15 +124,16 @@ int main() {
 				}
 		}
 		if (row == 0){
-		for (int i = 0; i<whiteVector.size(); i++){
-			directionArray.push_back(whiteVector.at(i));
-		}
+			compareVector = directionArray;
 	}
 	else{
-				for (int i = 0; i<whiteVector.size(); i++){
-		directionArray.at(i) += whiteVector.at(i);
+		for (int i = 0; i<directionArray.size(); i++){
+		directionArray.at(i) *= compareVector.at(i);
+		errorCorrection += directionArray.at(i);
 	}
 		}
+				directionArray.clear();
+				directionArray = compareVector;
 				whiteVector.clear();
 }
 
@@ -140,7 +146,7 @@ int main() {
 	cout<<" Total Blackness: "<<totBlack<<endl;
 	cout<<" Total Whiteness: "<<totWhite<<endl;
 	cout<<" Total Redness:" <<totRed<<endl;
-	int errorCorrection = 0;
+	cout<<"error: "<<errorCorrection<<endl;
 	double left = 0;
 	double right = 0;
 	  for(int i = 0; i<directionArray.size(); i++){
