@@ -143,7 +143,12 @@ int main() {
 	double right = 0;
 	  for(int i = 0; i<storeVector.size(); i++){
 		  cout<<storeVector.at(i);
-		errorCorrection += storeVector.at(i);
+		  if(i < 160 && storeVector.at(i) > 0){
+			  errorCorrection -= 1;
+			  }
+			else if (i >180 && storeVector.at(i) > 0){
+				errorCorrection += 1;
+			}
 	  }
 	  cout<<errorCorrection<<endl;
 	 cout<<"left: " <<left<<endl;
