@@ -127,7 +127,7 @@ int main() {
 			compareVector = whiteVector;
 			}
 		for (int i = 0; i<directionArray.size(); i++){
-			if(whiteVector.at(i) != compareVector.at(i)){
+			if(whiteVector.at(i) != 0 && compareVector.at(i) == 0){
 				compareVector.at(i) = whiteVector.at(i);
 				}
 	}
