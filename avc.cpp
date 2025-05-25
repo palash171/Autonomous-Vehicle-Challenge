@@ -149,7 +149,7 @@ int main() {
 		 doMotors(48, 48, 48);
 		 }
 	else{
-	turn(errorCorrection, totBlack)
+	turn(errorCorrection, totBlack);
  }
 
 	sleep1(1); // slow down a bit to make display easier
