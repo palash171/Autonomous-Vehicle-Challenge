@@ -140,12 +140,7 @@ int main() {
 	double left = 0;
 	double right = 0;
 	  for(int i = 0; i<directionArray.size(); i++){
-		if(i<170 && i>10){
-				left += directionArray.at(i);
-			}
-		if(i>190 && i<320){
-			right +=  directionArray.at(i);
-			}
+		cout<<directionArray.at(i);
 	  }
 	 cout<<"left: " <<left<<endl;
 	 cout<<"right: " <<right<<endl;
