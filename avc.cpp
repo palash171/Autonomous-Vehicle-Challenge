@@ -4,7 +4,6 @@
 
 using namespace std;
 vector<int> whiteVector; //setting up a vector to store all the white pixels.
-vector<int> storeVector;
 vector<int> directionArray;
 int whichDirection = 0; //the direction it's currently going 0 for straigh 1 for left 2 for right.
 //function defining what a black pixel is will return either true or false
@@ -59,34 +58,34 @@ void doMotors(unsigned char m1s, unsigned char m2s, unsigned char m3s){
 	set_motors(3, m3s);
 	}
 void turnRight(){
-	doMotors(55, 48, 30); //turn right
+	doMotors(56, 47, 30); //turn right
 }
-void turn(int correction, int blackness){
-		if (correction > 10) {
+void turn(int left, int right){
+		if (right > 1000) {
 		turnRight();
 		cout<<"right"<<endl;
   }
 
-  else if (correction < -10) {
-	doMotors(50, 40, 30);
+  else if (left > 1000) {
+	if (left >10000){
+		doMotors(55, 35, 30);
+		sleep1(1000/240);
+		doMotors(50, 35, 30);
+		}
+	else{	doMotors(50, 41, 30);}
 	cout<<"left"<<endl;
   }
-  else if(correction == 0 && blackness != 0){
-	  doMotors(55, 45, 30);
+  else if(left == 0 && right == 0){
+	  doMotors(43, 50, 30);
 	  }
   else {
-	  doMotors(43, 50, 30);
-	  
+	  doMotors(50, 40, 30);
 	  }
 	hardware_exchange();
 }
 
 
 int main() {
-	for (int i = -160; i<= 159; i++){
-		directionArray.push_back(i);
-		}
-	cout<<directionArray.size()<<endl;
 	int err = init(0);
 	cout<<"Error: "<<err<<endl;
 	open_screen_stream();
@@ -120,14 +119,21 @@ int main() {
 				}
 		}
 		if (row == 0){
-			storeVector = whiteVector;
-			}
-		for (int i = 0; i<directionArray.size(); i++){
-		directionArray.at(i) = directionArray.at(i) * whiteVector.at(i);
-		storeVector.at(i) += directionArray.at(i);
+		for (int i = 0; i<whiteVector.size(); i++){
+			directionArray.push_back(whiteVector.at(i));
+		}
 	}
+	else{
+				for (int i = 0; i<whiteVector.size(); i++){
+		directionArray.at(i) += whiteVector.at(i);
+	}
+		}
 				whiteVector.clear();
 }
+
+	
+
+	//stuff
 	
 	cout<<directionArray.size()<<endl;
 	//couts just for testing, will most likely change later.
@@ -135,21 +141,23 @@ int main() {
 	cout<<" Total Whiteness: "<<totWhite<<endl;
 	cout<<" Total Redness:" <<totRed<<endl;
 	int errorCorrection = 0;
-	  for(int i = 0; i<storeVector.size(); i++){
-		  cout<<storeVector.at(i);
-		  if(i < 155 && storeVector.at(i) > 0){
-			  errorCorrection -= 1;
-			  }
-			else if (i >165 && storeVector.at(i) > 0){
-				errorCorrection += 1;
+	double left = 0;
+	double right = 0;
+	  for(int i = 0; i<directionArray.size(); i++){
+		if(i<170 && i>10){
+				left += directionArray.at(i);
+			}
+		if(i>190 && i<320){
+			right +=  directionArray.at(i);
 			}
 	  }
-	  cout<<errorCorrection<<endl;
+	 cout<<"left: " <<left<<endl;
+	 cout<<"right: " <<right<<endl;
 	 if(totBlack>31000){
 		 doMotors(48, 48, 48);
 		 }
 	else{
-	 turn(errorCorrection, totBlack);
+	 turn(left, right);
  }
 
 	sleep1(1); // slow down a bit to make display easier
