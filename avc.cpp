@@ -61,22 +61,17 @@ void doMotors(unsigned char m1s, unsigned char m2s, unsigned char m3s){
 void turnRight(){
 	doMotors(56, 47, 30); //turn right
 }
-void turn(int left, int right){
-		if (right > 1000) {
+void turn(int correction, int blackness){
+		if (correction < -5) {
 		turnRight();
 		cout<<"right"<<endl;
   }
 
-  else if (left > 1000) {
-	if (left >10000){
-		doMotors(55, 35, 30);
-		sleep1(1000/240);
-		doMotors(50, 35, 30);
-		}
-	else{	doMotors(50, 41, 30);}
+  else if (correction > 10) {
+	doMotors(50, 41, 30);
 	cout<<"left"<<endl;
   }
-  else if(left == 0 && right == 0){
+  else if(correction == 0 && blackness != 0){
 	  doMotors(43, 50, 30);
 	  }
   else {
@@ -139,8 +134,6 @@ int main() {
 	cout<<" Total Whiteness: "<<totWhite<<endl;
 	cout<<" Total Redness:" <<totRed<<endl;
 	int errorCorrection = 0;
-	double left = 0;
-	double right = 0;
 	  for(int i = 0; i<storeVector.size(); i++){
 		  cout<<storeVector.at(i);
 		  if(i < 160 && storeVector.at(i) > 0){
@@ -151,13 +144,11 @@ int main() {
 			}
 	  }
 	  cout<<errorCorrection<<endl;
-	 cout<<"left: " <<left<<endl;
-	 cout<<"right: " <<right<<endl;
 	 if(totBlack>31000){
 		 doMotors(48, 48, 48);
 		 }
 	else{
-	 turn(left, right);
+	 turn(errorCorrection, totBlack);
  }
 
 	sleep1(1); // slow down a bit to make display easier
