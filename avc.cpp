@@ -129,7 +129,7 @@ int main() {
 	else{
 		for (int i = 0; i<directionArray.size(); i++){
 		directionArray.at(i) *= compareVector.at(i);
-		errorCorrection += directionArray.at(i);
+		cout<<directionArray.at(i);
 		cout<<errorCorrection;
 	}
 		}
