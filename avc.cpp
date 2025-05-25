@@ -88,7 +88,7 @@ void turn(int error, int black){
 int main() {
 	for (int i = -160; i<160; i++){
 		if(i < 0){directionArray.push_back(-1);}
-		else if(i == 0){directionArray.push)back(0);}
+		else if(i == 0){directionArray.push_back(0);}
 		else{directionArray.push_back(1);}
 		}
 	int err = init(0);
