@@ -122,7 +122,7 @@ int main() {
 				whiteVector.push_back(0);
 				}
 		}
-		if(col == 100){
+		if(row == 0){
 			compareVector = whiteVector;
 			}
 		for (int i = 0; i<directionArray.size(); i++){
