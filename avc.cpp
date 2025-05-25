@@ -32,6 +32,7 @@ int whichQuadrent(if quadrant2){
 	send_to_server(message);
 	receive_from_server(message);
 	send_to_server(message);
+	quadrant2 = false;
 	return 0;
 	}
 //may not need this so its been commented out.
