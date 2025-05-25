@@ -146,7 +146,7 @@ int main() {
 		  if(i < 160 && storeVector.at(i) > 0){
 			  errorCorrection -= 1;
 			  }
-			else if (i >180 && storeVector.at(i) > 0){
+			else if (i >160 && storeVector.at(i) > 0){
 				errorCorrection += 1;
 			}
 	  }
