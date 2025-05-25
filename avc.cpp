@@ -72,10 +72,10 @@ void turn(int error, int black){
 	cout<<"left"<<endl;
   }
   else if(error == 0){
-	  doMotors(53, 43, 30);
+	  doMotors(57, 47, 30);
 	  }
   else if (black < 300) {
-	  doMotors(43, 53, 30);
+	  doMotors(47, 57, 30);
 	  }
 	hardware_exchange();
 }
