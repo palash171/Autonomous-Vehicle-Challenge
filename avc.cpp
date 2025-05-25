@@ -15,7 +15,11 @@ bool isBlack(int row, int col, int threshold){
 		}
 	else{return false;}
 }
-
+bool quadrent = true;
+bool quadrent2 = false;
+bool quadrent3 = false;
+bool quadrent4 = false;
+bool gateOpen = false;
 //function defining what red pixel is, will return either true or false
 bool isRed(int row, int col){
 	if(((int)get_pixel(row, col, 0)>(int)get_pixel(row, col, 1)*1.5) && (int)get_pixel(row, col, 0)>(int)get_pixel(row, col, 2)*1.5){
@@ -23,8 +27,9 @@ bool isRed(int row, int col){
 		}
 	else{return false;}
 }
-//for determining the quadrent, will return either 1,2,3 or 4 for each different quadrent.
-int whichQuadrent(if quadrant2){
+
+
+int quadrent2() {
 	char message[15] = "Please";
 	int port=1023;
 	char address[15]="130.195.3.53";
@@ -32,9 +37,38 @@ int whichQuadrent(if quadrant2){
 	send_to_server(message);
 	receive_from_server(message);
 	send_to_server(message);
-	quadrant2 = false;
+	gateOpen = true;
 	return 0;
+}
+
+int quadrent3() {
+	//Code for quadrent 3
+}
+
+int quadrent4(int col, int totRedPix) {
+	pixAv = col / totRedPix;
+	if (pixAv > 40000) {
+		turn(errorCorrection, totBlack);
 	}
+	vector<int> redObject;
+	vector<int> compare;
+}
+
+//for determining the quadrent, will return either 1,2,3 or 4 for each different quadrent.
+int whichQuadrent(){
+	if (quadrent2){
+		return 2;
+	}
+	if (quadrent3) {
+		return 3;
+	}
+	if (quadrent4) {
+		return 4;
+	}
+	else {
+		return 1;
+	}
+}
 //may not need this so its been commented out.
 /*void whiteVector(){
 	whiteVector = {};
@@ -97,7 +131,7 @@ int main() {
 	doMotors(30, 30, 30);//setting the motors.
 	update();//intializing the array.
 	bool continueLoop = true;
-  
+  	bool quadrent3 = false
   
   // will continue forever for now.
 	while (continueLoop == true) {
@@ -111,6 +145,9 @@ int main() {
     cout<<"array size: " <<directionArray.size()<<endl;
     for (int row = 0; row < 240; row++) {	
 		for (int col = 100; col < 300; col++) {
+			if(whichQuadrent() == 4) {
+				quadrent4(col, totRed);
+			}
 			if(isBlack(row,col, 30) == true){
 				totBlack+=1;
 				whiteVector.push_back(1);
@@ -153,17 +190,32 @@ int main() {
 	 if(totBlack>31000){
 		 doMotors(48, 48, 48);
 		 }
-	else{
-	turn(errorCorrection, totBlack);
- }
-	//timer for quadrant 2 gate
- 	bool quadrant2 = false;
-	int timer = 10000;
-	for (int i; i< timer; i++){
-		if (i>= timer) {
-			quadrant2 = true;
-			i=timer +1;
+	else if (whichQuadrent() == 2){
+		if (!gateOpen) {
+		quadrent2();
 		}
+		turn(errorCorrection, totBlack);
+	}
+	else if (whichQuadrent() == 3){
+		//intersection code
+		turn(errorCorrection, totBlack);
+	}
+	else {
+		turn(errorCorrection, totBlack);
+	}
+
+	//timer for quadrant 2 gate
+ 		int i =0;
+ 		int timer = 10000;
+		bool quadrent2 = false
+		if (i>= timer) {
+			quadrent2 = true;
+		}
+		i++;
+
+	//Trigger for quadrent 3 intersections
+	if (totRed>10000) {
+		quadrent3 = true;
 	}
 	sleep1(100); // slow down a bit to make display easier
   }
