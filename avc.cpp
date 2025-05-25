@@ -130,6 +130,7 @@ int main() {
 		for (int i = 0; i<directionArray.size(); i++){
 		directionArray.at(i) *= compareVector.at(i);
 		errorCorrection += directionArray.at(i);
+		cout<<errorCorrection;
 	}
 		}
 				directionArray.clear();
