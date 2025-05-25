@@ -124,7 +124,6 @@ int main() {
 				}
 		}
 		for (int i = 0; i<directionArray.size(); i++){
-			cout<<directionArray.at(i);
 			errorCorrection += whiteVector.at(i) * directionArray.at(i);
 	}
 				whiteVector.clear();
@@ -134,7 +133,6 @@ int main() {
 
 	//stuff
 	
-	cout<<directionArray.size()<<endl;
 	//couts just for testing, will most likely change later.
 	cout<<" Total Blackness: "<<totBlack<<endl;
 	cout<<" Total Whiteness: "<<totWhite<<endl;
