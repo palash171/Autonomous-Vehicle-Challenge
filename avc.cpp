@@ -59,7 +59,7 @@ void doMotors(unsigned char m1s, unsigned char m2s, unsigned char m3s){
 	set_motors(3, m3s);
 	}
 void turnRight(){
-	doMotors(56, 47, 30); //turn right
+	doMotors(55, 48, 30); //turn right
 }
 void turn(int correction, int blackness){
 		if (correction > 10) {
