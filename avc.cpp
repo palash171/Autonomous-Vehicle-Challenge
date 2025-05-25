@@ -65,7 +65,7 @@ void turnLeft(){
 	doMotors(48-int(changeDegree*12), 48 - int(changeDegree*12), 30); //turn right
 	}
 void turn(int error, int black){
-	changeDegree = ((error*error)/2)/10000;
+	changeDegree = ((error*error)/2)/10;
 		if (error > 50) {
 		turnRight();
 		cout<<"right"<<endl;
@@ -145,7 +145,6 @@ int main() {
 	double right = 0;
 	  for(int i = 0; i<directionArray.size(); i++){
 		  errorCorrection += directionArray.at(i) * compareVector.at(i);
-		cout<<compareVector.at(i);
 	  }
 	 cout<<"left: " <<left<<endl;
 	 cout<<"right: " <<right<<endl;
