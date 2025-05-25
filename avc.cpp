@@ -61,6 +61,9 @@ void doMotors(unsigned char m1s, unsigned char m2s, unsigned char m3s){
 void turnRight(){
 	doMotors(48+changeDegree*18, 48 + changeDegree*12, 30); //turn right
 }
+void turnLeft(){
+	doMotors(48-changeDegree*12, 48 - changeDegree*18, 30); //turn right
+	}
 void turn(int error, int black){
 	changeDegree = ((error*error)/2)/1000;
 		if (error > 50) {
@@ -69,7 +72,7 @@ void turn(int error, int black){
   }
 
   else if (error < -50) {
-	doMotors(49, 41, 30);
+	turnLeft();
 	cout<<"left"<<endl;
   }
   else if(error == 0){
