@@ -76,10 +76,10 @@ void turn(int left, int right, int black){
 	cout<<"left"<<endl;
   }
   else if(left == 0 && right == 0){
-	  doMotors(43, 53, 30);
+	  doMotors(53, 43, 30);
 	  }
   else if (black < 100) {
-	  doMotors(50, 40, 30);
+	  doMotors(43, 53, 30);
 	  }
 	hardware_exchange();
 }
