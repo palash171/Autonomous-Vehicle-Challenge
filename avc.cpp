@@ -87,7 +87,8 @@ void turn(int error, int black){
 
 int main() {
 	for (int i = -100; i<99; i++){
-		directionArray.push_back(i);
+		if(i < 0){directionArray.push_back(-1);}
+		else{directionArray.push_back(1);}
 		}
 	int err = init(0);
 	cout<<"Error: "<<err<<endl;
