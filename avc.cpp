@@ -62,7 +62,7 @@ void turnRight(){
 	doMotors(56, 46, 30); //turn right
 }
 void turnLeft(){
-	doMotors(50, 35, 30); //turn Left
+	doMotors(50, 40, 30); //turn Left
 	}
 void turn(int error, int black){
 	changeDegree = ((error*error)/2)/100;
