@@ -61,22 +61,17 @@ void doMotors(unsigned char m1s, unsigned char m2s, unsigned char m3s){
 void turnRight(){
 	doMotors(57, 47, 30); //turn right
 }
-void turn(int left, int right, int black){
-		if (right > 1000) {
+void turn(int error, int black){
+		if (error > 0) {
 		turnRight();
 		cout<<"right"<<endl;
   }
 
-  else if (left > 1000) {
-	if (left >10000){
-		doMotors(55, 35, 30);
-		sleep1(1000/240);
-		doMotors(50, 35, 30);
-		}
-	else{	doMotors(49, 41, 30);}
+  else if (error < 0) {
+	doMotors(49, 41, 30);
 	cout<<"left"<<endl;
   }
-  else if(left == 0 && right == 0){
+  else if(error == 0){
 	  doMotors(53, 43, 30);
 	  }
   else if (black < 300) {
@@ -154,9 +149,7 @@ int main() {
 		 doMotors(48, 48, 48);
 		 }
 	else{
-		if(left >9000 && right > 2000){
-	 turn(left, right, totBlack);}
-	 else{turn(0, 0, totBlack);}
+	turn(errorCorrection, totBlack)
  }
 
 	sleep1(1); // slow down a bit to make display easier
