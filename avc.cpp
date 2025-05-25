@@ -101,7 +101,6 @@ int main() {
   // will continue forever for now.
 	while (continueLoop == true) {
 		whiteVector.clear();
-		directionArray.clear();
 		update();
 		int totWhite = 0;
 		int totRed = 0;
