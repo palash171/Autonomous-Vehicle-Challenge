@@ -68,7 +68,7 @@ void turn(int correction, int blackness){
   }
 
   else if (correction < -10) {
-	doMotors(50, 43, 30);
+	doMotors(50, 45, 30);
 	cout<<"left"<<endl;
   }
   else if(correction == 0 && blackness != 0){
