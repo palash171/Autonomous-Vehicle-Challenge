@@ -65,7 +65,7 @@ void turnLeft(){
 	doMotors(48-int(changeDegree*12), 48 - int(changeDegree*12), 30); //turn right
 	}
 void turn(int error, int black){
-	changeDegree = ((error*error)/2)/10;
+	changeDegree = ((error*error)/2)/100;
 		if (error > 50) {
 		turnRight();
 		cout<<"right"<<endl;
