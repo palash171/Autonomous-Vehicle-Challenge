@@ -72,7 +72,7 @@ void turn(int error, int black){
 	cout<<"left"<<endl;
   }
   else if(error == 0){
-	  doMotors(57, 45, 30);
+	  doMotors(56, 45, 30);
 	  }
   else if (black < 300) {
 	  doMotors(45, 57, 30);
@@ -149,7 +149,7 @@ int main() {
 		 doMotors(48, 48, 48);
 		 }
 	else{
-	turn(0, totBlack);
+	turn(errorCorrection, totBlack);
  }
 
 	sleep1(100); // slow down a bit to make display easier
