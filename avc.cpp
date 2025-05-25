@@ -140,7 +140,7 @@ int main() {
 	double left = 0;
 	double right = 0;
 	  for(int i = 0; i<directionArray.size(); i++){
-		cout<<directionArray.at(i);
+		cout<<whiteVector.at(i);
 	  }
 	 cout<<"left: " <<left<<endl;
 	 cout<<"right: " <<right<<endl;
