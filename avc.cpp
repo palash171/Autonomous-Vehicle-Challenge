@@ -137,10 +137,10 @@ int main() {
 	int errorCorrection = 0;
 	  for(int i = 0; i<storeVector.size(); i++){
 		  cout<<storeVector.at(i);
-		  if(i < 160 && storeVector.at(i) > 0){
+		  if(i < 155 && storeVector.at(i) > 0){
 			  errorCorrection -= 1;
 			  }
-			else if (i >160 && storeVector.at(i) > 0){
+			else if (i >165 && storeVector.at(i) > 0){
 				errorCorrection += 1;
 			}
 	  }
