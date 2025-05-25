@@ -122,12 +122,16 @@ int main() {
 				whiteVector.push_back(0);
 				}
 		}
+		if(col == 100){
+			compareVector = whiteVector;
+			}
 		for (int i = 0; i<directionArray.size(); i++){
-			errorCorrection += whiteVector.at(i) * directionArray.at(i);
+			if(whiteVector.at(i) != compareVector.at(i)){
+				compareVector.at(i) = whiteVector.at(i);
+				}
 	}
 				whiteVector.clear();
 }
-	errorCorrection	= errorCorrection/240;
 	
 
 	//stuff
@@ -140,7 +144,8 @@ int main() {
 	double left = 0;
 	double right = 0;
 	  for(int i = 0; i<directionArray.size(); i++){
-		cout<<whiteVector.at(i);
+		  errorCorrection += directionArray.at(i) * compareVector.at(i);
+		cout<<compareVector.at(i);
 	  }
 	 cout<<"left: " <<left<<endl;
 	 cout<<"right: " <<right<<endl;
