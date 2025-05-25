@@ -123,18 +123,9 @@ int main() {
 				whiteVector.push_back(0);
 				}
 		}
-		if (row == 0){
-			compareVector = directionArray;
-	}
-	else{
 		for (int i = 0; i<directionArray.size(); i++){
-		directionArray.at(i) *= compareVector.at(i);
-		cout<<directionArray.at(i);
-		cout<<errorCorrection;
+			errorCorrection += whiteVector.at(i) * directionArray.at(i);
 	}
-		}
-				directionArray.clear();
-				directionArray = compareVector;
 				whiteVector.clear();
 }
 
