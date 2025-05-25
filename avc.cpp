@@ -76,18 +76,19 @@ void turn(int error, int black){
 	cout<<"left"<<endl;
   }
   else if(error == 0){
-	  doMotors(56, 45, 30);
+	  doMotors(55, 45, 30);
 	  }
   else if (black < 300) {
-	  doMotors(45, 57, 30);
+	  doMotors(45, 55, 30);
 	  }
 	hardware_exchange();
 }
 
 
 int main() {
-	for (int i = -100; i<99; i++){
+	for (int i = -160; i<160; i++){
 		if(i < 0){directionArray.push_back(-1);}
+		else if(i == 0){directionArray.push)back(0);}
 		else{directionArray.push_back(1);}
 		}
 	int err = init(0);
@@ -108,8 +109,8 @@ int main() {
 		int errorCorrection = 0;
     // for all pixels in latest image
     cout<<"array size: " <<directionArray.size()<<endl;
-    for (int row = 0; row < 240; row++) {	
-		for (int col = 100; col < 300; col++) {
+    for (int row = 100; row < 240; row++) {	
+		for (int col = 0; col < 320; col++) {
 			if(isBlack(row,col, 30) == true){
 				totBlack+=1;
 				whiteVector.push_back(1);
@@ -123,7 +124,7 @@ int main() {
 				whiteVector.push_back(0);
 				}
 		}
-		if(row == 0){
+		if(row == 100){
 			compareVector = whiteVector;
 			}
 		for (int i = 0; i<directionArray.size(); i++){
