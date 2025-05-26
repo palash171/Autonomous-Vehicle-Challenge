@@ -10,6 +10,11 @@ vector<int> snapShot;
 int changeDegree = 0; //the direction it's currently going 0 for straigh 1 for left 2 for right.
 //function defining what a black pixel is will return either true or false
 //the threshold value will be used to compare the the current pixel with the current pixel is below the threshold it'll be classified as black.
+ bool quadrent = true;
+	bool quadrent2 = false;
+	bool quadrent3 = false;
+	bool quadrent4 = false;
+	bool gateOpen = false;
 bool isBlack(int row, int col, int threshold){
 	if((int)get_pixel(row, col, 0)<threshold && (int)get_pixel(row, col, 1)<threshold && (int)get_pixel(row, col, 2)<threshold){
 		return true;
@@ -133,11 +138,6 @@ int main() {
 	doMotors(48, 48, 30);//setting the motors.
 	update();//intializing the array.
 	bool continueLoop = true;
-  bool quadrent = true;
-	bool quadrent2 = false;
-	bool quadrent3 = false;
-	bool quadrent4 = false;
-	bool gateOpen = false;
   // will continue forever for now.
 	while (continueLoop == true) {
 		whiteVector.clear();
