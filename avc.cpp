@@ -133,7 +133,7 @@ int main() {
     for (int row = 0; row < 240; row++) {	
 		for (int col = 100; col < 300; col++) {
 			if(whichQuadrentf() == 4) {
-				quadrent4(col, totRed);
+				quadrent4f(col, totRed);
 			}
 			if(isBlack(row,col, 30) == true){
 				totBlack+=1;
