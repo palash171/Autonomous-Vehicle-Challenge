@@ -84,6 +84,7 @@ int quadrent4f(int col, int totRedPix) {
 	/*
 	 double pixAv = col / totRedPix;
 	if (pixAv > 80000) {
+		doMotors(45, 45, 45);
 		quadrent4 = false;
 		}
 	if (pixAv > 40000) {
