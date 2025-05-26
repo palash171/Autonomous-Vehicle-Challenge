@@ -41,7 +41,7 @@ void doMotors(unsigned char m1s, unsigned char m2s, unsigned char m3s){
 	set_motors(3, m3s);
 	}
 void turnRight(){
-	doMotors(55, 45+changeDegree*13, 30); //turn right
+	doMotors(55, 45+changeDegree*10, 30); //turn right
 }
 void turnLeft(){
 	doMotors(45-changeDegree*10, 45, 30); //turn Left
@@ -127,8 +127,7 @@ int whichQuadrentf(){
 
 int main() {
 	for (int i = -110; i<109; i++){
-		if(i < 0){directionArray.push_back(-1);}
-		else{directionArray.push_back(1);}
+		directionArray.push_back(i);
 		}
 	bool firstLoop = true;
 	int offsetValue = 0;
@@ -148,7 +147,7 @@ int main() {
 		int errorCorrection = 0;
     // for all pixels in latest image
     cout<<"array size: " <<directionArray.size()<<endl;
-    for (int row = 0; row < 240; row++) {	
+    int row = 120;	
 		for (int col = 50; col < 270; col++) {
 			if(whichQuadrentf() == 4) {
 				quadrent4f(col, totRed);
@@ -179,7 +178,6 @@ int main() {
 				}
 	}
 				whiteVector.clear();
-}
 		firstLoop = false;
 
 	//stuff
