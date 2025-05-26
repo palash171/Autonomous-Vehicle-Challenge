@@ -118,7 +118,7 @@ int main() {
 	doMotors(30, 30, 30);//setting the motors.
 	update();//intializing the array.
 	bool continueLoop = true;
-  	bool quadrent3 = false
+  	bool quadrent3 = false;
   
   // will continue forever for now.
 	while (continueLoop == true) {
