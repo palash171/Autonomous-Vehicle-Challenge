@@ -78,6 +78,7 @@ int quadrent2f() {
 
 int quadrent3f() {
 	//Code for quadrent 3
+
 }
 
 int quadrent4f(int col, int totRedPix) {
@@ -103,7 +104,7 @@ int quadrent4f(int col, int totRedPix) {
 		redObject.clear();
 		
 	for (i = 0; i<directionRed.size(); i++) {
-		redCorrection += redObject * compareRed;
+		redCorrection += directionRed.size() * compareRed;
 		*/
 }
 
@@ -128,6 +129,9 @@ int main() {
 	for (int i = -100; i<99; i++){
 		if(i < 0){directionArray.push_back(-1);}
 		else{directionArray.push_back(1);}
+
+		/*if(i < 0){directionRed.push_back(-1);}
+		else{directionRed.push_back(1);}*/
 		}
 	int err = init(0);
 	cout<<"Error: "<<err<<endl;
@@ -159,6 +163,7 @@ int main() {
 			else if(isRed(row,col) == true){
 				totRed+=1;
 				whiteVector.push_back(0);
+				//redObject.push_back(1);
 				}
 			else{
 				totWhite+=1;
@@ -219,6 +224,7 @@ int main() {
 
 	//Trigger for quadrent 3 intersections
 	if (totRed>10000) {
+		quadrent2 = false;
 		quadrent3 = true;
 	}
 	sleep1(100); // slow down a bit to make display easier
