@@ -79,8 +79,9 @@ int quadrent2f() {
 int quadrent3f() {
 	//Code for quadrent 3
 }
-/*
+
 int quadrent4f(int col, int totRedPix) {
+	/*
 	int pixAv = col / totRedPix;
 	if (pixAv > 40000) {
 		turn(errorCorrection, totBlack);
@@ -88,8 +89,9 @@ int quadrent4f(int col, int totRedPix) {
 	vector<int> redObject;
 	vector<int> compare;
 	return 0;
+	*/
 }
-*/
+
 
 //for determining the quadrent, will return either 1,2,3 or 4 for each different quadrent.
 int whichQuadrentf(){
