@@ -138,7 +138,7 @@ void turn(int error, int black){
 	hardware_exchange();
 }
 
-int quadrent2f() {
+int quadrent2() {
 	char message[15] = "Please";
 	int port=1023;
 	char address[15]="130.195.3.53";
@@ -150,11 +150,11 @@ int quadrent2f() {
 	return 0;
 }
 
-int quadrent3f() {
+int quadrent3() {
 	//Code for quadrent 3
 }
 
-int quadrent4f(int col, int totRedPix) {
+int quadrent4(int col, int totRedPix) {
 	/*
 	int pixAv = col / totRedPix;
 	if (pixAv > 40000) {
@@ -215,8 +215,8 @@ int main() {
     cout<<"array size: " <<directionArray.size()<<endl;
     for (int row = 0; row < 240; row++) {	
 		for (int col = 100; col < 300; col++) {
-			if(whichQuadrentf() == 4) {
-				quadrent4f(col, totRed);
+			if(whichQuadrent() == 4) {
+				quadrent4(col, totRed);
 			}
 			if(isBlack(row,col, 30) == true){
 				totBlack+=1;
@@ -260,13 +260,13 @@ int main() {
 	 if(totBlack>31000){
 		 doMotors(48, 48, 48);
 		 }
-	else if (whichQuadrentf() == 2){
+	else if (whichQuadrent() == 2){
 		if (!gateOpen) {
-		quadrent2f();
+		quadrent2();
 		}
 		turn(errorCorrection, totBlack);
 	}
-	else if (whichQuadrentf() == 3){
+	else if (whichQuadrent() == 3){
 		//intersection code
 		turn(errorCorrection, totBlack);
 	}
