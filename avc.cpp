@@ -46,7 +46,7 @@ int quadrent3f() {
 }
 
 int quadrent4f(int col, int totRedPix) {
-	pixAv = col / totRedPix;
+	int pixAv = col / totRedPix;
 	if (pixAv > 40000) {
 		turn(errorCorrection, totBlack);
 	}
