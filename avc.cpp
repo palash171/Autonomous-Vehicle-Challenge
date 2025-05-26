@@ -131,7 +131,7 @@ int main() {
 	int err = init(0);
 	cout<<"Error: "<<err<<endl;
 	open_screen_stream();
-	doMotors(30, 30, 30);//setting the motors.
+	doMotors(48, 48, 30);//setting the motors.
 	update();//intializing the array.
 	bool continueLoop = true;
   	bool quadrent3 = false;
