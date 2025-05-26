@@ -100,7 +100,7 @@ void turnLeft(){
 	doMotors(50, 35, 30); //turn Left
 	}
 void turn(int error, int black){
-	changeDegree = ((error*error)/2)/100;
+	changeDegree = abs(error)/100;
 		if (error > 50) {
 		turnRight();
 		cout<<"right"<<endl;
