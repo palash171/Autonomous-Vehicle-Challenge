@@ -165,7 +165,7 @@ int main() {
 				whiteVector.push_back(0);
 				}
 		}
-		if(row == 0){
+		if(row == 120){
 			compareVector = whiteVector;
 			snapShot = whiteVector;
 			}
