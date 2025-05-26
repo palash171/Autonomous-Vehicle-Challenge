@@ -6,6 +6,10 @@ using namespace std;
 vector<int> whiteVector; //setting up a vector to store all the white pixels.
 vector<int> compareVector;
 vector<int> directionArray;
+//vectors to store red object
+vector<int> redObject;
+vector<int> compareRed;
+vector<int> directionRed;
 int changeDegree = 0; //the direction it's currently going 0 for straigh 1 for left 2 for right.
 //function defining what a black pixel is will return either true or false
 //the threshold value will be used to compare the the current pixel with the current pixel is below the threshold it'll be classified as black.
@@ -46,12 +50,28 @@ int quadrent3() {
 }
 
 int quadrent4(int col, int totRedPix) {
+	if (pixAv > 80000) {
+		quadrent4 = false;
+		}
 	pixAv = col / totRedPix;
 	if (pixAv > 40000) {
-		turn(errorCorrection, totBlack);
+		turn(redCorrection, totRedPix);
 	}
-	vector<int> redObject;
-	vector<int> compare;
+	
+	if (row == 0) {
+		compareRed = redObject;
+		}
+	
+	for (i = 0; i<directionRed.size();i++){
+			if(redObject.at(i) !=0 && compareRed.at(i) == 0) {
+				compareRed.at(i) = redObject.at(i);
+				}
+		}
+		redObject.clear();
+		
+	for (i = 0; i<directionRed.size(); i++) {
+		redCorrection += redObject * compareRed;
+		}
 }
 
 //for determining the quadrent, will return either 1,2,3 or 4 for each different quadrent.
@@ -125,6 +145,11 @@ int main() {
 		if(i < 0){directionArray.push_back(-1);}
 		else{directionArray.push_back(1);}
 		}
+		
+	for (int j = -100; i<99; i++) {
+		if(i < 0){directionRed.pushback(-1);}
+		else{directionRed.pushback(1);}
+		}
 	int err = init(0);
 	cout<<"Error: "<<err<<endl;
 	open_screen_stream();
@@ -136,11 +161,13 @@ int main() {
   // will continue forever for now.
 	while (continueLoop == true) {
 		whiteVector.clear();
+		redObject.clear();
 		update();
 		int totWhite = 0;
 		int totRed = 0;
 		int totBlack = 0;
 		int errorCorrection = 0;
+		int redCorrection = 0;
     // for all pixels in latest image
     cout<<"array size: " <<directionArray.size()<<endl;
     for (int row = 0; row < 240; row++) {	
