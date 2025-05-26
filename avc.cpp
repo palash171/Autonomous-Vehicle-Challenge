@@ -29,7 +29,7 @@ bool isRed(int row, int col){
 }
 
 
-int quadrent2() {
+int quadrent2f() {
 	char message[15] = "Please";
 	int port=1023;
 	char address[15]="130.195.3.53";
@@ -41,21 +41,22 @@ int quadrent2() {
 	return 0;
 }
 
-int quadrent3() {
+int quadrent3f() {
 	//Code for quadrent 3
 }
 
-int quadrent4(int col, int totRedPix) {
+int quadrent4f(int col, int totRedPix) {
 	pixAv = col / totRedPix;
 	if (pixAv > 40000) {
 		turn(errorCorrection, totBlack);
 	}
 	vector<int> redObject;
 	vector<int> compare;
+	return 0;
 }
 
 //for determining the quadrent, will return either 1,2,3 or 4 for each different quadrent.
-int whichQuadrent(){
+int whichQuadrentf(){
 	if (quadrent2){
 		return 2;
 	}
@@ -69,20 +70,6 @@ int whichQuadrent(){
 		return 1;
 	}
 }
-//may not need this so its been commented out.
-/*void whiteVector(){
-	whiteVector = {};
-	bool isItWhite = false;
-	for(int row=0;row<240 && isItWhite == false; row++){
-		for(int col=0; col<320 && isItWhite != true; col++){
-				isItWhite = isWhite(row,col);
-	}
-
-	whiteVector.push_back(row);
-
-}*/
-
-//a update method which just updates the screen and intializes the hardware.
 
 void update(){
 	take_picture();
