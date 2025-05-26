@@ -32,7 +32,6 @@ bool isRed(int row, int col){
 	else{return false;}
 }
 
-
 int quadrent2() {
 	char message[15] = "Please";
 	int port=1023;
@@ -49,6 +48,7 @@ int quadrent3() {
 	//Code for quadrent 3
 }
 
+//code to detect red object and move towards it
 int quadrent4(int col, int totRedPix) {
 	if (pixAv > 80000) {
 		quadrent4 = false;
@@ -103,7 +103,6 @@ int whichQuadrent(){
 }*/
 
 //a update method which just updates the screen and intializes the hardware.
-
 void update(){
 	take_picture();
 	update_screen();
@@ -120,13 +119,13 @@ void turnLeft(){
 	doMotors(50, 35, 30); //turn Left
 	}
 void turn(int error, int black){
-	changeDegree = ((error*error)/2)/100;
-		if (error > 50) {
+	changeDegree = abs(error)/100;
+		if (error > 10) {
 		turnRight();
 		cout<<"right"<<endl;
   }
 
-  else if (error < -50) {
+  else if (error < -10) {
 	turnLeft();
 	cout<<"left"<<endl;
   }
@@ -139,6 +138,48 @@ void turn(int error, int black){
 	hardware_exchange();
 }
 
+int quadrent2f() {
+	char message[15] = "Please";
+	int port=1023;
+	char address[15]="130.195.3.53";
+	connect_to_server(address, port);
+	send_to_server(message);
+	receive_from_server(message);
+	send_to_server(message);
+	gateOpen = true;
+	return 0;
+}
+
+int quadrent3f() {
+	//Code for quadrent 3
+}
+/*
+int quadrent4f(int col, int totRedPix) {
+	int pixAv = col / totRedPix;
+	if (pixAv > 40000) {
+		turn(errorCorrection, totBlack);
+	}
+	vector<int> redObject;
+	vector<int> compare;
+	return 0;
+}
+*/
+
+//for determining the quadrent, will return either 1,2,3 or 4 for each different quadrent.
+int whichQuadrentf(){
+	if (quadrent2){
+		return 2;
+	}
+	if (quadrent3) {
+		return 3;
+	}
+	if (quadrent4) {
+		return 4;
+	}
+	else {
+		return 1;
+	}
+}
 
 int main() {
 	for (int i = -100; i<99; i++){
@@ -156,7 +197,7 @@ int main() {
 	doMotors(30, 30, 30);//setting the motors.
 	update();//intializing the array.
 	bool continueLoop = true;
-  	bool quadrent3 = false
+  	bool quadrent3 = false;
   
   // will continue forever for now.
 	while (continueLoop == true) {
@@ -227,7 +268,7 @@ int main() {
 		//intersection code
 		turn(errorCorrection, totBlack);
 	}
-	else {
+	else if(whichQuadrent() != 4) {
 		turn(errorCorrection, totBlack);
 	}
 
