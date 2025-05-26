@@ -6,6 +6,7 @@ using namespace std;
 vector<int> whiteVector; //setting up a vector to store all the white pixels.
 vector<int> compareVector;
 vector<int> directionArray;
+vector<int> snapShot; 
 int changeDegree = 0; //the direction it's currently going 0 for straigh 1 for left 2 for right.
 //function defining what a black pixel is will return either true or false
 //the threshold value will be used to compare the the current pixel with the current pixel is below the threshold it'll be classified as black.
@@ -15,11 +16,7 @@ bool isBlack(int row, int col, int threshold){
 		}
 	else{return false;}
 }
-bool quadrent = true;
-bool quadrent2 = false;
-bool quadrent3 = false;
-bool quadrent4 = false;
-bool gateOpen = false;
+
 //function defining what red pixel is, will return either true or false
 bool isRed(int row, int col){
 	if(((int)get_pixel(row, col, 0)>(int)get_pixel(row, col, 1)*1.5) && (int)get_pixel(row, col, 0)>(int)get_pixel(row, col, 2)*1.5){
@@ -39,10 +36,10 @@ void doMotors(unsigned char m1s, unsigned char m2s, unsigned char m3s){
 	set_motors(3, m3s);
 	}
 void turnRight(){
-	doMotors(50+changeDegree*13, 48+changeDegree*13, 30); //turn right
+	doMotors(55, 45+changeDegree*13, 30); //turn right
 }
 void turnLeft(){
-	doMotors(48-changeDegree*10, 46-changeDegree*13, 30); //turn Left
+	doMotors(45-changeDegree*10, 45, 30); //turn Left
 	}
 void turn(int error, int black){
 	changeDegree = abs(error)/100;
@@ -78,14 +75,12 @@ int quadrent2f() {
 
 int quadrent3f() {
 	//Code for quadrent 3
-
 }
 
 int quadrent4f(int col, int totRedPix) {
 	/*
 	 double pixAv = col / totRedPix;
 	if (pixAv > 80000) {
-		doMotors(45, 45, 45);
 		quadrent4 = false;
 		}
 	if (pixAv > 40000) {
@@ -104,7 +99,7 @@ int quadrent4f(int col, int totRedPix) {
 		redObject.clear();
 		
 	for (i = 0; i<directionRed.size(); i++) {
-		redCorrection += directionRed.size() * compareRed;
+		redCorrection += redObject * compareRed;
 		*/
 }
 
@@ -126,21 +121,23 @@ int whichQuadrentf(){
 }
 
 int main() {
-	for (int i = -100; i<99; i++){
+	for (int i = -110; i<109; i++){
 		if(i < 0){directionArray.push_back(-1);}
 		else{directionArray.push_back(1);}
-
-		/*if(i < 0){directionRed.push_back(-1);}
-		else{directionRed.push_back(1);}*/
 		}
+	bool firstLoop = true;
+	int offsetValue = 0;
 	int err = init(0);
 	cout<<"Error: "<<err<<endl;
 	open_screen_stream();
 	doMotors(48, 48, 30);//setting the motors.
 	update();//intializing the array.
 	bool continueLoop = true;
-  	bool quadrent3 = false;
-  
+  bool quadrent = true;
+	bool quadrent2 = false;
+	bool quadrent3 = false;
+	bool quadrent4 = false;
+	bool gateOpen = false;
   // will continue forever for now.
 	while (continueLoop == true) {
 		whiteVector.clear();
@@ -152,7 +149,7 @@ int main() {
     // for all pixels in latest image
     cout<<"array size: " <<directionArray.size()<<endl;
     for (int row = 0; row < 240; row++) {	
-		for (int col = 100; col < 300; col++) {
+		for (int col = 50; col < 270; col++) {
 			if(whichQuadrentf() == 4) {
 				quadrent4f(col, totRed);
 			}
@@ -163,7 +160,6 @@ int main() {
 			else if(isRed(row,col) == true){
 				totRed+=1;
 				whiteVector.push_back(0);
-				//redObject.push_back(1);
 				}
 			else{
 				totWhite+=1;
@@ -172,15 +168,19 @@ int main() {
 		}
 		if(row == 0){
 			compareVector = whiteVector;
+			snapShot = whiteVector;
 			}
 		for (int i = 0; i<directionArray.size(); i++){
 			if(whiteVector.at(i) != 0 && compareVector.at(i) == 0){
 				compareVector.at(i) = whiteVector.at(i);
+				if(firstLoop == true){
+					snapShot.at(i) = whiteVector.at(i);
+					}
 				}
 	}
 				whiteVector.clear();
 }
-	
+		firstLoop = false;
 
 	//stuff
 	
@@ -224,7 +224,6 @@ int main() {
 
 	//Trigger for quadrent 3 intersections
 	if (totRed>10000) {
-		quadrent2 = false;
 		quadrent3 = true;
 	}
 	sleep1(100); // slow down a bit to make display easier
