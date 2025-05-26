@@ -10,11 +10,17 @@ vector<int> snapShot;
 int changeDegree = 0; //the direction it's currently going 0 for straigh 1 for left 2 for right.
 //function defining what a black pixel is will return either true or false
 //the threshold value will be used to compare the the current pixel with the current pixel is below the threshold it'll be classified as black.
- bool quadrent = true;
-	bool quadrent2 = false;
-	bool quadrent3 = false;
-	bool quadrent4 = false;
-	bool gateOpen = false;
+bool quadrent = true;
+bool quadrent2 = false;
+bool quadrent3 = false;
+bool quadrent4 = false;
+bool gateOpen = false;
+int totWhite = 0;
+int totRed = 0;
+int totBlack = 0;
+int dv = 0;
+int kp = 0.1;
+int kd = 0.2;
 bool isBlack(int row, int col, int threshold){
 	if((int)get_pixel(row, col, 0)<threshold && (int)get_pixel(row, col, 1)<threshold && (int)get_pixel(row, col, 2)<threshold){
 		return true;
@@ -46,14 +52,15 @@ void turnRight(){
 void turnLeft(){
 	doMotors(45-changeDegree*10, 45, 30); //turn Left
 	}
-void turn(int error, int black){
-	changeDegree = abs(error)/100;
-		if (error > 10) {
+void turn(int error1,int error2,  int black){
+	dv = kp*abs(error1) + kd*(error1-error2)/10;
+	cout<<dv<<endl;
+		if (error > 100) {
 		turnRight();
 		cout<<"right"<<endl;
   }
 
-  else if (error < -10) {
+  else if (error < -100) {
 	turnLeft();
 	cout<<"left"<<endl;
   }
@@ -125,29 +132,8 @@ int whichQuadrentf(){
 	}
 }
 
-int main() {
-	for (int i = -110; i<109; i++){
-		directionArray.push_back(i);
-		}
-	bool firstLoop = true;
-	int offsetValue = 0;
-	int err = init(0);
-	cout<<"Error: "<<err<<endl;
-	open_screen_stream();
-	doMotors(48, 48, 30);//setting the motors.
-	update();//intializing the array.
-	bool continueLoop = true;
-  // will continue forever for now.
-	while (continueLoop == true) {
-		whiteVector.clear();
-		update();
-		int totWhite = 0;
-		int totRed = 0;
-		int totBlack = 0;
-		int errorCorrection = 0;
-    // for all pixels in latest image
-    cout<<"array size: " <<directionArray.size()<<endl;
-    int row = 120;	
+void scanRow(){
+	    int row = 120;	
 		for (int col = 50; col < 270; col++) {
 			if(whichQuadrentf() == 4) {
 				quadrent4f(col, totRed);
@@ -178,6 +164,27 @@ int main() {
 				}
 	}
 				whiteVector.clear();
+	}
+
+int main() {
+	for (int i = -110; i<109; i++){
+		directionArray.push_back(i);
+		}
+	bool firstLoop = true;
+	int offsetValue = 0;
+	int err = init(0);
+	cout<<"Error: "<<err<<endl;
+	open_screen_stream();
+	doMotors(48, 48, 30);//setting the motors.
+	update();//intializing the array.
+	bool continueLoop = true;
+  // will continue forever for now.
+	while (continueLoop == true) {
+		whiteVector.clear();
+		update();
+    // for all pixels in latest image
+    cout<<"array size: " <<directionArray.size()<<endl;
+	scanRow();
 		firstLoop = false;
 
 	//stuff
@@ -186,11 +193,18 @@ int main() {
 	cout<<" Total Blackness: "<<totBlack<<endl;
 	cout<<" Total Whiteness: "<<totWhite<<endl;
 	cout<<" Total Redness:" <<totRed<<endl;
-	double left = 0;
-	double right = 0;
+	int error1 = 0;
+	int error2 = 0;
 	  for(int i = 0; i<directionArray.size(); i++){
 		  errorCorrection += directionArray.at(i) * compareVector.at(i);
 	  }
+	  error1 = errorCorrection;
+	  sleep1(10);
+	  scanRow();
+	  	 for(int i = 0; i<directionArray.size(); i++){
+		  errorCorrection += directionArray.at(i) * compareVector.at(i);
+	  }
+	  error2 = errorCorrection;
 	 cout<<"left: " <<left<<endl;
 	 cout<<"right: " <<right<<endl;
 	 cout<<"error: "<<errorCorrection<<endl;
@@ -205,10 +219,10 @@ int main() {
 	}
 	else if (whichQuadrentf() == 3){
 		//intersection code
-		turn(errorCorrection, totBlack);
+		turn(error1, error2, totBlack);
 	}
 	else {
-		turn(errorCorrection, totBlack);
+		turn(error1, error2 totBlack);
 	}
 
 	//timer for quadrant 2 gate
