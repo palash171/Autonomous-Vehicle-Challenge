@@ -29,6 +29,41 @@ bool isRed(int row, int col){
 }
 
 
+void update(){
+	take_picture();
+	update_screen();
+	}
+void doMotors(unsigned char m1s, unsigned char m2s, unsigned char m3s){
+	set_motors(1,m1s);
+	set_motors(5,m2s);
+	set_motors(3, m3s);
+	}
+void turnRight(){
+	doMotors(56, 46, 30); //turn right
+}
+void turnLeft(){
+	doMotors(50, 35, 30); //turn Left
+	}
+void turn(int error, int black){
+	changeDegree = abs(error)/100;
+		if (error > 10) {
+		turnRight();
+		cout<<"right"<<endl;
+  }
+
+  else if (error < -10) {
+	turnLeft();
+	cout<<"left"<<endl;
+  }
+  else if(error == 0){
+	  doMotors(55, 45, 30);
+	  }
+  else if (black < 300) {
+	  doMotors(45, 57, 30);
+	  }
+	hardware_exchange();
+}
+
 int quadrent2f() {
 	char message[15] = "Please";
 	int port=1023;
@@ -70,42 +105,6 @@ int whichQuadrentf(){
 		return 1;
 	}
 }
-
-void update(){
-	take_picture();
-	update_screen();
-	}
-void doMotors(unsigned char m1s, unsigned char m2s, unsigned char m3s){
-	set_motors(1,m1s);
-	set_motors(5,m2s);
-	set_motors(3, m3s);
-	}
-void turnRight(){
-	doMotors(56, 46, 30); //turn right
-}
-void turnLeft(){
-	doMotors(50, 35, 30); //turn Left
-	}
-void turn(int error, int black){
-	changeDegree = abs(error)/100;
-		if (error > 50) {
-		turnRight();
-		cout<<"right"<<endl;
-  }
-
-  else if (error < -50) {
-	turnLeft();
-	cout<<"left"<<endl;
-  }
-  else if(error == 0){
-	  doMotors(55, 45, 30);
-	  }
-  else if (black < 300) {
-	  doMotors(45, 57, 30);
-	  }
-	hardware_exchange();
-}
-
 
 int main() {
 	for (int i = -100; i<99; i++){
