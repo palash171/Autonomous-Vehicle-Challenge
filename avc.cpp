@@ -177,13 +177,13 @@ int main() {
 	 if(totBlack>31000){
 		 doMotors(48, 48, 48);
 		 }
-	else if (whichQuadrent() == 2){
+	else if (whichQuadrentf() == 2){
 		if (!gateOpen) {
 		quadrent2();
 		}
 		turn(errorCorrection, totBlack);
 	}
-	else if (whichQuadrent() == 3){
+	else if (whichQuadrentf() == 3){
 		//intersection code
 		turn(errorCorrection, totBlack);
 	}
