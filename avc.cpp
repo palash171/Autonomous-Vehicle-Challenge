@@ -81,6 +81,7 @@ int quadrent3f() {
 }
 
 int quadrent4f(int col, int totRedPix) {
+	/*
 	 double pixAv = col / totRedPix;
 	if (pixAv > 80000) {
 		quadrent4 = false;
@@ -102,7 +103,7 @@ int quadrent4f(int col, int totRedPix) {
 		
 	for (i = 0; i<directionRed.size(); i++) {
 		redCorrection += redObject * compareRed;
-		}
+		*/
 }
 
 
