@@ -153,8 +153,9 @@ int quadrent2f() {
 int quadrent3f() {
 	//Code for quadrent 3
 }
-/*
+
 int quadrent4f(int col, int totRedPix) {
+	/*
 	int pixAv = col / totRedPix;
 	if (pixAv > 40000) {
 		turn(errorCorrection, totBlack);
@@ -162,8 +163,9 @@ int quadrent4f(int col, int totRedPix) {
 	vector<int> redObject;
 	vector<int> compare;
 	return 0;
+	*/
 }
-*/
+
 
 //for determining the quadrent, will return either 1,2,3 or 4 for each different quadrent.
 int whichQuadrentf(){
@@ -213,8 +215,8 @@ int main() {
     cout<<"array size: " <<directionArray.size()<<endl;
     for (int row = 0; row < 240; row++) {	
 		for (int col = 100; col < 300; col++) {
-			if(whichQuadrent() == 4) {
-				quadrent4(col, totRed);
+			if(whichQuadrentf() == 4) {
+				quadrent4f(col, totRed);
 			}
 			if(isBlack(row,col, 30) == true){
 				totBlack+=1;
@@ -260,7 +262,7 @@ int main() {
 		 }
 	else if (whichQuadrentf() == 2){
 		if (!gateOpen) {
-		quadrent2();
+		quadrent2f();
 		}
 		turn(errorCorrection, totBlack);
 	}
@@ -275,7 +277,7 @@ int main() {
 	//timer for quadrant 2 gate
  		int i =0;
  		int timer = 10000;
-		bool quadrent2 = false
+		bool quadrent2 = false;
 		if (i>= timer) {
 			quadrent2 = true;
 		}
