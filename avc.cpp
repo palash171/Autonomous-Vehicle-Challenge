@@ -132,7 +132,7 @@ int main() {
     cout<<"array size: " <<directionArray.size()<<endl;
     for (int row = 0; row < 240; row++) {	
 		for (int col = 100; col < 300; col++) {
-			if(whichQuadrent() == 4) {
+			if(whichQuadrentf() == 4) {
 				quadrent4(col, totRed);
 			}
 			if(isBlack(row,col, 30) == true){
@@ -179,7 +179,7 @@ int main() {
 		 }
 	else if (whichQuadrentf() == 2){
 		if (!gateOpen) {
-		quadrent2();
+		quadrent2f();
 		}
 		turn(errorCorrection, totBlack);
 	}
@@ -194,7 +194,7 @@ int main() {
 	//timer for quadrant 2 gate
  		int i =0;
  		int timer = 10000;
-		bool quadrent2 = false
+		bool quadrent2 = false;
 		if (i>= timer) {
 			quadrent2 = true;
 		}
