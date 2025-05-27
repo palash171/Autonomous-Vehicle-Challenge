@@ -69,10 +69,10 @@ void turn(int error, int black){
   }
   else if(error > -1000 && error < 1000){
 	  if(totWhite< 220) {
-	  doMotors(55, 40, 30);
+	  doMotors(40, 55, 30);
 	  }
 	  totWhite =0;
-	  doMotors(41, 55, 30);
+	  doMotors(55, 41, 30);
 	  }
   else if (black < 300) {
 	  doMotors(45, 57, 30);
