@@ -136,7 +136,7 @@ int whichQuadrentf(){
 }
 
 int main() {
-	for (int i = -150; i<149; i++){
+	for (int i = -150; i<150; i++){
 		directionArray.push_back(i);
 		}
 	bool firstLoop = true;
@@ -157,12 +157,12 @@ int main() {
 		int errorCorrection = 0;
     // for all pixels in latest image
     cout<<"array size: " <<directionArray.size()<<endl;
-int row = 50;
+		int row = 50;
 		for (int col = 10; col < 310; col++) {
 			if(whichQuadrentf() == 4) {
 				quadrent4f(col, totRed);
 			}
-			if(isBlack(row,col, 80) == true){
+			if(isBlack(row,col, 60) == true){
 				totBlack+=1;
 				whiteVector.push_back(1);
 				}
