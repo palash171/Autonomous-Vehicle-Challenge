@@ -41,7 +41,7 @@ void doMotors(unsigned char m1s, unsigned char m2s, unsigned char m3s){
 	set_motors(3, m3s);
 	}
 void turnRight(int errorDegree){
-	if errorDegree < 1500{
+	if (errorDegree < 1500){
 	doMotors(60, 40, 30);
 	}
 	else if(errorDegree > 3500){
