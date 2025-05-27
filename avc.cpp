@@ -55,8 +55,8 @@ void turnLeft(){
 	doMotors(45-dv, 45-dv, 30); //turn Left
 	}
 void turn(int error1,int error2,  int black){
-	dv = kp*abs(error1) + kd*abs(error1-error2)/10;
-	cout<<dv<<endl;
+	dv = kp*abs(error1) + kd*abs(error2-error1)/10;
+	cout<<"dv value: " <<dv<<endl;
 		if (error1 > 100) {
 		turnRight();
 		cout<<"right"<<endl;
