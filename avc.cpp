@@ -41,22 +41,22 @@ void doMotors(unsigned char m1s, unsigned char m2s, unsigned char m3s){
 	set_motors(3, m3s);
 	}
 void turnRight(int errorDegree){
-	if (errorDegree < 1500){
+	if (errorDegree < 4000){
 	doMotors(55, 45, 30);
 	}
-	else if(errorDegree > 3500){
+	else if(errorDegree > 5000){
 		doMotors(55, 46, 30);
 		}
 	else{doMotors(55, 48, 30);}
 }
 void turnLeft(int errorDegree){
-	if (errorDegree > -1500){
+	if (errorDegree > -3000){
 	doMotors(52, 40, 30);
 	}
-	else if(errorDegree > -3500){
+	else if(errorDegree > -5000){
 		doMotors(50, 40, 30);
 		}
-	else{doMotors(48, 50, 30);}
+	else{doMotors(48, 40, 30);}
 	}
 void turn(int error, int black){
 		if (error > 1000) {
