@@ -56,7 +56,7 @@ void turnLeft(int errorDegree){
 		}
 	}
 void turn(int error, int black){
-	  if (black < 100) {
+	  if (black < 20) {
 	  doMotors(45, 57, 30);
 	  cout<<"reverse"<<endl;
 	  }
@@ -162,7 +162,7 @@ int main() {
 			if(whichQuadrentf() == 4) {
 				quadrent4f(col, totRed);
 			}
-			if(isBlack(row,col, 60) == true){
+			if(isBlack(row,col, 80) == true){
 				totBlack+=1;
 				whiteVector.push_back(1);
 				}
