@@ -22,6 +22,7 @@ int totBlack = 0;
 int dv = 0;
 int kp = 0.1;
 int kd = 0.2;
+int errorCorrection = 0;
 bool isBlack(int row, int col, int threshold){
 	if((int)get_pixel(row, col, 0)<threshold && (int)get_pixel(row, col, 1)<threshold && (int)get_pixel(row, col, 2)<threshold){
 		return true;
