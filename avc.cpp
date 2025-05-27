@@ -57,7 +57,7 @@ void turnLeft(int errorDegree){
 	}
 void turn(int error, int black){
 	  if (black < 20) {
-	  doMotors(45, 57, 30);
+	  doMotors(45, 50, 30);
 	  cout<<"reverse"<<endl;
 	  }
 		else if (error > 1500) {
@@ -157,8 +157,8 @@ int main() {
 		int errorCorrection = 0;
     // for all pixels in latest image
     cout<<"array size: " <<directionArray.size()<<endl;
-    int row = 55;	
-		for (int col = 50; col < 269; col++) {
+    for(int row = 50; row<160){
+		for (int col = 0; col < 320; col++) {
 			if(whichQuadrentf() == 4) {
 				quadrent4f(col, totRed);
 			}
@@ -188,6 +188,7 @@ int main() {
 				}
 	}
 				whiteVector.clear();
+}
 		firstLoop = false;
 
 	//stuff
