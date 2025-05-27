@@ -136,7 +136,7 @@ int whichQuadrentf(){
 }
 
 int main() {
-	for (int i = -110; i<109; i++){
+	for (int i = -160; i<160; i++){
 		directionArray.push_back(i);
 		}
 	bool firstLoop = true;
@@ -158,7 +158,7 @@ int main() {
     // for all pixels in latest image
     cout<<"array size: " <<directionArray.size()<<endl;
     int row = 120;	
-		for (int col = 50; col < 270; col++) {
+		for (int col = 0; col < 320; col++) {
 			if(whichQuadrentf() == 4) {
 				quadrent4f(col, totRed);
 			}
