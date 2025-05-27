@@ -225,6 +225,7 @@ int main() {
 		bool quadrent2 = false;
 		if (i>= timer) {
 			quadrent2 = true;
+			std::cout<<"timer triggered."<<endl;
 		}
 		i++;
 
