@@ -48,12 +48,12 @@ void turnLeft(){
 	}
 void turn(int error, int black){
 	changeDegree = abs(error)/10000;
-		if (error > 100) {
+		if (error > 1000) {
 		turnRight();
 		cout<<"right"<<endl;
   }
 
-  else if (error < -100) {
+  else if (error < -1000) {
 	turnLeft();
 	cout<<"left"<<endl;
   }
