@@ -40,14 +40,14 @@ void doMotors(unsigned char m1s, unsigned char m2s, unsigned char m3s){
 	set_motors(3, m3s);
 	}
 void turnRight(int errorDegree){
-	doMotors(55, 48, 30);
+	doMotors(52, 48, 30);
 }
 void turnLeft(int errorDegree){
-	doMotors(48, 40, 30);
+	doMotors(48, 44, 30);
 	}
 void turn(int error, int black){
 	  if (black < 10) {
-	  doMotors(45, 50, 30);
+	  doMotors(46, 50, 30);
 	  cout<<"reverse"<<endl;
 	  }
 	else if (error > 100) {
