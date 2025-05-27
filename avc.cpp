@@ -15,6 +15,7 @@ bool quadrent2 = false;
 bool quadrent3 = false;
 bool quadrent4 = false;
 bool gateOpen = false;
+bool firstLoop = true;
 int totWhite = 0;
 int totRed = 0;
 int totBlack = 0;
@@ -53,18 +54,18 @@ void turnLeft(){
 	doMotors(45-changeDegree*10, 45, 30); //turn Left
 	}
 void turn(int error1,int error2,  int black){
-	dv = kp*abs(error1) + kd*(error1-error2)/10;
+	dv = kp*abs(error1) + kd*abs(error1-error2)/10;
 	cout<<dv<<endl;
-		if (error > 100) {
+		if (error1 > 100) {
 		turnRight();
 		cout<<"right"<<endl;
   }
 
-  else if (error < -100) {
+  else if (error1 < -100) {
 	turnLeft();
 	cout<<"left"<<endl;
   }
-  else if(error == 0){
+  else if(error1 == 0){
 	  doMotors(55, 45, 30);
 	  }
   else if (black < 300) {
@@ -170,7 +171,6 @@ int main() {
 	for (int i = -110; i<109; i++){
 		directionArray.push_back(i);
 		}
-	bool firstLoop = true;
 	int offsetValue = 0;
 	int err = init(0);
 	cout<<"Error: "<<err<<endl;
@@ -222,7 +222,7 @@ int main() {
 		turn(error1, error2, totBlack);
 	}
 	else {
-		turn(error1, error2 totBlack);
+		turn(error1, error2, totBlack);
 	}
 
 	//timer for quadrant 2 gate
