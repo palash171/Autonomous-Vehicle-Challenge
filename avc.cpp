@@ -41,35 +41,29 @@ void doMotors(unsigned char m1s, unsigned char m2s, unsigned char m3s){
 	}
 void turnRight(int errorDegree){
 	if (errorDegree < 1000){
-	doMotors(55, 46, 30);
+	doMotors(55, 48, 30);
 	}
-	else if(errorDegree > 5000){
-		doMotors(55, 48, 30);
-		}
 }
 void turnLeft(int errorDegree){
 	if (errorDegree > -1000){
-	doMotors(50, 40, 30);
+	doMotors(50, 48, 30);
 	}
-	else if(errorDegree > -5000){
-		doMotors(48, 40, 30);
-		}
 	}
 void turn(int error, int black){
 	  if (black < 10) {
 	  doMotors(45, 50, 30);
 	  cout<<"reverse"<<endl;
 	  }
-		else if (error > 1500) {
+		else if (error > 1000) {
 		turnRight(error);
 		cout<<"right"<<endl;
   }
 
-  else if (error < -1500) {
+  else if (error < -1000) {
 	turnLeft(error);
 	cout<<"left"<<endl;
   }
-  else if(error > -1500 && error < 1500){
+  else if(error > -1000 && error < 1000){
 	  doMotors(55, 40, 30);
 	  }
 
@@ -157,7 +151,7 @@ int main() {
 		int errorCorrection = 0;
     // for all pixels in latest image
     cout<<"array size: " <<directionArray.size()<<endl;
-    int row = 120;	
+    for(int row = 0; row < 240; row++)
 		for (int col = 0; col < 320; col++) {
 			if(whichQuadrentf() == 4) {
 				quadrent4f(col, totRed);
@@ -233,7 +227,7 @@ int main() {
 	if (totRed>10000) {
 		quadrent3 = true;
 	}
-	sleep1(10); // slow down a bit to make display easier
+	sleep1(1); // slow down a bit to make display easier
   }
   close_screen_stream();
   
