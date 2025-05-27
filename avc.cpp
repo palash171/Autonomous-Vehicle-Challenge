@@ -15,7 +15,7 @@ int changeDegree = 0; //the direction it's currently going 0 for straigh 1 for l
 	bool quadrent3 = false;
 	bool quadrent4 = false;
 	bool gateOpen = false;
-	int white = get_pixel(row, col, 2);
+	int white = 0;
 bool isBlack(int row, int col, int threshold){
 	if((int)get_pixel(row, col, 0)<threshold && (int)get_pixel(row, col, 1)<threshold && (int)get_pixel(row, col, 2)<threshold){
 		return true;
@@ -30,7 +30,6 @@ bool isRed(int row, int col){
 		}
 	else{return false;}
 }
-
 
 void update(){
 	take_picture();
@@ -162,6 +161,7 @@ int main() {
     cout<<"array size: " <<directionArray.size()<<endl;
     int row = 120;	
 		for (int col = 50; col < 270; col++) {
+			white = get_pixel(row, col, 3);
 			if(whichQuadrentf() == 4) {
 				quadrent4f(col, totRed);
 			}
