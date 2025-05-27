@@ -144,7 +144,7 @@ int main() {
 	int err = init(0);
 	cout<<"Error: "<<err<<endl;
 	open_screen_stream();
-	doMotors(48, 48, 20);//setting the motors.
+	doMotors(48, 48, 30);//setting the motors.
 	update();//intializing the array.
 	bool continueLoop = true;
   // will continue forever for now.
