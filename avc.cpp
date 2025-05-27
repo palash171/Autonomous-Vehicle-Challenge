@@ -44,7 +44,7 @@ void turnRight(int errorDegree){
 	if (errorDegree < 1000){
 	doMotors(55, 46, 30);
 	}
-	else if(errorDegree > 4000){
+	else if(errorDegree > 5000){
 		doMotors(55, 48, 30);
 		}
 }
@@ -52,21 +52,21 @@ void turnLeft(int errorDegree){
 	if (errorDegree > -1000){
 	doMotors(50, 40, 30);
 	}
-	else if(errorDegree > -4000){
+	else if(errorDegree > -5000){
 		doMotors(48, 40, 30);
 		}
 	}
 void turn(int error, int black){
-		if (error > 1000) {
+		if (error > 1500) {
 		turnRight(error);
 		cout<<"right"<<endl;
   }
 
-  else if (error < -1000) {
+  else if (error < -1500) {
 	turnLeft(error);
 	cout<<"left"<<endl;
   }
-  else if(error > -1000 && error < 1000){
+  else if(error > -1500 && error < 1500){
 	  doMotors(55, 40, 30);
 	  }
   else if (black < 300) {
