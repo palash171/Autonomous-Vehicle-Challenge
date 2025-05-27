@@ -15,7 +15,7 @@ int changeDegree = 0; //the direction it's currently going 0 for straigh 1 for l
 	bool quadrent3 = false;
 	bool quadrent4 = false;
 	bool gateOpen = false;
-	int totWhite = 0;
+	int white = get_pixel(row, col, 2);
 bool isBlack(int row, int col, int threshold){
 	if((int)get_pixel(row, col, 0)<threshold && (int)get_pixel(row, col, 1)<threshold && (int)get_pixel(row, col, 2)<threshold){
 		return true;
@@ -68,10 +68,9 @@ void turn(int error, int black){
 	cout<<"left"<<endl;
   }
   else if(error > -1500 && error < 1500){
-	  if(totWhite< 220) {
+	  if(white< 150000) {
 	  doMotors(55, 40, 30);
 	  }
-	  totWhite =0;
 	  doMotors(41, 55, 30);
 	  }
   else if (black < 300) {
@@ -157,6 +156,7 @@ int main() {
 		update();
 		int totRed = 0;
 		int totBlack = 0;
+		int totWhite =0;
 		int errorCorrection = 0;
     // for all pixels in latest image
     cout<<"array size: " <<directionArray.size()<<endl;
