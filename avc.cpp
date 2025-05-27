@@ -40,30 +40,26 @@ void doMotors(unsigned char m1s, unsigned char m2s, unsigned char m3s){
 	set_motors(3, m3s);
 	}
 void turnRight(int errorDegree){
-	if (errorDegree < 1000){
 	doMotors(55, 48, 30);
-	}
 }
 void turnLeft(int errorDegree){
-	if (errorDegree > -1000){
 	doMotors(50, 48, 30);
-	}
 	}
 void turn(int error, int black){
 	  if (black < 10) {
 	  doMotors(45, 50, 30);
 	  cout<<"reverse"<<endl;
 	  }
-		else if (error > 1000) {
+	else if (error > 100) {
 		turnRight(error);
 		cout<<"right"<<endl;
   }
 
-  else if (error < -1000) {
+  else if (error < -100) {
 	turnLeft(error);
 	cout<<"left"<<endl;
   }
-  else if(error > -1000 && error < 1000){
+  else{
 	  doMotors(55, 40, 30);
 	  }
 
@@ -130,7 +126,7 @@ int whichQuadrentf(){
 }
 
 int main() {
-	for (int i = -160; i<160; i++){
+	for (int i = -110; i<110; i++){
 		directionArray.push_back(i);
 		}
 	bool firstLoop = true;
@@ -152,7 +148,7 @@ int main() {
     // for all pixels in latest image
     cout<<"array size: " <<directionArray.size()<<endl;
     for(int row = 0; row < 240; row++){
-		for (int col = 0; col < 320; col++) {
+		for (int col = 50; col < 270; col++) {
 			if(whichQuadrentf() == 4) {
 				quadrent4f(col, totRed);
 			}
