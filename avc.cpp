@@ -157,24 +157,27 @@ int main() {
 		int errorCorrection = 0;
     // for all pixels in latest image
     cout<<"array size: " <<directionArray.size()<<endl;
-    int row = 60;	
-		for (int col = 50; col < 269; col++) {
-			if(whichQuadrentf() == 4) {
+    vector<int> combinedWhiteVector;
+	int rowsToCheck[] = {60, 70, 80};
+
+	for (int r = 0; r < 3; r++) {
+		int row = rowsToCheck[r];
+		for (int col = 50; col < 270; col++) {
+			if (whichQuadrentf() == 4) {
 				quadrent4f(col, totRed);
 			}
-			if(isBlack(row,col, 80) == true){
-				totBlack+=1;
-				whiteVector.push_back(1);
-				}
-			else if(isRed(row,col) == true){
-				totRed+=1;
-				whiteVector.push_back(0);
-				}
-			else{
-				totWhite+=1;
-				whiteVector.push_back(0);
-				}
+			if (isBlack(row, col, 60)) {
+				totBlack++;
+				combinedWhiteVector.push_back(1);
+			} else if (isRed(row, col)) {
+				totRed++;
+				combinedWhiteVector.push_back(0);
+			} else {
+				totWhite++;
+				combinedWhiteVector.push_back(0);
+			}
 		}
+	}
 		if(firstLoop){
 			compareVector = whiteVector;
 			snapShot = whiteVector;
