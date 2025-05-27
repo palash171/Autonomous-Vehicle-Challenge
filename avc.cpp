@@ -157,7 +157,7 @@ int main() {
 		int errorCorrection = 0;
     // for all pixels in latest image
     cout<<"array size: " <<directionArray.size()<<endl;
-	for(int row = 50; row<160; row++){
+int row = 50;
 		for (int col = 10; col < 310; col++) {
 			if(whichQuadrentf() == 4) {
 				quadrent4f(col, totRed);
@@ -188,7 +188,6 @@ int main() {
 				}
 	}
 				whiteVector.clear();
-		}
 
 		firstLoop = false;
 
