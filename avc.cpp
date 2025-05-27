@@ -67,7 +67,10 @@ void turn(int error, int black){
 	cout<<"left"<<endl;
   }
   else if(error > -1500 && error < 1500){
+	  if(totWhite< 10000) {
 	  doMotors(55, 40, 30);
+	  }
+	  doMotors(41, 55, 30);
 	  }
   else if (black < 300) {
 	  doMotors(45, 57, 30);
