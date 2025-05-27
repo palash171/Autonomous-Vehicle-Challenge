@@ -42,21 +42,21 @@ void doMotors(unsigned char m1s, unsigned char m2s, unsigned char m3s){
 	}
 void turnRight(int errorDegree){
 	if (errorDegree < 1500){
-	doMotors(60, 40, 30);
+	doMotors(55, 45, 30);
 	}
 	else if(errorDegree > 3500){
-		doMotors(60, 45, 30);
+		doMotors(55, 46, 30);
 		}
-	else{doMotors(60, 48, 30);}
+	else{doMotors(55, 48, 30);}
 }
 void turnLeft(int errorDegree){
 	if (errorDegree > -1500){
-	doMotors(55, 35, 30);
+	doMotors(52, 40, 30);
 	}
 	else if(errorDegree > -3500){
-		doMotors(50, 35, 30);
+		doMotors(50, 40, 30);
 		}
-	else{doMotors(48, 35, 30);}
+	else{doMotors(48, 50, 30);}
 	}
 void turn(int error, int black){
 		if (error > 1000) {
@@ -69,7 +69,7 @@ void turn(int error, int black){
 	cout<<"left"<<endl;
   }
   else if(error == 0){
-	  doMotors(60, 35, 30);
+	  doMotors(55, 40, 30);
 	  }
   else if (black < 300) {
 	  doMotors(45, 57, 30);
@@ -235,7 +235,7 @@ int main() {
 	if (totRed>10000) {
 		quadrent3 = true;
 	}
-	sleep1(100); // slow down a bit to make display easier
+	sleep1(10); // slow down a bit to make display easier
   }
   close_screen_stream();
   
