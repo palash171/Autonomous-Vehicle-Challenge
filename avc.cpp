@@ -40,25 +40,36 @@ void doMotors(unsigned char m1s, unsigned char m2s, unsigned char m3s){
 	set_motors(5,m2s);
 	set_motors(3, m3s);
 	}
-void turnRight(){
-	doMotors(55, 45+changeDegree*10, 30); //turn right
+void turnRight(int errorDegree){
+	if errorDegree < 1500{
+	doMotors(60, 40, 30);
+	}
+	else if(errorDegree > 3500){
+		doMotors(60, 45, 30);
+		}
+	else{doMotors(60, 48, 30);}
 }
-void turnLeft(){
-	doMotors(45-changeDegree*10, 45, 30); //turn Left
+void turnLeft(int errorDegree){
+	if errorDegree > -1500{
+	doMotors(55, 35, 30);
+	}
+	else if(errorDegree > -3500){
+		doMotors(50, 35, 30);
+		}
+	else{doMotors(48, 48, 30);}
 	}
 void turn(int error, int black){
-	changeDegree = abs(error)/10000;
 		if (error > 1000) {
-		turnRight();
+		turnRight(error);
 		cout<<"right"<<endl;
   }
 
   else if (error < -1000) {
-	turnLeft();
+	turnLeft(error);
 	cout<<"left"<<endl;
   }
   else if(error == 0){
-	  doMotors(55, 45, 30);
+	  doMotors(60, 35, 30);
 	  }
   else if (black < 300) {
 	  doMotors(45, 57, 30);
