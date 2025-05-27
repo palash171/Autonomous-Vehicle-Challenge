@@ -56,7 +56,11 @@ void turnLeft(int errorDegree){
 		}
 	}
 void turn(int error, int black){
-		if (error > 1500) {
+	  if (black < 100) {
+	  doMotors(45, 57, 30);
+	  cout<<"reverse"<<endl;
+	  }
+		else if (error > 1500) {
 		turnRight(error);
 		cout<<"right"<<endl;
   }
@@ -68,9 +72,7 @@ void turn(int error, int black){
   else if(error > -1500 && error < 1500){
 	  doMotors(55, 40, 30);
 	  }
-  else if (black < 300) {
-	  doMotors(45, 57, 30);
-	  }
+
 	hardware_exchange();
 }
 
