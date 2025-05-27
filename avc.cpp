@@ -15,6 +15,7 @@ int changeDegree = 0; //the direction it's currently going 0 for straigh 1 for l
 	bool quadrent3 = false;
 	bool quadrent4 = false;
 	bool gateOpen = false;
+	int totWhite = 0;
 bool isBlack(int row, int col, int threshold){
 	if((int)get_pixel(row, col, 0)<threshold && (int)get_pixel(row, col, 1)<threshold && (int)get_pixel(row, col, 2)<threshold){
 		return true;
@@ -153,7 +154,6 @@ int main() {
 	while (continueLoop == true) {
 		whiteVector.clear();
 		update();
-		int totWhite = 0;
 		int totRed = 0;
 		int totBlack = 0;
 		int errorCorrection = 0;
