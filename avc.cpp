@@ -194,7 +194,6 @@ int main() {
 	cout<<" Total Blackness: "<<totBlack<<endl;
 	cout<<" Total Whiteness: "<<totWhite<<endl;
 	cout<<" Total Redness:" <<totRed<<endl;
-	cout<<" reverse white:" <<white<<endl;
 	double left = 0;
 	double right = 0;
 	  for(int i = 0; i<directionArray.size(); i++){
