@@ -216,7 +216,7 @@ int main() {
 		if (!gateOpen) {
 		quadrent2f();
 		}
-		turn(errorCorrection, totBlack);
+		turn(error1, error2, totBlack);
 	}
 	else if (whichQuadrentf() == 3){
 		//intersection code
