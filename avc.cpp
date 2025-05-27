@@ -50,7 +50,7 @@ void turnRight(int errorDegree){
 	else{doMotors(60, 48, 30);}
 }
 void turnLeft(int errorDegree){
-	if errorDegree > -1500{
+	if (errorDegree > -1500){
 	doMotors(55, 35, 30);
 	}
 	else if(errorDegree > -3500){
