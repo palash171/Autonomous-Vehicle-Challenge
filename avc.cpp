@@ -44,7 +44,7 @@ void turnRight(int errorDegree){
 	doMotors(53, 47, 30);
 }
 void turnLeft(int errorDegree){
-	doMotors(49, 44, 30);
+	doMotors(49, 43, 30);
 	}
 void turn(int error, int black){
 	  if (black < 10) {
@@ -185,8 +185,8 @@ int main() {
 	}
 				whiteVector.clear();
 		}
-		if(firstLoop == false){
-				quadrent2f();
+		if(firstLoop == true){
+				//quadrent2f();
 			}
 		firstLoop = false;
 
