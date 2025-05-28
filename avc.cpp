@@ -145,7 +145,7 @@ int main() {
 	for (int i = -110; i<110; i++){
 		directionArray.push_back(i);
 		}
-	//quadrent2f();
+	quadrent2f();
 	bool firstLoop = true;
 	int offsetValue = 0;
 	int err = init(0);
