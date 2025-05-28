@@ -52,11 +52,11 @@ void turn(int error, int black){
 	  cout<<"reverse"<<endl;
 	  }
 	 	 else if (black > 15000) {
-			 if(whichDirection(0) == 1){
+			 if(whichDirection[0] == 1){
 				 turnLeft(error);
 				 whichDirection.erase(whichDirection.begin());
 			 }
-			 else if(whichDirection(0) == 2){
+			 else if(whichDirection[0] == 2){
 				 turnRight(error);
 				 whichDirection.erase(whichDirection.begin());
 				 }
