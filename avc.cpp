@@ -41,7 +41,7 @@ void doMotors(unsigned char m1s, unsigned char m2s, unsigned char m3s){
 	set_motors(3, m3s);
 	}
 void turnRight(int errorDegree){
-	doMotors(57, 47, 30);
+	doMotors(59, 47, 30);
 }
 void turnLeft(int errorDegree){
 	doMotors(49, 43, 30);
