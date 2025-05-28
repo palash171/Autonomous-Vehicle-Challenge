@@ -40,10 +40,10 @@ void doMotors(unsigned char m1s, unsigned char m2s, unsigned char m3s){
 	set_motors(3, m3s);
 	}
 void turnRight(int errorDegree){
-	doMotors(52, 48, 30);
+	doMotors(52, 49, 30);
 }
 void turnLeft(int errorDegree){
-	doMotors(48, 45, 30);
+	doMotors(47, 45, 30);
 	}
 void turn(int error, int black){
 	  if (black < 10) {
@@ -55,7 +55,7 @@ void turn(int error, int black){
 		cout<<"right"<<endl;
   }
 
-  else if (error < -1050) {
+  else if (error < -1100) {
 	turnLeft(error);
 	cout<<"left"<<endl;
   }
