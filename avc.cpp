@@ -84,7 +84,7 @@ void turn(int error, int black){
 
 int quadrent2f() {
 	char message[15] = "Please";
-	int port=1023;
+	int port=1024;
 	char address[15]="130.195.3.53";
 	connect_to_server(address, port);
 	send_to_server(message);
