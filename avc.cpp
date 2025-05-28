@@ -186,7 +186,7 @@ int main() {
 				whiteVector.clear();
 		}
 		if(firstLoop == true){
-				//quadrent2f();
+				quadrent2f();
 			}
 		firstLoop = false;
 
