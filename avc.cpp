@@ -91,7 +91,7 @@ int quadrent2f() {
 	send_to_server(message);
 	cout<<"sending"<<endl;
 	receive_from_server(message);
-	cout<"receiveced"<<endl;
+	cout<<"receiveced"<<endl;
 	send_to_server(message);
 	gateOpen = true;
 	return 0;
