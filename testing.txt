@@ -3,12 +3,12 @@ PROJECT 4 TESTING
  Motor Control 
 	•	Motors move forward when doMotors(48, 48, 30) is called
 	•	Motors move backward with negative speed
-	•	Left turn occurs when right motor > left motor (e.g., doMotors(30, 55, 30))
-	•	Right turn occurs when left motor > right motor (e.g., doMotors(55, 30, 30))
-	•	Both motors stop with doMotors(0, 0, 0)
-	•	Only left motor moves when right motor = 0
-	•	Only right motor moves when left motor = 0
-	•	Motors respond correctly for full range -255 to 255
+	•	Left turn occurs when right motor > left motor (e.g., doMotors(47, 44, 30))
+	•	Right turn occurs when left motor > right motor (e.g., doMotors(53, 49, 30))
+	•	Both motors stop with doMotors(48, 48, 48)
+	•	Only left motor moves when right motor = 48
+	•	Only right motor moves when left motor = 48
+	•	Motors respond correctly for full range -110 to 110
 
  Camera & Image Processing
 	•	take_picture() and update_screen() work properly
