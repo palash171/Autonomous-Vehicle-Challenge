@@ -55,11 +55,13 @@ void turn(int error, int black){
 			 if(whichDirection[0] == 1){
 				 turnLeft(error);
 				 whichDirection.erase(whichDirection.begin());
+				 update();
 				 sleep1(1000);
 			 }
 			 else if(whichDirection[0] == 2){
 				 turnRight(error);
 				 whichDirection.erase(whichDirection.begin());
+				 update();
 				 sleep1(1000);
 				 }
 	  cout<<"CROSSROAD!!!!!!"<<endl;
@@ -74,7 +76,7 @@ void turn(int error, int black){
 	cout<<"left"<<endl;
   }
   else{
-	  doMotors(50, 45, 30);
+	  doMotors(50, 44, 30);
 	  }
 
 	hardware_exchange();
