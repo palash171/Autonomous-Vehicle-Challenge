@@ -44,7 +44,7 @@ void turnRight(int errorDegree){
 	doMotors(55, 47, 30);
 }
 void turnLeft(int errorDegree){
-	doMotors(49, 41, 30);
+	doMotors(49, 40, 30);
 	}
 void turn(int error, int black){
 	  if (black < 10) {
