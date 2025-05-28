@@ -172,7 +172,7 @@ int main() {
 			if(whichQuadrentf() == 4) {
 				quadrent4f(col, totRed);
 			}
-			if(isBlack(row,col, 40) == true){
+			if(isBlack(row,col, 80) == true){
 				totBlack+=1;
 				whiteVector.push_back(1);
 				}
