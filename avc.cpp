@@ -158,7 +158,7 @@ int main() {
 			if(whichQuadrentf() == 4) {
 				quadrent4f(col, totRed);
 			}
-			if(isBlack(row,col, 50) == true){
+			if(isBlack(row,col, 90) == true){
 				totBlack+=1;
 				whiteVector.push_back(1);
 				}
