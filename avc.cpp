@@ -36,8 +36,8 @@ void update(){
 	update_screen();
 	}
 void doMotors(unsigned char m1s, unsigned char m2s, unsigned char m3s){
-	set_motors(1,m1s);
-	set_motors(5,m2s);
+	set_motors(1, m1s);
+	set_motors(5, m2s);
 	set_motors(3, m3s);
 	}
 void turnRight(int errorDegree){
@@ -51,7 +51,7 @@ void turn(int error, int black){
 	  doMotors(45, 52, 30);
 	  cout<<"reverse"<<endl;
 	  }
-	 	 else if (black > 15000) {
+	 	 else if (black > 17000) {
 			 if(whichDirection[0] == 1){
 				 turnLeft(error);
 				 whichDirection.erase(whichDirection.begin());
