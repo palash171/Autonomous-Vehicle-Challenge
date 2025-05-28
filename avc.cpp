@@ -51,7 +51,7 @@ void turn(int error, int black){
 	  doMotors(45, 52, 30);
 	  cout<<"reverse"<<endl;
 	  }
-	 	 else if (black > 25000) {
+	 	 else if (black > 15000) {
 			 if(whichDirection[0] == 1){
 				 turnLeft(error);
 				 whichDirection.erase(whichDirection.begin());
