@@ -41,31 +41,17 @@ void doMotors(unsigned char m1s, unsigned char m2s, unsigned char m3s){
 	set_motors(3, m3s);
 	}
 void turnRight(int errorDegree){
-	doMotors(54, 47, 30);
+	doMotors(53, 47, 30);
 }
 void turnLeft(int errorDegree){
-	doMotors(49, 43, 30);
+	doMotors(49, 44, 30);
 	}
 void turn(int error, int black){
 	  if (black < 10) {
 	  doMotors(45, 52, 30);
 	  cout<<"reverse"<<endl;
 	  }
-	 	 else if (black > 250000) {
-			 if(whichDirection[0] == 1){
-				 turnLeft(error);
-				 whichDirection.erase(whichDirection.begin());
-				 update();
-				 sleep1(1000);
-			 }
-			 else if(whichDirection[0] == 2){
-				 turnRight(error);
-				 whichDirection.erase(whichDirection.begin());
-				 update();
-				 sleep1(1000);
-				 }
-	  cout<<"CROSSROAD!!!!!!"<<endl;
-	  }
+
 	else if (error > 1000) {
 		turnRight(error);
 		cout<<"right"<<endl;
@@ -172,7 +158,7 @@ int main() {
 			if(whichQuadrentf() == 4) {
 				quadrent4f(col, totRed);
 			}
-			if(isBlack(row,col, 60) == true){
+			if(isBlack(row,col, 50) == true){
 				totBlack+=1;
 				whiteVector.push_back(1);
 				}
