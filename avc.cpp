@@ -87,8 +87,11 @@ int quadrent2f() {
 	int port=1024;
 	char address[15]="130.195.3.53";
 	connect_to_server(address, port);
+	cout<<"connected"<<endl;
 	send_to_server(message);
+	cout<<"sending"<<endl;
 	receive_from_server(message);
+	cout<"receiveced"<<endl;
 	send_to_server(message);
 	gateOpen = true;
 	return 0;
