@@ -50,6 +50,10 @@ void turn(int error, int black){
 	  doMotors(45, 52, 30);
 	  cout<<"reverse"<<endl;
 	  }
+	 	 else if (black > 24000) {
+	  turnRight(error);
+	  cout<<"CROSSROAD!!!!!!"<<endl;
+	  }
 	else if (error > 1000) {
 		turnRight(error);
 		cout<<"right"<<endl;
