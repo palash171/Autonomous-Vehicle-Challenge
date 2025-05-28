@@ -56,13 +56,13 @@ void turn(int error, int black){
 				 turnLeft(error);
 				 whichDirection.erase(whichDirection.begin());
 				 update();
-				 sleep1(10000);
+				 sleep1(1000);
 			 }
 			 else if(whichDirection[0] == 2){
 				 turnRight(error);
 				 whichDirection.erase(whichDirection.begin());
 				 update();
-				 sleep1(10000);
+				 sleep1(1000);
 				 }
 	  cout<<"CROSSROAD!!!!!!"<<endl;
 	  }
