@@ -51,18 +51,18 @@ void turn(int error, int black){
 	  doMotors(45, 52, 30);
 	  cout<<"reverse"<<endl;
 	  }
-	 	 else if (black > 15000) {
+	 	 else if (black > 17000) {
 			 if(whichDirection[0] == 1){
 				 turnLeft(error);
 				 whichDirection.erase(whichDirection.begin());
 				 update();
-				 sleep1(1000);
+				 sleep1(10000);
 			 }
 			 else if(whichDirection[0] == 2){
 				 turnRight(error);
 				 whichDirection.erase(whichDirection.begin());
 				 update();
-				 sleep1(1000);
+				 sleep1(10000);
 				 }
 	  cout<<"CROSSROAD!!!!!!"<<endl;
 	  }
