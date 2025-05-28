@@ -57,12 +57,12 @@ void turn(int error, int black){
 		cout<<"right"<<endl;
   }
 
-  else if (error < -1100) {
+  else if (error < -1000) {
 	turnLeft(error);
 	cout<<"left"<<endl;
   }
   else{
-	  doMotors(52, 42, 30);
+	  doMotors(52, 41, 30);
 	  cout<<"straight"<<endl;
 	  }
 
