@@ -1,7 +1,7 @@
 #include <iostream>
 #include <vector>
 #include "E101.h"
-
+//this is the final version.
 using namespace std;
 vector<int> whiteVector; //setting up a vector to store all the white pixels.
 vector<int> compareVector;
