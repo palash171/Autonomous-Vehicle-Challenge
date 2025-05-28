@@ -41,10 +41,10 @@ void doMotors(unsigned char m1s, unsigned char m2s, unsigned char m3s){
 	set_motors(3, m3s);
 	}
 void turnRight(int errorDegree){
-	doMotors(55, 47, 30);
+	doMotors(53, 47, 30);
 }
 void turnLeft(int errorDegree){
-	doMotors(49, 42, 30);
+	doMotors(49, 44, 30);
 	}
 void turn(int error, int black){
 	  if (black < 10) {
@@ -76,7 +76,7 @@ void turn(int error, int black){
 	cout<<"left"<<endl;
   }
   else{
-	  doMotors(50, 44, 30);
+	  doMotors(52, 42, 30);
 	  cout<<"straight"<<endl;
 	  }
 
@@ -149,7 +149,6 @@ int main() {
 	for (int i = -110; i<110; i++){
 		directionArray.push_back(i);
 		}
-	quadrent2f();
 	bool firstLoop = true;
 	int offsetValue = 0;
 	int err = init(0);
@@ -173,7 +172,7 @@ int main() {
 			if(whichQuadrentf() == 4) {
 				quadrent4f(col, totRed);
 			}
-			if(isBlack(row,col, 60) == true){
+			if(isBlack(row,col, 40) == true){
 				totBlack+=1;
 				whiteVector.push_back(1);
 				}
@@ -200,6 +199,9 @@ int main() {
 	}
 				whiteVector.clear();
 		}
+		if(firstLoop == false){
+				quadrent2f();
+			}
 		firstLoop = false;
 
 	//stuff
