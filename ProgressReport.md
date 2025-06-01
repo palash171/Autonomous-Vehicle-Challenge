@@ -36,12 +36,12 @@
 | 22/05/25 | Make it through quadrant 3 | 27/05/25 | code to make a decision on when to turn | None | Test logic to make a turn | Jess | Adjusted chassis of 3D printed AV and added duck to front |
 | 22/05/25 | Make it through quadrant 3 | 27/05/25 | code to make a decision on when to turn | None | Code logic to turn 90 degrees | David | coded logic to decide which quadrant to choose and added logic to open the gate at right time. |
 | 29/05/25 | Make it through quadrant 4 | 03/06/25 | code to detect red object and move towards it | None | Code camera to detect red and determine distance from object, knock off the ball without falling off |
-| 29/05/25 | Make it through quadrant 4 | 03/06/25 | code to detect red object and move towards it | None | Code camera to detect red | Jarred |
-| 29/05/25 | Make it through quadrant 4 | 03/06/25 | code to detect red object and move towards it | None | Code camera to determine distance from object | David |
-| 29/05/25 | Make it through quadrant 4 | 03/06/25 | code to detect red object and move towards it | None | knock ball off table | Palash |
-| 29/05/25 | Make it through quadrant 4 | 03/06/25 | code to detect red object and move towards it | None | stop AV from falling off table | Samia |
-| 29/05/25 | Make it through quadrant 4 | 03/06/25 | code to detect red object and move towards it | None | write code to stop robot falling off table | Jess |
-| 05/06/25 | Robot testing at Lab B | 05/06/25 | Complete AV | None | Test AV on course |
+| 29/05/25 | Make it through quadrant 4 | 03/06/25 | code to detect red object and move towards it | None | Code camera to detect red | Jarred | Logic to detect red is implemented |
+| 29/05/25 | Make it through quadrant 4 | 03/06/25 | code to detect red object and move towards it | None | Code camera to determine distance from object | David | Coded logic to determine distance from red object |
+| 29/05/25 | Make it through quadrant 4 | 03/06/25 | code to detect red object and move towards it | None | knock ball off table | Palash | tested wheel sizes and final adjustments |
+| 29/05/25 | Make it through quadrant 4 | 03/06/25 | code to detect red object and move towards it | None | stop AV from falling off table | Samia | Tested reverse functionality of the AV |
+| 29/05/25 | Make it through quadrant 4 | 03/06/25 | code to detect red object and move towards it | None | write code to stop robot falling off table | Jess | Got demensions, photos and drew up plans for the AV |
+| 05/06/25 | Robot testing at Lab B | 05/06/25 | Complete AV | None | Test AV on course | | AV made it through 75% of the course |
 
 ## Progress reports:
 01/05/25
@@ -106,6 +106,21 @@
 (Tester) Samia - tested the 3D Printed AV to see if it would follow the line.
 (Architect) Jess - Adjusted the chassis to make improvements for testing.
 (Coordinator) David - Added logic for choosing which quadrant and added timer for gate opening function for quadrant 2.
+
+27/05/25
+(Coordinator) David - Coded logic for moving towards Red pillar for quadrant 4.
+(Architect) Jess - Adjusted chassis for testing and added duck to front for style.
+(Lead Code) Jarred - Improved functionality of the code for the AV to improve line accuracy.
+(Tester) Palash - Tested the line functionality on the test course to make the AV follow the line closer.
+(Tester) Samia - Tested the functionality of the AV on test course to stop the AV from going off the course.
+
+29/05/25
+(Architect) Jess - Measured dimensions of the AV, took photos of the AV and created diagrams for the dimensions.
+(Lead Code) Jarred - Coded the reverse functionality for the AV to avoid the AV going off the track.
+(Tester) Samia - Tested the functionality of the reverse function on the test course.
+(Tester) Palash - Tested the functionality of different wheels on the test course to handle sharp corners.
+(Coordinator) David - Coded red detection for camera to measure the distance from the red pillar.
+
 
 # Analysis of Project Progress
 The project has been going well the core functions of the AV are now complete and a functional AV is now complete. Although the deadlines for the scrap mechano prototype on the 08/05/25 were not met due to a setback in the stability of the wheels. 
