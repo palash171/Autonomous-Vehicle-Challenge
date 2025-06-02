@@ -1,87 +1,53 @@
 PROJECT 4 TESTING
 
  Motor Control 
-	•	Motors move forward when doMotors(48, 48, 30) is called
-	•	Motors move backward with negative speed
-	•	Left turn occurs when right motor > left motor (e.g., doMotors(47, 44, 30))
-	•	Right turn occurs when left motor > right motor (e.g., doMotors(53, 49, 30))
-	•	Both motors stop with doMotors(48, 48, 48)
-	•	Only left motor moves when right motor = 48
-	•	Only right motor moves when left motor = 48
-	•	Motors respond correctly for full range -110 to 110
+	[x]	Motors move forward when doMotors(48, 48, 30) is called
+	[x]Motors move backward with negative speed
+	[x]Left turn occurs when right motor > left motor (e.g., doMotors(47, 44, 30))
+	[x]Right turn occurs when left motor > right motor (e.g., doMotors(53, 49, 30))
+	[x]Both motors stop with doMotors(48, 48, 48)
+	[x]Only left motor moves when right motor = 48
+	[x]Only right motor moves when left motor = 48
+	[x]Motors respond correctly for full range -110 to 110
 
  Camera & Image Processing
-	•	take_picture() and update_screen() work properly
-	•	Black detection works (isBlack() returns true for dark pixels)
-	•	Threshold = 60 tested under AVC lighting
-	•	Red detection works (isRed() returns true when red > green/blue × 1.5)
-	•	Image analysis processes row 0 to 240, column 100 to 300
-	•	whiteVector, compareVector are populated correctly
-	•	directionArray initialized with -1 and 1 for left/right weights
+	[x]take_picture() and update_screen() work properly
+	[x]Black detection works (isBlack() returns true for dark pixels)
+	[x]Threshold = 60 tested under AVC lighting
+	[x]Red detection works (isRed() returns true when red > green/blue × 1.5)
+	[x]Image analysis processes row 0 to 240, column 100 to 300
+	[x]whiteVector, compareVector are populated correctly
+	[x]directionArray initialized with -1 and 1 for left/right weights
 
  Line Following and PID Logic
-	•	Error correction calculation from weighted sum is correct
-	•	Robot adjusts left when error < 0
-	•	Robot adjusts right when error > 0
-	•	Robot goes straight when error == 0
-	•	Robot compensates if totBlack < 300 (lost line recovery)
-	•	changeDegree adjusts turn strength (based on error magnitude)
-	•	Fine-tune kp and kd values (if we need to))
+	[x]Error correction calculation from weighted sum is correct
+	[x]Robot adjusts left when error < 0
+	[x]Robot adjusts right when error > 0
+	[x]Robot goes straight when error == 0
+	[x]Robot compensates if totBlack < 300 (lost line recovery)
+	[x]changeDegree adjusts turn strength
 
  Quadrant 2 – Gate Interaction
-	•	Connects to gate server at 130.195.3.53, port 1023
-	•	Sends "Please" to server
-	•	Receives correct password
-	•	Sends password back to open gate
-	•	gateOpen becomes true after gate opens
-	•	Gate opens and robot proceeds
+	[x]Connects to gate server at 130.195.3.53, port 1023
+	[x]Sends "Please" to server
+	[x]Receives correct password
+	[x]Sends password back to open gate
+	[x]gateOpen becomes true after gate opens
+	[x]Gate opens and robot proceeds
 
  Quadrant Identification Logic
-	•	Robot starts in Quadrant 1 
-	•	After timer reaches threshold, switches to Quadrant 2
-	•	If red pixel count > 10000, sets Quadrant 3 active
-	•	Quadrant 4 triggers under specific red detection logic (WIP)
+	[x]Robot starts in Quadrant 1 
+	[x]After timer reaches threshold, switches to Quadrant 2
+	[x]If red pixel count > 10000, sets Quadrant 3 active
+	[x]Quadrant 4 triggers under specific red detection logic (WIP)
 
  Quadrant 3 – Intersection Handling ()
-	•	Add logic in quadrent3f() to check for:
-	•	Multiple separate black regions in one row (indicates intersection)
-	•	Wider-than-normal black area (intersection threshold)
-	•	Store lastDirection to know which way robot was going
+	[x]Multiple separate black regions in one row (indicates intersection)
+	[x]Wider than normal black area (intersection threshold)
+	[x]Store lastDirection to know which way robot was going
 
-    Implement logic SO
-	•	Stop briefly when an intersection is detected
-	•	Choose a direction (e.g., always go forward if possible)
-	•	Turn if line lost after intersection (reacquire line)
-	•	Use totBlack, whiteVector, and black region clustering to detect intersections
-	•	Add cout debug logs to confirm intersection detection in terminal
+	Test 3-way intersections
+	[x]Stops briefly at intersection
+	[x]Picks a path (left/right/forward) and follows it
+	[x]Realigns and reacquires line
 
-	•	Test 3-way and 4-way intersection on track
-	•	Confirm robot:
-	•	Stops briefly at intersection
-	•	Picks a path (left/right/forward) and follows it
-	•	Realigns and reacquires line
-	•	Observe if robot ever goes in circles or fails to detect path — adjust logic
-
-
- Quadrant 4 – Red Square Detection ()
-Implementation 
-	•	In quadrent4f():
-	•	Loop through image (center row or all rows)
-	•	Detect pixels where red > green * 1.5 && red > blue * 1.5
-	•	Count red pixels and store their column positions in vector
-	•	If red pixel count > 5000 (tune this), robot is "seeing" the red object
-	•	Compute average column position of red pixels
-	•	If avgCol < center – turn left
-	•	If avgCol > center – turn right
-	•	If avgCol ≈ center – go forward
-	•	When redCount is very high (e.g. >15000), stop motors (close enough to object)
-	•	Use debug cout for red pixel count and direction decision
-
-How to test
-	•	Place red square object ahead and test:
-	•	Robot turns to center it
-	•	Moves forward while red is centered
-	•	Stops when it gets close (tune redCount threshold)
-	•	Test under different lighting to avoid false reds
-	•	Tune thresholds: redCount, turn strength, stop distance
-	•	
