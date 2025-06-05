@@ -206,9 +206,9 @@ int main() {
 		 doMotors(48, 48, 48);
 		 }
 	else if (whichQuadrentf() == 2){
-		if (!gateOpen) {
+		/*if (!gateOpen) {
 		quadrent2f();
-		}
+		}*/
 		turn(errorCorrection, totBlack);
 	}
 	else if (whichQuadrentf() == 3){
@@ -220,7 +220,7 @@ int main() {
 	}
 
 	//timer for quadrant 2 gate
- 		int i =0;
+ 		/*int i =0;
  		int timer = 10000;
 		bool quadrent2 = false;
 		if (i>= timer) {
@@ -228,7 +228,7 @@ int main() {
 			std::cout<<"timer triggered."<<endl;
 		}
 		i++;
-
+*/
 	//Trigger for quadrent 3 intersections
 	if (totRed>10000) {
 		quadrent3 = true;
