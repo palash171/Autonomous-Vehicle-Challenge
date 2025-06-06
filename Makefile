@@ -4,3 +4,4 @@ avc.o: avc.cpp
     c++ -c avc.cpp
 clean:
     rm * .o
+    
